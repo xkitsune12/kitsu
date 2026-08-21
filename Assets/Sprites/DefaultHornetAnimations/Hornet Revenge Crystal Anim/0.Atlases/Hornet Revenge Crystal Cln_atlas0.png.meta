@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: a0d8837e627839347ab81b7a7896bd20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5578462984670615881
+    second: Hornet Revenge Crystal Cln_atlas0_0
+  - first:
+      213: -1694164309485948785
+    second: Hornet Revenge Crystal Cln_atlas0_1
+  - first:
+      213: -5019027767824675563
+    second: Hornet Revenge Crystal Cln_atlas0_2
+  - first:
+      213: 9157159308751605856
+    second: Hornet Revenge Crystal Cln_atlas0_3
+  - first:
+      213: -4184364244807099952
+    second: Hornet Revenge Crystal Cln_atlas0_4
+  - first:
+      213: 7075571000672719064
+    second: Hornet Revenge Crystal Cln_atlas0_5
+  - first:
+      213: 3685235441966837331
+    second: Hornet Revenge Crystal Cln_atlas0_6
+  - first:
+      213: 4560903328265432651
+    second: Hornet Revenge Crystal Cln_atlas0_7
+  - first:
+      213: 6373319561561239974
+    second: Hornet Revenge Crystal Cln_atlas0_8
+  - first:
+      213: 7018211245777093627
+    second: Hornet Revenge Crystal Cln_atlas0_9
+  - first:
+      213: 5451690092752955762
+    second: Hornet Revenge Crystal Cln_atlas0_10
+  - first:
+      213: -5134999843729472354
+    second: Hornet Revenge Crystal Cln_atlas0_11
+  - first:
+      213: 1141116231346193713
+    second: Hornet Revenge Crystal Cln_atlas0_12
+  - first:
+      213: 5488725616282362325
+    second: Hornet Revenge Crystal Cln_atlas0_13
+  - first:
+      213: -5099736523604231628
+    second: Hornet Revenge Crystal Cln_atlas0_14
+  - first:
+      213: -8486122852191333377
+    second: Hornet Revenge Crystal Cln_atlas0_15
+  - first:
+      213: -3431426055905180655
+    second: Hornet Revenge Crystal Cln_atlas0_16
+  - first:
+      213: 2660391219873349721
+    second: Hornet Revenge Crystal Cln_atlas0_17
+  - first:
+      213: 6796641442064633285
+    second: Hornet Revenge Crystal Cln_atlas0_18
+  - first:
+      213: -1556636899872345951
+    second: Hornet Revenge Crystal Cln_atlas0_19
+  - first:
+      213: -757125946643511331
+    second: Hornet Revenge Crystal Cln_atlas0_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 166
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6ea0ea8715592b0800000000000000
+      internalID: -5578462984670615881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 462
+        width: 113
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80f1fd598e1d78e0800000000000000
+      internalID: -1694164309485948785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 461
+        width: 115
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d0dfc46d4d85ab0800000000000000
+      internalID: -5019027767824675563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 579
+        width: 105
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0601dc5efd3c41f70800000000000000
+      internalID: 9157159308751605856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 307
+        width: 177
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d95d6993e62ee5c0800000000000000
+      internalID: -4184364244807099952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 462
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0172e465a713260800000000000000
+      internalID: 7075571000672719064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 322
+        width: 167
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35eec18fb16942330800000000000000
+      internalID: 3685235441966837331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 385
+        width: 119
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e682099659b4f30800000000000000
+      internalID: 4560903328265432651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 155
+        width: 186
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1f7eabf54927850800000000000000
+      internalID: 6373319561561239974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 319
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf30237a1f1b56160800000000000000
+      internalID: 7018211245777093627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 186
+        width: 126
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2796e0c414b48ab40800000000000000
+      internalID: 5451690092752955762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 299
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9481d839d0dcb8b0800000000000000
+      internalID: -5134999843729472354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 286
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13582d0aa2f06df00800000000000000
+      internalID: 1141116231346193713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 156
+        width: 188
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1e8141ededb2c40800000000000000
+      internalID: 5488725616282362325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 148
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43afb7eb6a81a39b0800000000000000
+      internalID: -5099736523604231628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 147
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff39fc23a3c3b3a80800000000000000
+      internalID: -8486122852191333377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 0
+        width: 112
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11480c0ce202160d0800000000000000
+      internalID: -3431426055905180655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 135
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9508e1818bb9be420800000000000000
+      internalID: 2660391219873349721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 134
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd06f3a165825e50800000000000000
+      internalID: 6796641442064633285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 202
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0f7daacf6b56ae0800000000000000
+      internalID: -1556636899872345951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Revenge Crystal Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 202
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7051486f52e75f0800000000000000
+      internalID: -757125946643511331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hornet Revenge Crystal Cln_atlas0_0: -5578462984670615881
+      Hornet Revenge Crystal Cln_atlas0_1: -1694164309485948785
+      Hornet Revenge Crystal Cln_atlas0_10: 5451690092752955762
+      Hornet Revenge Crystal Cln_atlas0_11: -5134999843729472354
+      Hornet Revenge Crystal Cln_atlas0_12: 1141116231346193713
+      Hornet Revenge Crystal Cln_atlas0_13: 5488725616282362325
+      Hornet Revenge Crystal Cln_atlas0_14: -5099736523604231628
+      Hornet Revenge Crystal Cln_atlas0_15: -8486122852191333377
+      Hornet Revenge Crystal Cln_atlas0_16: -3431426055905180655
+      Hornet Revenge Crystal Cln_atlas0_17: 2660391219873349721
+      Hornet Revenge Crystal Cln_atlas0_18: 6796641442064633285
+      Hornet Revenge Crystal Cln_atlas0_19: -1556636899872345951
+      Hornet Revenge Crystal Cln_atlas0_2: -5019027767824675563
+      Hornet Revenge Crystal Cln_atlas0_20: -757125946643511331
+      Hornet Revenge Crystal Cln_atlas0_3: 9157159308751605856
+      Hornet Revenge Crystal Cln_atlas0_4: -4184364244807099952
+      Hornet Revenge Crystal Cln_atlas0_5: 7075571000672719064
+      Hornet Revenge Crystal Cln_atlas0_6: 3685235441966837331
+      Hornet Revenge Crystal Cln_atlas0_7: 4560903328265432651
+      Hornet Revenge Crystal Cln_atlas0_8: 6373319561561239974
+      Hornet Revenge Crystal Cln_atlas0_9: 7018211245777093627
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

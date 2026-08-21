@@ -1,0 +1,1365 @@
+fileFormatVersion: 2
+guid: 6f9e61782521daf418d2a5c9d9be0eae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 350555342241623920
+    second: HUD Extras Cln_atlas0_0
+  - first:
+      213: -4226727079326392489
+    second: HUD Extras Cln_atlas0_1
+  - first:
+      213: 2415498259352708069
+    second: HUD Extras Cln_atlas0_2
+  - first:
+      213: 5961277714634205269
+    second: HUD Extras Cln_atlas0_3
+  - first:
+      213: 6569429262334915683
+    second: HUD Extras Cln_atlas0_4
+  - first:
+      213: 2335945029781865292
+    second: HUD Extras Cln_atlas0_5
+  - first:
+      213: 4001157931873370723
+    second: HUD Extras Cln_atlas0_6
+  - first:
+      213: -7889448873643029452
+    second: HUD Extras Cln_atlas0_7
+  - first:
+      213: 8103236845247110745
+    second: HUD Extras Cln_atlas0_8
+  - first:
+      213: -4990706416700103120
+    second: HUD Extras Cln_atlas0_9
+  - first:
+      213: -6574792302386636688
+    second: HUD Extras Cln_atlas0_10
+  - first:
+      213: 4383641686850352900
+    second: HUD Extras Cln_atlas0_11
+  - first:
+      213: 7385101068387679716
+    second: HUD Extras Cln_atlas0_12
+  - first:
+      213: 3574824980940736072
+    second: HUD Extras Cln_atlas0_13
+  - first:
+      213: 9020940634918420304
+    second: HUD Extras Cln_atlas0_14
+  - first:
+      213: -5772637791594791742
+    second: HUD Extras Cln_atlas0_15
+  - first:
+      213: 7616778289799343255
+    second: HUD Extras Cln_atlas0_16
+  - first:
+      213: 1576492120018834085
+    second: HUD Extras Cln_atlas0_17
+  - first:
+      213: -5598531345774443180
+    second: HUD Extras Cln_atlas0_18
+  - first:
+      213: -2641861741991058971
+    second: HUD Extras Cln_atlas0_19
+  - first:
+      213: -8521551772759801314
+    second: HUD Extras Cln_atlas0_20
+  - first:
+      213: 1464348001689977559
+    second: HUD Extras Cln_atlas0_21
+  - first:
+      213: -4997722860059846209
+    second: HUD Extras Cln_atlas0_22
+  - first:
+      213: 8667722351816491387
+    second: HUD Extras Cln_atlas0_23
+  - first:
+      213: -4954036225450727056
+    second: HUD Extras Cln_atlas0_24
+  - first:
+      213: 6911294090046668251
+    second: HUD Extras Cln_atlas0_25
+  - first:
+      213: 2647915373267134180
+    second: HUD Extras Cln_atlas0_26
+  - first:
+      213: -1132604956087513264
+    second: HUD Extras Cln_atlas0_27
+  - first:
+      213: -1198843086149995765
+    second: HUD Extras Cln_atlas0_28
+  - first:
+      213: -1774293157472233261
+    second: HUD Extras Cln_atlas0_29
+  - first:
+      213: -5608603673153634060
+    second: HUD Extras Cln_atlas0_30
+  - first:
+      213: -5384194249217252163
+    second: HUD Extras Cln_atlas0_31
+  - first:
+      213: -4200664107993790500
+    second: HUD Extras Cln_atlas0_32
+  - first:
+      213: 4990513871139204309
+    second: HUD Extras Cln_atlas0_33
+  - first:
+      213: 1496855891629027619
+    second: HUD Extras Cln_atlas0_34
+  - first:
+      213: -5124843476677550485
+    second: HUD Extras Cln_atlas0_35
+  - first:
+      213: 4972007367302880568
+    second: HUD Extras Cln_atlas0_36
+  - first:
+      213: 646517016935882880
+    second: HUD Extras Cln_atlas0_37
+  - first:
+      213: -7524907721921824079
+    second: HUD Extras Cln_atlas0_38
+  - first:
+      213: -6277965469614830011
+    second: HUD Extras Cln_atlas0_39
+  - first:
+      213: -879379107849161343
+    second: HUD Extras Cln_atlas0_40
+  - first:
+      213: 8993654987352527640
+    second: HUD Extras Cln_atlas0_41
+  - first:
+      213: 3981658849955031073
+    second: HUD Extras Cln_atlas0_42
+  - first:
+      213: 2544570482753848980
+    second: HUD Extras Cln_atlas0_43
+  - first:
+      213: -6131596963289415075
+    second: HUD Extras Cln_atlas0_44
+  - first:
+      213: 333797043885416669
+    second: HUD Extras Cln_atlas0_45
+  - first:
+      213: -5810655935872057457
+    second: HUD Extras Cln_atlas0_46
+  - first:
+      213: 5052617308545103410
+    second: HUD Extras Cln_atlas0_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 825
+        width: 112
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f6d68f93c6dd400800000000000000
+      internalID: 350555342241623920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 859
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fd9329d16a755c0800000000000000
+      internalID: -4226727079326392489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 893
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3ea487ed2958120800000000000000
+      internalID: 2415498259352708069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 894
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558693c4f76bab250800000000000000
+      internalID: 5961277714634205269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 847
+        width: 91
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36477869b1d4b2b50800000000000000
+      internalID: 6569429262334915683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 848
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43ccf2d0a1fa6020800000000000000
+      internalID: 2335945029781865292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 846
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3628c83a0f7f68730800000000000000
+      internalID: 4001157931873370723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 863
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cc6ecac0c038290800000000000000
+      internalID: -7889448873643029452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 772
+        width: 117
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e9fcb5afa747070800000000000000
+      internalID: 8103236845247110745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 595
+        width: 231
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036e356b4f27dbab0800000000000000
+      internalID: -4990706416700103120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 825
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07895485c35a1c4a0800000000000000
+      internalID: -6574792302386636688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 736
+        width: 123
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4073f4f73e2d5dc30800000000000000
+      internalID: 4383641686850352900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 648
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edfa933b462d7660800000000000000
+      internalID: 7385101068387679716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 623
+        width: 118
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8464a2341645c9130800000000000000
+      internalID: 3574824980940736072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 619
+        width: 109
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ff23466b1d03d70800000000000000
+      internalID: 9020940634918420304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 538
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc3ff6638873efa0800000000000000
+      internalID: -5772637791594791742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 595
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ca568cf7b34b960800000000000000
+      internalID: 7616778289799343255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 491
+        width: 122
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2dce40b33d0e510800000000000000
+      internalID: 1576492120018834085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 511
+        width: 74
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455893f37650e42b0800000000000000
+      internalID: -5598531345774443180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 478
+        width: 59
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1adea2eb8365bd0800000000000000
+      internalID: -2641861741991058971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 438
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e124d81dfcd5db980800000000000000
+      internalID: -8521551772759801314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 519
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2c844cfb8625410800000000000000
+      internalID: 1464348001689977559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 523
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb99840b98584aab0800000000000000
+      internalID: -4997722860059846209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 472
+        width: 68
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b714cbf2e8fe94870800000000000000
+      internalID: 8667722351816491387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 363
+        width: 124
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079a791fc4abf3bb0800000000000000
+      internalID: -4954036225450727056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 388
+        width: 84
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddfc777b59d9ef50800000000000000
+      internalID: 6911294090046668251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 347
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e622e2b0094fb420800000000000000
+      internalID: 2647915373267134180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 442
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f8e811bcd2840f0800000000000000
+      internalID: -1132604956087513264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 399
+        width: 53
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03b89c909adc5fe0800000000000000
+      internalID: -1198843086149995765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 360
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8167d16c17067e0800000000000000
+      internalID: -1774293157472233261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 370
+        width: 66
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f00ab7ccac3a22b0800000000000000
+      internalID: -5608603673153634060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 131
+        width: 66
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db464b56bdf7745b0800000000000000
+      internalID: -5384194249217252163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 295
+        width: 50
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd70c46ff3e34b5c0800000000000000
+      internalID: -4200664107993790500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 147
+        width: 150
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc69e7ccedd14540800000000000000
+      internalID: 4990513871139204309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 106
+        width: 136
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321bf74b086e5c410800000000000000
+      internalID: 1496855891629027619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 203
+        width: 81
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e1823b206e0e8b0800000000000000
+      internalID: -5124843476677550485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d96b49b5e100540800000000000000
+      internalID: 4972007367302880568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 123
+        width: 77
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08065bf2dc3e8f800800000000000000
+      internalID: 646517016935882880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 161
+        width: 21
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba714bab48229790800000000000000
+      internalID: -7524907721921824079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 106
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e807fdaaf20e8a0800000000000000
+      internalID: -6277965469614830011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 123
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18530cd4c51dbc3f0800000000000000
+      internalID: -879379107849161343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 121
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81351918f81efcc70800000000000000
+      internalID: 8993654987352527640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 5
+        width: 131
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1282c58d0a1b14730800000000000000
+      internalID: 3981658849955031073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 133
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496cc725f51205320800000000000000
+      internalID: 2544570482753848980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 97
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5245496c0138eaa0800000000000000
+      internalID: -6131596963289415075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 87
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0add394a2e1a400800000000000000
+      internalID: 333797043885416669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 49
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fb45666376c5fa0800000000000000
+      internalID: -5810655935872057457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HUD Extras Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 0
+        width: 176
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23632d51ca08e1640800000000000000
+      internalID: 5052617308545103410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HUD Extras Cln_atlas0_0: 350555342241623920
+      HUD Extras Cln_atlas0_1: -4226727079326392489
+      HUD Extras Cln_atlas0_10: -6574792302386636688
+      HUD Extras Cln_atlas0_11: 4383641686850352900
+      HUD Extras Cln_atlas0_12: 7385101068387679716
+      HUD Extras Cln_atlas0_13: 3574824980940736072
+      HUD Extras Cln_atlas0_14: 9020940634918420304
+      HUD Extras Cln_atlas0_15: -5772637791594791742
+      HUD Extras Cln_atlas0_16: 7616778289799343255
+      HUD Extras Cln_atlas0_17: 1576492120018834085
+      HUD Extras Cln_atlas0_18: -5598531345774443180
+      HUD Extras Cln_atlas0_19: -2641861741991058971
+      HUD Extras Cln_atlas0_2: 2415498259352708069
+      HUD Extras Cln_atlas0_20: -8521551772759801314
+      HUD Extras Cln_atlas0_21: 1464348001689977559
+      HUD Extras Cln_atlas0_22: -4997722860059846209
+      HUD Extras Cln_atlas0_23: 8667722351816491387
+      HUD Extras Cln_atlas0_24: -4954036225450727056
+      HUD Extras Cln_atlas0_25: 6911294090046668251
+      HUD Extras Cln_atlas0_26: 2647915373267134180
+      HUD Extras Cln_atlas0_27: -1132604956087513264
+      HUD Extras Cln_atlas0_28: -1198843086149995765
+      HUD Extras Cln_atlas0_29: -1774293157472233261
+      HUD Extras Cln_atlas0_3: 5961277714634205269
+      HUD Extras Cln_atlas0_30: -5608603673153634060
+      HUD Extras Cln_atlas0_31: -5384194249217252163
+      HUD Extras Cln_atlas0_32: -4200664107993790500
+      HUD Extras Cln_atlas0_33: 4990513871139204309
+      HUD Extras Cln_atlas0_34: 1496855891629027619
+      HUD Extras Cln_atlas0_35: -5124843476677550485
+      HUD Extras Cln_atlas0_36: 4972007367302880568
+      HUD Extras Cln_atlas0_37: 646517016935882880
+      HUD Extras Cln_atlas0_38: -7524907721921824079
+      HUD Extras Cln_atlas0_39: -6277965469614830011
+      HUD Extras Cln_atlas0_4: 6569429262334915683
+      HUD Extras Cln_atlas0_40: -879379107849161343
+      HUD Extras Cln_atlas0_41: 8993654987352527640
+      HUD Extras Cln_atlas0_42: 3981658849955031073
+      HUD Extras Cln_atlas0_43: 2544570482753848980
+      HUD Extras Cln_atlas0_44: -6131596963289415075
+      HUD Extras Cln_atlas0_45: 333797043885416669
+      HUD Extras Cln_atlas0_46: -5810655935872057457
+      HUD Extras Cln_atlas0_47: 5052617308545103410
+      HUD Extras Cln_atlas0_5: 2335945029781865292
+      HUD Extras Cln_atlas0_6: 4001157931873370723
+      HUD Extras Cln_atlas0_7: -7889448873643029452
+      HUD Extras Cln_atlas0_8: 8103236845247110745
+      HUD Extras Cln_atlas0_9: -4990706416700103120
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

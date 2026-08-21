@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: c8374d2f6db02074c870df88836df81e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4603823190395702984
+    second: Wood Witch Cln_atlas0_0
+  - first:
+      213: -2794095141124948275
+    second: Wood Witch Cln_atlas0_1
+  - first:
+      213: -6509283422840011761
+    second: Wood Witch Cln_atlas0_2
+  - first:
+      213: 5704075393942842792
+    second: Wood Witch Cln_atlas0_3
+  - first:
+      213: 7262179494576402902
+    second: Wood Witch Cln_atlas0_4
+  - first:
+      213: -1571534405148153824
+    second: Wood Witch Cln_atlas0_5
+  - first:
+      213: 122874570093812388
+    second: Wood Witch Cln_atlas0_6
+  - first:
+      213: -3173470749768763453
+    second: Wood Witch Cln_atlas0_7
+  - first:
+      213: 4596406468828627862
+    second: Wood Witch Cln_atlas0_8
+  - first:
+      213: -9104816203902076301
+    second: Wood Witch Cln_atlas0_9
+  - first:
+      213: 1250497072549951355
+    second: Wood Witch Cln_atlas0_10
+  - first:
+      213: 9173712003081766974
+    second: Wood Witch Cln_atlas0_11
+  - first:
+      213: 6058862246833746440
+    second: Wood Witch Cln_atlas0_12
+  - first:
+      213: 1901371223465600295
+    second: Wood Witch Cln_atlas0_13
+  - first:
+      213: -4087753475202651240
+    second: Wood Witch Cln_atlas0_14
+  - first:
+      213: 2715554690061086785
+    second: Wood Witch Cln_atlas0_15
+  - first:
+      213: -1795225161307831081
+    second: Wood Witch Cln_atlas0_16
+  - first:
+      213: -2340996176571389657
+    second: Wood Witch Cln_atlas0_17
+  - first:
+      213: -4220838399598261050
+    second: Wood Witch Cln_atlas0_18
+  - first:
+      213: -6964817573110763727
+    second: Wood Witch Cln_atlas0_19
+  - first:
+      213: 3138662584998154351
+    second: Wood Witch Cln_atlas0_20
+  - first:
+      213: 957120315705293506
+    second: Wood Witch Cln_atlas0_21
+  - first:
+      213: -2930070407719238219
+    second: Wood Witch Cln_atlas0_22
+  - first:
+      213: 5891683326872729488
+    second: Wood Witch Cln_atlas0_23
+  - first:
+      213: -6790964307838360817
+    second: Wood Witch Cln_atlas0_24
+  - first:
+      213: -8611103807667925038
+    second: Wood Witch Cln_atlas0_25
+  - first:
+      213: -8121107945266679595
+    second: Wood Witch Cln_atlas0_26
+  - first:
+      213: -7902260317629020263
+    second: Wood Witch Cln_atlas0_27
+  - first:
+      213: -5406223324434910320
+    second: Wood Witch Cln_atlas0_28
+  - first:
+      213: 9191713290514769148
+    second: Wood Witch Cln_atlas0_29
+  - first:
+      213: -5601725398309188109
+    second: Wood Witch Cln_atlas0_30
+  - first:
+      213: 2458626385988802900
+    second: Wood Witch Cln_atlas0_31
+  - first:
+      213: -8158792838259493999
+    second: Wood Witch Cln_atlas0_32
+  - first:
+      213: -8571488615647429663
+    second: Wood Witch Cln_atlas0_33
+  - first:
+      213: -3918304667375406814
+    second: Wood Witch Cln_atlas0_34
+  - first:
+      213: -96617685443929626
+    second: Wood Witch Cln_atlas0_35
+  - first:
+      213: -2175137274041263295
+    second: Wood Witch Cln_atlas0_36
+  - first:
+      213: -4194207002626345679
+    second: Wood Witch Cln_atlas0_37
+  - first:
+      213: 5952295444686973366
+    second: Wood Witch Cln_atlas0_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1935
+        width: 154
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83132cf433feb10c0800000000000000
+      internalID: -4603823190395702984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1935
+        width: 180
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce3a9cd5416939d0800000000000000
+      internalID: -2794095141124948275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1922
+        width: 159
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04484fe6316aa5a0800000000000000
+      internalID: -6509283422840011761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1999
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad620c6952f82f40800000000000000
+      internalID: 5704075393942842792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1919
+        width: 171
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d13a5d06c178c460800000000000000
+      internalID: 7262179494576402902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 1900
+        width: 292
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028e6dce8c9c03ae0800000000000000
+      internalID: -1571534405148153824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 1900
+        width: 223
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aade5e35c984b100800000000000000
+      internalID: 122874570093812388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1561
+        width: 662
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7b0f6ba2195f3d0800000000000000
+      internalID: -3173470749768763453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1559
+        width: 356
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69386d1a457b9cf30800000000000000
+      internalID: 4596406468828627862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 1559
+        width: 312
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a3235e6e135a180800000000000000
+      internalID: -9104816203902076301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 914
+        width: 574
+        height: 920
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77710a4678aa5110800000000000000
+      internalID: 1250497072549951355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 1800
+        width: 289
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e380d6f56729f4f70800000000000000
+      internalID: 9173712003081766974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 1614
+        width: 151
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802fc8dbc17651450800000000000000
+      internalID: 6058862246833746440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 856
+        width: 234
+        height: 707
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72521d8cd07036a10800000000000000
+      internalID: 1901371223465600295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1215
+        width: 195
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b6d254fd16547c0800000000000000
+      internalID: -4087753475202651240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1209
+        width: 81
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140bc3d5a969fa520800000000000000
+      internalID: 2715554690061086785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1233
+        width: 333
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d447603a341617e0800000000000000
+      internalID: -1795225161307831081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1233
+        width: 335
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7292aea616c138fd0800000000000000
+      internalID: -2340996176571389657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 1229
+        width: 143
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc0e99a6d19c65c0800000000000000
+      internalID: -4220838399598261050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 1232
+        width: 183
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13fa555815ff75f90800000000000000
+      internalID: -6964817573110763727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 1179
+        width: 296
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60df90edf4ce8b20800000000000000
+      internalID: 3138662584998154351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1325
+        width: 144
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca7ce82bdf584d00800000000000000
+      internalID: 957120315705293506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 867
+        width: 176
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5c2050d7c4657d0800000000000000
+      internalID: -2930070407719238219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 1031
+        width: 76
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097375335c673c150800000000000000
+      internalID: 5891683326872729488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 855
+        width: 461
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0320fc21f5a1c1a0800000000000000
+      internalID: -6790964307838360817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 914
+        width: 503
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df80f3e5b63f7880800000000000000
+      internalID: -8611103807667925038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 914
+        width: 436
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0f6cbe9570c4f80800000000000000
+      internalID: -8121107945266679595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 767
+        width: 137
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9978e0deb18855290800000000000000
+      internalID: -7902260317629020263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 437
+        width: 484
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09330a2a78c39f4b0800000000000000
+      internalID: -5406223324434910320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 856
+        width: 77
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4ae56b9868f8f70800000000000000
+      internalID: 9191713290514769148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 433
+        width: 487
+        height: 424
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd4f70fd6ca242b0800000000000000
+      internalID: -5601725398309188109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 454
+        width: 466
+        height: 463
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459d344fbabce1220800000000000000
+      internalID: 2458626385988802900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 767
+        width: 158
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193ba87042526ce80800000000000000
+      internalID: -8158792838259493999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 767
+        width: 297
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebb70c8484fb0980800000000000000
+      internalID: -8571488615647429663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 509
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22175534aa26f99c0800000000000000
+      internalID: -3918304667375406814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 0
+        width: 507
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9181c1abeb8aef0800000000000000
+      internalID: -96617685443929626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 0
+        width: 500
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b1f037c2c50d1e0800000000000000
+      internalID: -2175137274041263295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 416
+        width: 474
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1353006f3fe2bc5c0800000000000000
+      internalID: -4194207002626345679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wood Witch Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 0
+        width: 483
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b92eba9b2dca9250800000000000000
+      internalID: 5952295444686973366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wood Witch Cln_atlas0_0: -4603823190395702984
+      Wood Witch Cln_atlas0_1: -2794095141124948275
+      Wood Witch Cln_atlas0_10: 1250497072549951355
+      Wood Witch Cln_atlas0_11: 9173712003081766974
+      Wood Witch Cln_atlas0_12: 6058862246833746440
+      Wood Witch Cln_atlas0_13: 1901371223465600295
+      Wood Witch Cln_atlas0_14: -4087753475202651240
+      Wood Witch Cln_atlas0_15: 2715554690061086785
+      Wood Witch Cln_atlas0_16: -1795225161307831081
+      Wood Witch Cln_atlas0_17: -2340996176571389657
+      Wood Witch Cln_atlas0_18: -4220838399598261050
+      Wood Witch Cln_atlas0_19: -6964817573110763727
+      Wood Witch Cln_atlas0_2: -6509283422840011761
+      Wood Witch Cln_atlas0_20: 3138662584998154351
+      Wood Witch Cln_atlas0_21: 957120315705293506
+      Wood Witch Cln_atlas0_22: -2930070407719238219
+      Wood Witch Cln_atlas0_23: 5891683326872729488
+      Wood Witch Cln_atlas0_24: -6790964307838360817
+      Wood Witch Cln_atlas0_25: -8611103807667925038
+      Wood Witch Cln_atlas0_26: -8121107945266679595
+      Wood Witch Cln_atlas0_27: -7902260317629020263
+      Wood Witch Cln_atlas0_28: -5406223324434910320
+      Wood Witch Cln_atlas0_29: 9191713290514769148
+      Wood Witch Cln_atlas0_3: 5704075393942842792
+      Wood Witch Cln_atlas0_30: -5601725398309188109
+      Wood Witch Cln_atlas0_31: 2458626385988802900
+      Wood Witch Cln_atlas0_32: -8158792838259493999
+      Wood Witch Cln_atlas0_33: -8571488615647429663
+      Wood Witch Cln_atlas0_34: -3918304667375406814
+      Wood Witch Cln_atlas0_35: -96617685443929626
+      Wood Witch Cln_atlas0_36: -2175137274041263295
+      Wood Witch Cln_atlas0_37: -4194207002626345679
+      Wood Witch Cln_atlas0_38: 5952295444686973366
+      Wood Witch Cln_atlas0_4: 7262179494576402902
+      Wood Witch Cln_atlas0_5: -1571534405148153824
+      Wood Witch Cln_atlas0_6: 122874570093812388
+      Wood Witch Cln_atlas0_7: -3173470749768763453
+      Wood Witch Cln_atlas0_8: 4596406468828627862
+      Wood Witch Cln_atlas0_9: -9104816203902076301
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

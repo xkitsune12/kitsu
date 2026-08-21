@@ -1,0 +1,2171 @@
+fileFormatVersion: 2
+guid: 430acdf3507d35940ab542cc0b6df97f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4391911968720920052
+    second: Phantom Cln_atlas0_0
+  - first:
+      213: -7024900282241309187
+    second: Phantom Cln_atlas0_1
+  - first:
+      213: -2832076491711274305
+    second: Phantom Cln_atlas0_2
+  - first:
+      213: -4637198874259855364
+    second: Phantom Cln_atlas0_3
+  - first:
+      213: -6706029768109388083
+    second: Phantom Cln_atlas0_4
+  - first:
+      213: 8637532734097353735
+    second: Phantom Cln_atlas0_5
+  - first:
+      213: -8764289748326992502
+    second: Phantom Cln_atlas0_6
+  - first:
+      213: -7909759239816827271
+    second: Phantom Cln_atlas0_7
+  - first:
+      213: 1456564418322034684
+    second: Phantom Cln_atlas0_8
+  - first:
+      213: -3334816298209909078
+    second: Phantom Cln_atlas0_9
+  - first:
+      213: -5440270902944533249
+    second: Phantom Cln_atlas0_10
+  - first:
+      213: 5214950893676151172
+    second: Phantom Cln_atlas0_11
+  - first:
+      213: -820477667961200311
+    second: Phantom Cln_atlas0_12
+  - first:
+      213: 7335891954005834839
+    second: Phantom Cln_atlas0_13
+  - first:
+      213: -4483383797560631697
+    second: Phantom Cln_atlas0_14
+  - first:
+      213: -3935244226380180706
+    second: Phantom Cln_atlas0_15
+  - first:
+      213: 6849339987096047726
+    second: Phantom Cln_atlas0_16
+  - first:
+      213: 2133966194101388170
+    second: Phantom Cln_atlas0_17
+  - first:
+      213: 2146811792359897387
+    second: Phantom Cln_atlas0_18
+  - first:
+      213: 8941689477286977485
+    second: Phantom Cln_atlas0_19
+  - first:
+      213: -8499073906906093178
+    second: Phantom Cln_atlas0_20
+  - first:
+      213: -4075050608999637251
+    second: Phantom Cln_atlas0_21
+  - first:
+      213: -5263917902143091652
+    second: Phantom Cln_atlas0_22
+  - first:
+      213: 5223584324866062231
+    second: Phantom Cln_atlas0_23
+  - first:
+      213: 3565103203786877308
+    second: Phantom Cln_atlas0_24
+  - first:
+      213: -712078061733513024
+    second: Phantom Cln_atlas0_25
+  - first:
+      213: 7958514764350382068
+    second: Phantom Cln_atlas0_26
+  - first:
+      213: -2254258575357933805
+    second: Phantom Cln_atlas0_27
+  - first:
+      213: 2832915127418764810
+    second: Phantom Cln_atlas0_28
+  - first:
+      213: 1223701091429995800
+    second: Phantom Cln_atlas0_29
+  - first:
+      213: -7339464916038063916
+    second: Phantom Cln_atlas0_30
+  - first:
+      213: 2710278772814828874
+    second: Phantom Cln_atlas0_31
+  - first:
+      213: -6887808698810372594
+    second: Phantom Cln_atlas0_32
+  - first:
+      213: 2523003304937106235
+    second: Phantom Cln_atlas0_33
+  - first:
+      213: 6922659909828560472
+    second: Phantom Cln_atlas0_34
+  - first:
+      213: -6437846778094890295
+    second: Phantom Cln_atlas0_35
+  - first:
+      213: -8271223163322239910
+    second: Phantom Cln_atlas0_36
+  - first:
+      213: -8196966967711325409
+    second: Phantom Cln_atlas0_37
+  - first:
+      213: 584663829062384441
+    second: Phantom Cln_atlas0_38
+  - first:
+      213: -3961696645014167264
+    second: Phantom Cln_atlas0_39
+  - first:
+      213: -3418947833055030146
+    second: Phantom Cln_atlas0_40
+  - first:
+      213: 1291639212266115177
+    second: Phantom Cln_atlas0_41
+  - first:
+      213: -2881156586715049979
+    second: Phantom Cln_atlas0_42
+  - first:
+      213: 696847370295261293
+    second: Phantom Cln_atlas0_43
+  - first:
+      213: -7978455002882790281
+    second: Phantom Cln_atlas0_44
+  - first:
+      213: 8139812415792493336
+    second: Phantom Cln_atlas0_45
+  - first:
+      213: 3538089905939183332
+    second: Phantom Cln_atlas0_46
+  - first:
+      213: 6578055313396062528
+    second: Phantom Cln_atlas0_47
+  - first:
+      213: 2692659453995380534
+    second: Phantom Cln_atlas0_48
+  - first:
+      213: 8619748677917352511
+    second: Phantom Cln_atlas0_49
+  - first:
+      213: 7624753962070605660
+    second: Phantom Cln_atlas0_50
+  - first:
+      213: 1213009298324246555
+    second: Phantom Cln_atlas0_51
+  - first:
+      213: -2879226581530820265
+    second: Phantom Cln_atlas0_52
+  - first:
+      213: -7407509423390170703
+    second: Phantom Cln_atlas0_53
+  - first:
+      213: -9217470293309674226
+    second: Phantom Cln_atlas0_54
+  - first:
+      213: 5774854307354207786
+    second: Phantom Cln_atlas0_55
+  - first:
+      213: -4150189356501424572
+    second: Phantom Cln_atlas0_56
+  - first:
+      213: -4327689628398313534
+    second: Phantom Cln_atlas0_57
+  - first:
+      213: -3010171996670245651
+    second: Phantom Cln_atlas0_58
+  - first:
+      213: -8323533952072915106
+    second: Phantom Cln_atlas0_59
+  - first:
+      213: 4530004610882359033
+    second: Phantom Cln_atlas0_60
+  - first:
+      213: 8691483842562017373
+    second: Phantom Cln_atlas0_61
+  - first:
+      213: 6130987369798850040
+    second: Phantom Cln_atlas0_62
+  - first:
+      213: -7282502218138455340
+    second: Phantom Cln_atlas0_63
+  - first:
+      213: 3777022503585261198
+    second: Phantom Cln_atlas0_64
+  - first:
+      213: 1814515112992125777
+    second: Phantom Cln_atlas0_65
+  - first:
+      213: 1791460831599606677
+    second: Phantom Cln_atlas0_66
+  - first:
+      213: -9045063907819926940
+    second: Phantom Cln_atlas0_67
+  - first:
+      213: -4020242497828798990
+    second: Phantom Cln_atlas0_68
+  - first:
+      213: -2569609225129034658
+    second: Phantom Cln_atlas0_69
+  - first:
+      213: 7793399818987756780
+    second: Phantom Cln_atlas0_70
+  - first:
+      213: -3471044315049976052
+    second: Phantom Cln_atlas0_71
+  - first:
+      213: -9165876747254392693
+    second: Phantom Cln_atlas0_72
+  - first:
+      213: -8400140770458053711
+    second: Phantom Cln_atlas0_73
+  - first:
+      213: -2936470301270182939
+    second: Phantom Cln_atlas0_74
+  - first:
+      213: -2868710690407577203
+    second: Phantom Cln_atlas0_75
+  - first:
+      213: -4969703297168419494
+    second: Phantom Cln_atlas0_76
+  - first:
+      213: 8046567436281282774
+    second: Phantom Cln_atlas0_77
+  - first:
+      213: -6105110891716965627
+    second: Phantom Cln_atlas0_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1763
+        width: 183
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c026a93755bcc03c0800000000000000
+      internalID: -4391911968720920052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1762
+        width: 192
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5277ea96a828e90800000000000000
+      internalID: -7024900282241309187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1716
+        width: 122
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2a0de8f6172b8d0800000000000000
+      internalID: -2832076491711274305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1983
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf766ea513c55afb0800000000000000
+      internalID: -4637198874259855364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 2031
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce05aab4756fe2a0800000000000000
+      internalID: -6706029768109388083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 1710
+        width: 36
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c6eaf024eaed770800000000000000
+      internalID: 8637532734097353735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 1749
+        width: 224
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a853f5ab8ecfe5680800000000000000
+      internalID: -8764289748326992502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 1726
+        width: 154
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97eaadb01e3ea3290800000000000000
+      internalID: -7909759239816827271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 1722
+        width: 106
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffee8a0f91c63410800000000000000
+      internalID: 1456564418322034684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 1983
+        width: 270
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6e302de3a58b1d0800000000000000
+      internalID: -3334816298209909078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 2019
+        width: 25
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4f81400764084b0800000000000000
+      internalID: -5440270902944533249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1979
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4814ca2353a3f5840800000000000000
+      internalID: 5214950893676151172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 1707
+        width: 104
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941280778e31d94f0800000000000000
+      internalID: -820477667961200311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1712
+        width: 151
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cf92d6dd25ec560800000000000000
+      internalID: 7335891954005834839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1679
+        width: 166
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e18aaa032d7c1c0800000000000000
+      internalID: -4483383797560631697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1675
+        width: 55
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13d336d9343369c0800000000000000
+      internalID: -3935244226380180706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 1682
+        width: 140
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e601dbccd6ebd0f50800000000000000
+      internalID: 6849339987096047726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 1893
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a830b1282fe5d9d10800000000000000
+      internalID: 2133966194101388170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 1679
+        width: 131
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b293b3b63f10bcd10800000000000000
+      internalID: 2146811792359897387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 1679
+        width: 149
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfd9895433471c70800000000000000
+      internalID: 8941689477286977485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 1655
+        width: 169
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689221bcf493d0a80800000000000000
+      internalID: -8499073906906093178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 249
+        height: 1478
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe56d8cf038277c0800000000000000
+      internalID: -4075050608999637251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1265
+        width: 120
+        height: 499
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c01f3be8ec2f6b0800000000000000
+      internalID: -5263917902143091652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1265
+        width: 130
+        height: 497
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797b0f98446ed7840800000000000000
+      internalID: 5223584324866062231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1265
+        width: 149
+        height: 486
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79e251a97ac97130800000000000000
+      internalID: 3565103203786877308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1742
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8760e86c03e16f0800000000000000
+      internalID: -712078061733513024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1265
+        width: 151
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff5ecc1303527e60800000000000000
+      internalID: 7958514764350382068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1268
+        width: 154
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31789efe4c347b0e0800000000000000
+      internalID: -2254258575357933805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1264
+        width: 408
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e30a88c49805720800000000000000
+      internalID: 2832915127418764810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 1696
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81551f1c8a57bf010800000000000000
+      internalID: 1223701091429995800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1643
+        width: 272
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8eb168b8bf42a90800000000000000
+      internalID: -7339464916038063916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 1509
+        width: 253
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45d8e72f28dc9520800000000000000
+      internalID: 2710278772814828874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 1666
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0eef8a4b769960a0800000000000000
+      internalID: -6887808698810372594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1509
+        width: 244
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ba9ed6322830320800000000000000
+      internalID: 2523003304937106235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1593
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8564b2a928a321060800000000000000
+      internalID: 6922659909828560472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1263
+        width: 150
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c2d249e67c28a6a0800000000000000
+      internalID: -6437846778094890295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 1509
+        width: 170
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54f1341b56b63d80800000000000000
+      internalID: -8271223163322239910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 1276
+        width: 574
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13a4f5e8f58e3e80800000000000000
+      internalID: -8196966967711325409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 1355
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b7844a7a42d1800800000000000000
+      internalID: 584663829062384441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 1108
+        width: 270
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021e21e24e93509c0800000000000000
+      internalID: -3961696645014167264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 1275
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74d9296f057d80d0800000000000000
+      internalID: -3418947833055030146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 1025
+        width: 230
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96056192503dce110800000000000000
+      internalID: 1291639212266115177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1025
+        width: 178
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500929279531408d0800000000000000
+      internalID: -2881156586715049979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1217
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d683d11cdf2bba900800000000000000
+      internalID: 696847370295261293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1029
+        width: 140
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cabb05275d64190800000000000000
+      internalID: -7978455002882790281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1025
+        width: 238
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81330adf34c66f070800000000000000
+      internalID: 8139812415792493336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 1008
+        width: 208
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e676ea1602d91130800000000000000
+      internalID: 3538089905939183332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 1012
+        width: 227
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049d7db9472f94b50800000000000000
+      internalID: 6578055313396062528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1132
+        width: 221
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63fed70d18f3e5520800000000000000
+      internalID: 2692659453995380534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 279
+        width: 562
+        height: 751
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f322860d0cf7f9770800000000000000
+      internalID: 8619748677917352511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 287
+        width: 128
+        height: 715
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f78f0b45190d960800000000000000
+      internalID: 7624753962070605660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 625
+        width: 180
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10dcdfa78975d010800000000000000
+      internalID: 1213009298324246555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 623
+        width: 155
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7514efbcdaeea08d0800000000000000
+      internalID: -2879226581530820265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 625
+        width: 153
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b168741d6d333990800000000000000
+      internalID: -7407509423390170703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 640
+        width: 153
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0daf8fba97f41080800000000000000
+      internalID: -9217470293309674226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 896
+        width: 201
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a266b736567642050800000000000000
+      internalID: 5774854307354207786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 767
+        width: 273
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4462027d4c09766c0800000000000000
+      internalID: -4150189356501424572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 987
+        width: 271
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf1d294635f0f3c0800000000000000
+      internalID: -4327689628398313534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 522
+        width: 352
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de444a18488b936d0800000000000000
+      internalID: -3010171996670245651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 637
+        width: 198
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e576ac678fddc7c80800000000000000
+      internalID: -8323533952072915106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 547
+        width: 272
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe468e413fcdde30800000000000000
+      internalID: 4530004610882359033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 252
+        width: 96
+        height: 375
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58c4fe518a5e9870800000000000000
+      internalID: 8691483842562017373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 471
+        width: 405
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5544b8784a51550800000000000000
+      internalID: 6130987369798850040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 252
+        width: 115
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2fcd321da5fea90800000000000000
+      internalID: -7282502218138455340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 402
+        width: 200
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e862bda94fdaa6430800000000000000
+      internalID: 3777022503585261198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 402
+        width: 219
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153397da1e37e2910800000000000000
+      internalID: 1814515112992125777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 470
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b3580822c8cd810800000000000000
+      internalID: 1791460831599606677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 252
+        width: 43
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46acfa37c4a797280800000000000000
+      internalID: -9045063907819926940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 325
+        width: 273
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd3cf59fba3538c0800000000000000
+      internalID: -4020242497828798990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 252
+        width: 270
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cfd9c260ae65cd0800000000000000
+      internalID: -2569609225129034658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 258
+        width: 583
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecdb5b18d7b72c60800000000000000
+      internalID: 7793399818987756780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 287
+        width: 273
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f9ec9f59f54dfc0800000000000000
+      internalID: -3471044315049976052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_72
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 242
+        width: 278
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8893e849a34cc080800000000000000
+      internalID: -9165876747254392693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_73
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b35291a974bc6b80800000000000000
+      internalID: -8400140770458053711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_74
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 1770
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e37e4fa1df8f37d0800000000000000
+      internalID: -2936470301270182939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_75
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 252
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8904ee73da4038d0800000000000000
+      internalID: -2868710690407577203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 685
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55503d8e21180bb0800000000000000
+      internalID: -4969703297168419494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_77
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 33
+        width: 275
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d085c463762baf60800000000000000
+      internalID: 8046567436281282774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phantom Cln_atlas0_78
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 0
+        width: 277
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b87d08df9464ba0800000000000000
+      internalID: -6105110891716965627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Phantom Cln_atlas0_0: -4391911968720920052
+      Phantom Cln_atlas0_1: -7024900282241309187
+      Phantom Cln_atlas0_10: -5440270902944533249
+      Phantom Cln_atlas0_11: 5214950893676151172
+      Phantom Cln_atlas0_12: -820477667961200311
+      Phantom Cln_atlas0_13: 7335891954005834839
+      Phantom Cln_atlas0_14: -4483383797560631697
+      Phantom Cln_atlas0_15: -3935244226380180706
+      Phantom Cln_atlas0_16: 6849339987096047726
+      Phantom Cln_atlas0_17: 2133966194101388170
+      Phantom Cln_atlas0_18: 2146811792359897387
+      Phantom Cln_atlas0_19: 8941689477286977485
+      Phantom Cln_atlas0_2: -2832076491711274305
+      Phantom Cln_atlas0_20: -8499073906906093178
+      Phantom Cln_atlas0_21: -4075050608999637251
+      Phantom Cln_atlas0_22: -5263917902143091652
+      Phantom Cln_atlas0_23: 5223584324866062231
+      Phantom Cln_atlas0_24: 3565103203786877308
+      Phantom Cln_atlas0_25: -712078061733513024
+      Phantom Cln_atlas0_26: 7958514764350382068
+      Phantom Cln_atlas0_27: -2254258575357933805
+      Phantom Cln_atlas0_28: 2832915127418764810
+      Phantom Cln_atlas0_29: 1223701091429995800
+      Phantom Cln_atlas0_3: -4637198874259855364
+      Phantom Cln_atlas0_30: -7339464916038063916
+      Phantom Cln_atlas0_31: 2710278772814828874
+      Phantom Cln_atlas0_32: -6887808698810372594
+      Phantom Cln_atlas0_33: 2523003304937106235
+      Phantom Cln_atlas0_34: 6922659909828560472
+      Phantom Cln_atlas0_35: -6437846778094890295
+      Phantom Cln_atlas0_36: -8271223163322239910
+      Phantom Cln_atlas0_37: -8196966967711325409
+      Phantom Cln_atlas0_38: 584663829062384441
+      Phantom Cln_atlas0_39: -3961696645014167264
+      Phantom Cln_atlas0_4: -6706029768109388083
+      Phantom Cln_atlas0_40: -3418947833055030146
+      Phantom Cln_atlas0_41: 1291639212266115177
+      Phantom Cln_atlas0_42: -2881156586715049979
+      Phantom Cln_atlas0_43: 696847370295261293
+      Phantom Cln_atlas0_44: -7978455002882790281
+      Phantom Cln_atlas0_45: 8139812415792493336
+      Phantom Cln_atlas0_46: 3538089905939183332
+      Phantom Cln_atlas0_47: 6578055313396062528
+      Phantom Cln_atlas0_48: 2692659453995380534
+      Phantom Cln_atlas0_49: 8619748677917352511
+      Phantom Cln_atlas0_5: 8637532734097353735
+      Phantom Cln_atlas0_50: 7624753962070605660
+      Phantom Cln_atlas0_51: 1213009298324246555
+      Phantom Cln_atlas0_52: -2879226581530820265
+      Phantom Cln_atlas0_53: -7407509423390170703
+      Phantom Cln_atlas0_54: -9217470293309674226
+      Phantom Cln_atlas0_55: 5774854307354207786
+      Phantom Cln_atlas0_56: -4150189356501424572
+      Phantom Cln_atlas0_57: -4327689628398313534
+      Phantom Cln_atlas0_58: -3010171996670245651
+      Phantom Cln_atlas0_59: -8323533952072915106
+      Phantom Cln_atlas0_6: -8764289748326992502
+      Phantom Cln_atlas0_60: 4530004610882359033
+      Phantom Cln_atlas0_61: 8691483842562017373
+      Phantom Cln_atlas0_62: 6130987369798850040
+      Phantom Cln_atlas0_63: -7282502218138455340
+      Phantom Cln_atlas0_64: 3777022503585261198
+      Phantom Cln_atlas0_65: 1814515112992125777
+      Phantom Cln_atlas0_66: 1791460831599606677
+      Phantom Cln_atlas0_67: -9045063907819926940
+      Phantom Cln_atlas0_68: -4020242497828798990
+      Phantom Cln_atlas0_69: -2569609225129034658
+      Phantom Cln_atlas0_7: -7909759239816827271
+      Phantom Cln_atlas0_70: 7793399818987756780
+      Phantom Cln_atlas0_71: -3471044315049976052
+      Phantom Cln_atlas0_72: -9165876747254392693
+      Phantom Cln_atlas0_73: -8400140770458053711
+      Phantom Cln_atlas0_74: -2936470301270182939
+      Phantom Cln_atlas0_75: -2868710690407577203
+      Phantom Cln_atlas0_76: -4969703297168419494
+      Phantom Cln_atlas0_77: 8046567436281282774
+      Phantom Cln_atlas0_78: -6105110891716965627
+      Phantom Cln_atlas0_8: 1456564418322034684
+      Phantom Cln_atlas0_9: -3334816298209909078
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

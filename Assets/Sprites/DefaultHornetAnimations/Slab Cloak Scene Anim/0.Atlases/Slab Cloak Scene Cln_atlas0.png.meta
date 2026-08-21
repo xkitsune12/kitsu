@@ -1,0 +1,1885 @@
+fileFormatVersion: 2
+guid: 25649a6b5d6aed641abd7e6ad1f5e29e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4607984640030560515
+    second: Slab Cloak Scene Cln_atlas0_0
+  - first:
+      213: -7524804905300583294
+    second: Slab Cloak Scene Cln_atlas0_1
+  - first:
+      213: -6639143092127120591
+    second: Slab Cloak Scene Cln_atlas0_2
+  - first:
+      213: -6810838642416628870
+    second: Slab Cloak Scene Cln_atlas0_3
+  - first:
+      213: 4217644007909777793
+    second: Slab Cloak Scene Cln_atlas0_4
+  - first:
+      213: 2968283306173678873
+    second: Slab Cloak Scene Cln_atlas0_5
+  - first:
+      213: 796986067850005472
+    second: Slab Cloak Scene Cln_atlas0_6
+  - first:
+      213: -486113900925405655
+    second: Slab Cloak Scene Cln_atlas0_7
+  - first:
+      213: -3497419958142468499
+    second: Slab Cloak Scene Cln_atlas0_8
+  - first:
+      213: 186406095824423954
+    second: Slab Cloak Scene Cln_atlas0_9
+  - first:
+      213: -456986234904386376
+    second: Slab Cloak Scene Cln_atlas0_10
+  - first:
+      213: 790990219702264918
+    second: Slab Cloak Scene Cln_atlas0_11
+  - first:
+      213: -4872923181235357810
+    second: Slab Cloak Scene Cln_atlas0_12
+  - first:
+      213: -7143079680251125404
+    second: Slab Cloak Scene Cln_atlas0_13
+  - first:
+      213: -2540325295664398554
+    second: Slab Cloak Scene Cln_atlas0_14
+  - first:
+      213: 2757027027709637807
+    second: Slab Cloak Scene Cln_atlas0_15
+  - first:
+      213: 8925680523703812750
+    second: Slab Cloak Scene Cln_atlas0_16
+  - first:
+      213: -3439368981727503982
+    second: Slab Cloak Scene Cln_atlas0_17
+  - first:
+      213: 3142038951364104733
+    second: Slab Cloak Scene Cln_atlas0_18
+  - first:
+      213: -667000119149229938
+    second: Slab Cloak Scene Cln_atlas0_19
+  - first:
+      213: 7290493734932968446
+    second: Slab Cloak Scene Cln_atlas0_20
+  - first:
+      213: 1658741630577331405
+    second: Slab Cloak Scene Cln_atlas0_21
+  - first:
+      213: -5664638575931134321
+    second: Slab Cloak Scene Cln_atlas0_22
+  - first:
+      213: -6056122567685472702
+    second: Slab Cloak Scene Cln_atlas0_23
+  - first:
+      213: -7168217771652654563
+    second: Slab Cloak Scene Cln_atlas0_24
+  - first:
+      213: 3324684451690906605
+    second: Slab Cloak Scene Cln_atlas0_25
+  - first:
+      213: 2852257110409646285
+    second: Slab Cloak Scene Cln_atlas0_26
+  - first:
+      213: 3451777153564626410
+    second: Slab Cloak Scene Cln_atlas0_27
+  - first:
+      213: 2150807907473370591
+    second: Slab Cloak Scene Cln_atlas0_28
+  - first:
+      213: 1008485181350465654
+    second: Slab Cloak Scene Cln_atlas0_29
+  - first:
+      213: 6082479268215236307
+    second: Slab Cloak Scene Cln_atlas0_30
+  - first:
+      213: 9066323329524457723
+    second: Slab Cloak Scene Cln_atlas0_31
+  - first:
+      213: -6354056952715321139
+    second: Slab Cloak Scene Cln_atlas0_32
+  - first:
+      213: -7656234615049480021
+    second: Slab Cloak Scene Cln_atlas0_33
+  - first:
+      213: 4208996092074544121
+    second: Slab Cloak Scene Cln_atlas0_34
+  - first:
+      213: -2144519335503225338
+    second: Slab Cloak Scene Cln_atlas0_35
+  - first:
+      213: -1538207999109010802
+    second: Slab Cloak Scene Cln_atlas0_36
+  - first:
+      213: 7786951447902495522
+    second: Slab Cloak Scene Cln_atlas0_37
+  - first:
+      213: 705262626106105332
+    second: Slab Cloak Scene Cln_atlas0_38
+  - first:
+      213: -3179006292886380638
+    second: Slab Cloak Scene Cln_atlas0_39
+  - first:
+      213: -3842541628972624769
+    second: Slab Cloak Scene Cln_atlas0_40
+  - first:
+      213: 1247945205465727561
+    second: Slab Cloak Scene Cln_atlas0_41
+  - first:
+      213: 8914655591001232934
+    second: Slab Cloak Scene Cln_atlas0_42
+  - first:
+      213: 2206344942388663222
+    second: Slab Cloak Scene Cln_atlas0_43
+  - first:
+      213: -2765643177652665449
+    second: Slab Cloak Scene Cln_atlas0_44
+  - first:
+      213: 7595920565565118283
+    second: Slab Cloak Scene Cln_atlas0_45
+  - first:
+      213: -7817083467044495909
+    second: Slab Cloak Scene Cln_atlas0_46
+  - first:
+      213: -8052410243210056068
+    second: Slab Cloak Scene Cln_atlas0_47
+  - first:
+      213: 2475845200537984708
+    second: Slab Cloak Scene Cln_atlas0_48
+  - first:
+      213: -8859668335064053558
+    second: Slab Cloak Scene Cln_atlas0_49
+  - first:
+      213: 4773414887738328580
+    second: Slab Cloak Scene Cln_atlas0_50
+  - first:
+      213: -5777349051425084030
+    second: Slab Cloak Scene Cln_atlas0_51
+  - first:
+      213: 1242061001653867653
+    second: Slab Cloak Scene Cln_atlas0_52
+  - first:
+      213: 6449988461559215997
+    second: Slab Cloak Scene Cln_atlas0_53
+  - first:
+      213: -5708354232199839219
+    second: Slab Cloak Scene Cln_atlas0_54
+  - first:
+      213: 8032402539712051210
+    second: Slab Cloak Scene Cln_atlas0_55
+  - first:
+      213: 1442386871684132438
+    second: Slab Cloak Scene Cln_atlas0_56
+  - first:
+      213: -7534683992375654520
+    second: Slab Cloak Scene Cln_atlas0_57
+  - first:
+      213: 7004838315598016931
+    second: Slab Cloak Scene Cln_atlas0_58
+  - first:
+      213: -4104002729858684380
+    second: Slab Cloak Scene Cln_atlas0_59
+  - first:
+      213: -7689488545653169763
+    second: Slab Cloak Scene Cln_atlas0_60
+  - first:
+      213: 4169339036585808833
+    second: Slab Cloak Scene Cln_atlas0_61
+  - first:
+      213: 2466878038836399492
+    second: Slab Cloak Scene Cln_atlas0_62
+  - first:
+      213: 4538069507185837299
+    second: Slab Cloak Scene Cln_atlas0_63
+  - first:
+      213: -3509006744355861369
+    second: Slab Cloak Scene Cln_atlas0_64
+  - first:
+      213: -9172628025207384230
+    second: Slab Cloak Scene Cln_atlas0_65
+  - first:
+      213: -8113765885133138418
+    second: Slab Cloak Scene Cln_atlas0_66
+  - first:
+      213: -3520453504041129482
+    second: Slab Cloak Scene Cln_atlas0_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2678
+        width: 257
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfea58052662d00c0800000000000000
+      internalID: -4607984640030560515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2462
+        width: 269
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c11778ec5829790800000000000000
+      internalID: -7524804905300583294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 2460
+        width: 218
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13346cc88860dd3a0800000000000000
+      internalID: -6639143092127120591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 2594
+        width: 256
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bc040175a0b71a0800000000000000
+      internalID: -6810838642416628870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 2551
+        width: 220
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181648011e4188a30800000000000000
+      internalID: 4217644007909777793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 2534
+        width: 220
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9154439b0f5713920800000000000000
+      internalID: 2968283306173678873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 2589
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb82292b967f0b00800000000000000
+      internalID: 796986067850005472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2141
+        width: 298
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92636fe8bf9f049f0800000000000000
+      internalID: -486113900925405655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 2197
+        width: 223
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e7e84041ba67fc0800000000000000
+      internalID: -3497419958142468499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 2322
+        width: 281
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c05954b5f369200800000000000000
+      internalID: 186406095824423954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 2011
+        width: 295
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4e749c07578a9f0800000000000000
+      internalID: -456986234904386376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 2273
+        width: 287
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654692af9692afa00800000000000000
+      internalID: 790990219702264918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 2266
+        width: 218
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8733bc3f26ef5cb0800000000000000
+      internalID: -4872923181235357810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 2303
+        width: 188
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461225060eeaedc90800000000000000
+      internalID: -7143079680251125404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 2156
+        width: 236
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ffbf15a93febcd0800000000000000
+      internalID: -2540325295664398554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 2156
+        width: 191
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4b8ce697de24620800000000000000
+      internalID: 2757027027709637807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1833
+        width: 314
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e820df165236edb70800000000000000
+      internalID: 8925680523703812750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1924
+        width: 223
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29992a83228e440d0800000000000000
+      internalID: -3439368981727503982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1980
+        width: 314
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d129f7e67c3ca9b20800000000000000
+      internalID: 3142038951364104733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 2011
+        width: 259
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8887f0fce65eb6f0800000000000000
+      internalID: -667000119149229938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 2035
+        width: 214
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3f3ebdc690d2560800000000000000
+      internalID: 7290493734932968446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 1740
+        width: 203
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccc6b089b8050710800000000000000
+      internalID: 1658741630577331405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 1881
+        width: 330
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e66ac4a392361b0800000000000000
+      internalID: -5664638575931134321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1526
+        width: 316
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e71e48c9454fba0800000000000000
+      internalID: -6056122567685472702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1634
+        width: 245
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a50006aef558c90800000000000000
+      internalID: -7168217771652654563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1672
+        width: 280
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de30d45d4e6a32e20800000000000000
+      internalID: 3324684451690906605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1681
+        width: 582
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc09c02eab0459720800000000000000
+      internalID: 2852257110409646285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1400
+        width: 344
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed470a680d27ef20800000000000000
+      internalID: 3451777153564626410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 1436
+        width: 109
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd2d09756439dd10800000000000000
+      internalID: 2150807907473370591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 1443
+        width: 225
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670d3a3edebdefd00800000000000000
+      internalID: 1008485181350465654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1614
+        width: 389
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6a5a70bae496450800000000000000
+      internalID: 6082479268215236307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1222
+        width: 317
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf06423680d02dd70800000000000000
+      internalID: 9066323329524457723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1283
+        width: 250
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc06dc2eddad1d7a0800000000000000
+      internalID: -6354056952715321139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1043
+        width: 173
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba81dec9e279fb590800000000000000
+      internalID: -7656234615049480021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1331
+        width: 282
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb4c1145ab596a30800000000000000
+      internalID: 4208996092074544121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1125
+        width: 372
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e9f59c6032d32e0800000000000000
+      internalID: -2144519335503225338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 1100
+        width: 92
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a617e79ff27aae0800000000000000
+      internalID: -1538207999109010802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 1100
+        width: 235
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2232177b51fc01c60800000000000000
+      internalID: 7786951447902495522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 1214
+        width: 261
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fdd96e2f9899c900800000000000000
+      internalID: 705262626106105332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 911
+        width: 316
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af96c5ae96e1e3d0800000000000000
+      internalID: -3179006292886380638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 932
+        width: 250
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f749f624fbc8caac0800000000000000
+      internalID: -3842541628972624769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 847
+        width: 41
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942cfee6d87915110800000000000000
+      internalID: 1247945205465727561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1007
+        width: 138
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6261494370837bb70800000000000000
+      internalID: 8914655591001232934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 768
+        width: 59
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b35e0f09038e9e10800000000000000
+      internalID: 2206344942388663222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 831
+        width: 364
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793c784de267e99d0800000000000000
+      internalID: -2765643177652665449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 704
+        width: 278
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47d79c62812a6960800000000000000
+      internalID: 7595920565565118283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 828
+        width: 285
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdddb3fd004248390800000000000000
+      internalID: -7817083467044495909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 340
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e6fbb1c87104090800000000000000
+      internalID: -8052410243210056068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 636
+        width: 222
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce1ce0a718fb5220800000000000000
+      internalID: 2475845200537984708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 891
+        width: 17
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac80bbcf6922c0580800000000000000
+      internalID: -8859668335064053558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 790
+        width: 14
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406443dbc839e3240800000000000000
+      internalID: 4773414887738328580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 704
+        width: 106
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d2e5eb5abb2dfa0800000000000000
+      internalID: -5777349051425084030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 356
+        width: 375
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584d1f876efac3110800000000000000
+      internalID: 1242061001653867653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 356
+        width: 185
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77fa901556f28950800000000000000
+      internalID: 6449988461559215997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 465
+        width: 43
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0281a9e11ad7c0b0800000000000000
+      internalID: -5708354232199839219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 444
+        width: 30
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a087b786d83d87f60800000000000000
+      internalID: 8032402539712051210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 335
+        width: 57
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e6b6bb733640410800000000000000
+      internalID: 1442386871684132438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 434
+        width: 33
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88780a354dc6f6790800000000000000
+      internalID: -7534683992375654520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 539
+        width: 394
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1f346b55f263160800000000000000
+      internalID: 7004838315598016931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 267
+        width: 440
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a2a89d247ab07c0800000000000000
+      internalID: -4104002729858684380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 319
+        width: 305
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9168eb88e2794590800000000000000
+      internalID: -7689488545653169763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 445
+        width: 299
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3dddf73c77cd930800000000000000
+      internalID: 4169339036585808833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 570
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d4e09918c1c3220800000000000000
+      internalID: 2466878038836399492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 335
+        width: 53
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f408dd4c267afe30800000000000000
+      internalID: 4538069507185837299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 0
+        width: 273
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c083025f08d4fc0800000000000000
+      internalID: -3509006744355861369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 0
+        width: 367
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5798b4e86744b080800000000000000
+      internalID: -9172628025207384230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 0
+        width: 446
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06d4f18aec166f80800000000000000
+      internalID: -8113765885133138418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Cloak Scene Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 0
+        width: 373
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f96953b036d42fc0800000000000000
+      internalID: -3520453504041129482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slab Cloak Scene Cln_atlas0_0: -4607984640030560515
+      Slab Cloak Scene Cln_atlas0_1: -7524804905300583294
+      Slab Cloak Scene Cln_atlas0_10: -456986234904386376
+      Slab Cloak Scene Cln_atlas0_11: 790990219702264918
+      Slab Cloak Scene Cln_atlas0_12: -4872923181235357810
+      Slab Cloak Scene Cln_atlas0_13: -7143079680251125404
+      Slab Cloak Scene Cln_atlas0_14: -2540325295664398554
+      Slab Cloak Scene Cln_atlas0_15: 2757027027709637807
+      Slab Cloak Scene Cln_atlas0_16: 8925680523703812750
+      Slab Cloak Scene Cln_atlas0_17: -3439368981727503982
+      Slab Cloak Scene Cln_atlas0_18: 3142038951364104733
+      Slab Cloak Scene Cln_atlas0_19: -667000119149229938
+      Slab Cloak Scene Cln_atlas0_2: -6639143092127120591
+      Slab Cloak Scene Cln_atlas0_20: 7290493734932968446
+      Slab Cloak Scene Cln_atlas0_21: 1658741630577331405
+      Slab Cloak Scene Cln_atlas0_22: -5664638575931134321
+      Slab Cloak Scene Cln_atlas0_23: -6056122567685472702
+      Slab Cloak Scene Cln_atlas0_24: -7168217771652654563
+      Slab Cloak Scene Cln_atlas0_25: 3324684451690906605
+      Slab Cloak Scene Cln_atlas0_26: 2852257110409646285
+      Slab Cloak Scene Cln_atlas0_27: 3451777153564626410
+      Slab Cloak Scene Cln_atlas0_28: 2150807907473370591
+      Slab Cloak Scene Cln_atlas0_29: 1008485181350465654
+      Slab Cloak Scene Cln_atlas0_3: -6810838642416628870
+      Slab Cloak Scene Cln_atlas0_30: 6082479268215236307
+      Slab Cloak Scene Cln_atlas0_31: 9066323329524457723
+      Slab Cloak Scene Cln_atlas0_32: -6354056952715321139
+      Slab Cloak Scene Cln_atlas0_33: -7656234615049480021
+      Slab Cloak Scene Cln_atlas0_34: 4208996092074544121
+      Slab Cloak Scene Cln_atlas0_35: -2144519335503225338
+      Slab Cloak Scene Cln_atlas0_36: -1538207999109010802
+      Slab Cloak Scene Cln_atlas0_37: 7786951447902495522
+      Slab Cloak Scene Cln_atlas0_38: 705262626106105332
+      Slab Cloak Scene Cln_atlas0_39: -3179006292886380638
+      Slab Cloak Scene Cln_atlas0_4: 4217644007909777793
+      Slab Cloak Scene Cln_atlas0_40: -3842541628972624769
+      Slab Cloak Scene Cln_atlas0_41: 1247945205465727561
+      Slab Cloak Scene Cln_atlas0_42: 8914655591001232934
+      Slab Cloak Scene Cln_atlas0_43: 2206344942388663222
+      Slab Cloak Scene Cln_atlas0_44: -2765643177652665449
+      Slab Cloak Scene Cln_atlas0_45: 7595920565565118283
+      Slab Cloak Scene Cln_atlas0_46: -7817083467044495909
+      Slab Cloak Scene Cln_atlas0_47: -8052410243210056068
+      Slab Cloak Scene Cln_atlas0_48: 2475845200537984708
+      Slab Cloak Scene Cln_atlas0_49: -8859668335064053558
+      Slab Cloak Scene Cln_atlas0_5: 2968283306173678873
+      Slab Cloak Scene Cln_atlas0_50: 4773414887738328580
+      Slab Cloak Scene Cln_atlas0_51: -5777349051425084030
+      Slab Cloak Scene Cln_atlas0_52: 1242061001653867653
+      Slab Cloak Scene Cln_atlas0_53: 6449988461559215997
+      Slab Cloak Scene Cln_atlas0_54: -5708354232199839219
+      Slab Cloak Scene Cln_atlas0_55: 8032402539712051210
+      Slab Cloak Scene Cln_atlas0_56: 1442386871684132438
+      Slab Cloak Scene Cln_atlas0_57: -7534683992375654520
+      Slab Cloak Scene Cln_atlas0_58: 7004838315598016931
+      Slab Cloak Scene Cln_atlas0_59: -4104002729858684380
+      Slab Cloak Scene Cln_atlas0_6: 796986067850005472
+      Slab Cloak Scene Cln_atlas0_60: -7689488545653169763
+      Slab Cloak Scene Cln_atlas0_61: 4169339036585808833
+      Slab Cloak Scene Cln_atlas0_62: 2466878038836399492
+      Slab Cloak Scene Cln_atlas0_63: 4538069507185837299
+      Slab Cloak Scene Cln_atlas0_64: -3509006744355861369
+      Slab Cloak Scene Cln_atlas0_65: -9172628025207384230
+      Slab Cloak Scene Cln_atlas0_66: -8113765885133138418
+      Slab Cloak Scene Cln_atlas0_67: -3520453504041129482
+      Slab Cloak Scene Cln_atlas0_7: -486113900925405655
+      Slab Cloak Scene Cln_atlas0_8: -3497419958142468499
+      Slab Cloak Scene Cln_atlas0_9: 186406095824423954
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

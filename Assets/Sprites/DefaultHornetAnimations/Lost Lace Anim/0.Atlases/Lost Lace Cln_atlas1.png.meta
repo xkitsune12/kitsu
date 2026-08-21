@@ -1,0 +1,1209 @@
+fileFormatVersion: 2
+guid: 3c7011a153bbd4c48aa2ae4cb926735a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 87621209592542229
+    second: Lost Lace Cln_atlas1_0
+  - first:
+      213: -9073911984595923627
+    second: Lost Lace Cln_atlas1_1
+  - first:
+      213: -452728523710527540
+    second: Lost Lace Cln_atlas1_2
+  - first:
+      213: -1803722727645304880
+    second: Lost Lace Cln_atlas1_3
+  - first:
+      213: 8423877624181019097
+    second: Lost Lace Cln_atlas1_4
+  - first:
+      213: 6832195642510946362
+    second: Lost Lace Cln_atlas1_5
+  - first:
+      213: -850090590966922526
+    second: Lost Lace Cln_atlas1_6
+  - first:
+      213: -4357421018660211656
+    second: Lost Lace Cln_atlas1_7
+  - first:
+      213: -6012255198242942956
+    second: Lost Lace Cln_atlas1_8
+  - first:
+      213: -99184643763827786
+    second: Lost Lace Cln_atlas1_9
+  - first:
+      213: 3230386807064635399
+    second: Lost Lace Cln_atlas1_10
+  - first:
+      213: 2224042370260242934
+    second: Lost Lace Cln_atlas1_11
+  - first:
+      213: -7880470583863470380
+    second: Lost Lace Cln_atlas1_12
+  - first:
+      213: 731067753271435515
+    second: Lost Lace Cln_atlas1_13
+  - first:
+      213: 4036360799806866798
+    second: Lost Lace Cln_atlas1_14
+  - first:
+      213: -4359900637511111607
+    second: Lost Lace Cln_atlas1_15
+  - first:
+      213: 3857346176076552621
+    second: Lost Lace Cln_atlas1_16
+  - first:
+      213: 4514978884963024113
+    second: Lost Lace Cln_atlas1_17
+  - first:
+      213: -471034874244392264
+    second: Lost Lace Cln_atlas1_18
+  - first:
+      213: 4162829443705402355
+    second: Lost Lace Cln_atlas1_19
+  - first:
+      213: 7822218736979830499
+    second: Lost Lace Cln_atlas1_20
+  - first:
+      213: 2554250616017157429
+    second: Lost Lace Cln_atlas1_21
+  - first:
+      213: 4835936113142806666
+    second: Lost Lace Cln_atlas1_22
+  - first:
+      213: 6589190075033262517
+    second: Lost Lace Cln_atlas1_23
+  - first:
+      213: -1144983667886661693
+    second: Lost Lace Cln_atlas1_24
+  - first:
+      213: -2921856358116569584
+    second: Lost Lace Cln_atlas1_25
+  - first:
+      213: 6866781068893060162
+    second: Lost Lace Cln_atlas1_26
+  - first:
+      213: 5717426864154668447
+    second: Lost Lace Cln_atlas1_27
+  - first:
+      213: 3547320884989491868
+    second: Lost Lace Cln_atlas1_28
+  - first:
+      213: 3338914466710065265
+    second: Lost Lace Cln_atlas1_29
+  - first:
+      213: 8010000318958379316
+    second: Lost Lace Cln_atlas1_30
+  - first:
+      213: -2732103403396939293
+    second: Lost Lace Cln_atlas1_31
+  - first:
+      213: -4050630144566632392
+    second: Lost Lace Cln_atlas1_32
+  - first:
+      213: 2544668287370946971
+    second: Lost Lace Cln_atlas1_33
+  - first:
+      213: -6598705913285060543
+    second: Lost Lace Cln_atlas1_34
+  - first:
+      213: 7730808110551771035
+    second: Lost Lace Cln_atlas1_35
+  - first:
+      213: 6894427328905709756
+    second: Lost Lace Cln_atlas1_36
+  - first:
+      213: -6178033076596278546
+    second: Lost Lace Cln_atlas1_37
+  - first:
+      213: -5532201600572376929
+    second: Lost Lace Cln_atlas1_38
+  - first:
+      213: 6540467106527701508
+    second: Lost Lace Cln_atlas1_39
+  - first:
+      213: -5176609783515512655
+    second: Lost Lace Cln_atlas1_40
+  - first:
+      213: -7344227304014875144
+    second: Lost Lace Cln_atlas1_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 815
+        width: 122
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514bd80a60b473100800000000000000
+      internalID: 87621209592542229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 902
+        width: 157
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d000b202df21280800000000000000
+      internalID: -9073911984595923627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_2
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1024
+        width: 163
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc70c8c6ec597b9f0800000000000000
+      internalID: -452728523710527540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_3
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 774
+        width: 174
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d727695cb3e7f6e0800000000000000
+      internalID: -1803722727645304880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_4
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 917
+        width: 127
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1dbac4110a7e470800000000000000
+      internalID: 8423877624181019097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_5
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 909
+        width: 142
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3036d30db5d0de50800000000000000
+      internalID: 6832195642510946362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 754
+        width: 160
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2c38a8c1fd334f0800000000000000
+      internalID: -850090590966922526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_7
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 781
+        width: 156
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834ffed8ba45783c0800000000000000
+      internalID: -4357421018660211656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_8
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 907
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410dbb160cd209ca0800000000000000
+      internalID: -6012255198242942956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_9
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 777
+        width: 154
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb884d8710af9ef0800000000000000
+      internalID: -99184643763827786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_10
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 904
+        width: 160
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708223a8fa3a4dc20800000000000000
+      internalID: 3230386807064635399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 657
+        width: 132
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f197c490c26dde10800000000000000
+      internalID: 2224042370260242934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_12
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 623
+        width: 160
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d617e9a1c1f2a290800000000000000
+      internalID: -7880470583863470380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_13
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 630
+        width: 159
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0ac7c8f36452a00800000000000000
+      internalID: 731067753271435515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_14
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 629
+        width: 159
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65ccc903c8040830800000000000000
+      internalID: 4036360799806866798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_15
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 758
+        width: 150
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ca62d48758e73c0800000000000000
+      internalID: -4359900637511111607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_16
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 616
+        width: 166
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da911c8f8eb088530800000000000000
+      internalID: 3857346176076552621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 493
+        width: 137
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc3c9edf5d68ae30800000000000000
+      internalID: 4514978884963024113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 609
+        width: 164
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba97db074c8679f0800000000000000
+      internalID: -471034874244392264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_19
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 459
+        width: 162
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3f89cc25755c930800000000000000
+      internalID: 4162829443705402355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_20
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 473
+        width: 160
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e666155f7a1e8c60800000000000000
+      internalID: 7822218736979830499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_21
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 486
+        width: 165
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d760bf665827320800000000000000
+      internalID: 2554250616017157429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_22
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 481
+        width: 164
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a883c54e542bc1340800000000000000
+      internalID: 4835936113142806666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_23
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 474
+        width: 176
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b913e35671817b50800000000000000
+      internalID: 6589190075033262517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 317
+        width: 138
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfddf1ab633c10f0800000000000000
+      internalID: -1144983667886661693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_25
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 323
+        width: 162
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01eceb97f1b7377d0800000000000000
+      internalID: -2921856358116569584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_26
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 338
+        width: 163
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c7fb91005bb4f50800000000000000
+      internalID: 6866781068893060162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_27
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 162
+        width: 212
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9de633d071685f40800000000000000
+      internalID: 5717426864154668447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_28
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 313
+        width: 164
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a7f16ec8d9a3130800000000000000
+      internalID: 3547320884989491868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_29
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 471
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1709aa36405365e20800000000000000
+      internalID: 3338914466710065265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 170
+        width: 166
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431a74ee9dc392f60800000000000000
+      internalID: 8010000318958379316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_31
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 310
+        width: 165
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1c3ee0e6e951ad0800000000000000
+      internalID: -2732103403396939293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_32
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 170
+        width: 169
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830ed9c385549c7c0800000000000000
+      internalID: -4050630144566632392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_33
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 163
+        width: 183
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9962fb335a705320800000000000000
+      internalID: 2544668287370946971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_34
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 163
+        width: 154
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148df5deeefac64a0800000000000000
+      internalID: -6598705913285060543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_35
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 165
+        width: 160
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97a5285409594b60800000000000000
+      internalID: 7730808110551771035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 172
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb88b2d902dedaf50800000000000000
+      internalID: 6894427328905709756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_37
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 2
+        width: 173
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea7dd246a7334aa0800000000000000
+      internalID: -6178033076596278546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_38
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 171
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98390484fba933b0800000000000000
+      internalID: -5532201600572376929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_39
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 0
+        width: 171
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ae5b53e2864ca50800000000000000
+      internalID: 6540467106527701508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_40
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 0
+        width: 174
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b00fb824dcf828b0800000000000000
+      internalID: -5176609783515512655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lost Lace Cln_atlas1_41
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 0
+        width: 173
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5f77aad20141a90800000000000000
+      internalID: -7344227304014875144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lost Lace Cln_atlas1_0: 87621209592542229
+      Lost Lace Cln_atlas1_1: -9073911984595923627
+      Lost Lace Cln_atlas1_10: 3230386807064635399
+      Lost Lace Cln_atlas1_11: 2224042370260242934
+      Lost Lace Cln_atlas1_12: -7880470583863470380
+      Lost Lace Cln_atlas1_13: 731067753271435515
+      Lost Lace Cln_atlas1_14: 4036360799806866798
+      Lost Lace Cln_atlas1_15: -4359900637511111607
+      Lost Lace Cln_atlas1_16: 3857346176076552621
+      Lost Lace Cln_atlas1_17: 4514978884963024113
+      Lost Lace Cln_atlas1_18: -471034874244392264
+      Lost Lace Cln_atlas1_19: 4162829443705402355
+      Lost Lace Cln_atlas1_2: -452728523710527540
+      Lost Lace Cln_atlas1_20: 7822218736979830499
+      Lost Lace Cln_atlas1_21: 2554250616017157429
+      Lost Lace Cln_atlas1_22: 4835936113142806666
+      Lost Lace Cln_atlas1_23: 6589190075033262517
+      Lost Lace Cln_atlas1_24: -1144983667886661693
+      Lost Lace Cln_atlas1_25: -2921856358116569584
+      Lost Lace Cln_atlas1_26: 6866781068893060162
+      Lost Lace Cln_atlas1_27: 5717426864154668447
+      Lost Lace Cln_atlas1_28: 3547320884989491868
+      Lost Lace Cln_atlas1_29: 3338914466710065265
+      Lost Lace Cln_atlas1_3: -1803722727645304880
+      Lost Lace Cln_atlas1_30: 8010000318958379316
+      Lost Lace Cln_atlas1_31: -2732103403396939293
+      Lost Lace Cln_atlas1_32: -4050630144566632392
+      Lost Lace Cln_atlas1_33: 2544668287370946971
+      Lost Lace Cln_atlas1_34: -6598705913285060543
+      Lost Lace Cln_atlas1_35: 7730808110551771035
+      Lost Lace Cln_atlas1_36: 6894427328905709756
+      Lost Lace Cln_atlas1_37: -6178033076596278546
+      Lost Lace Cln_atlas1_38: -5532201600572376929
+      Lost Lace Cln_atlas1_39: 6540467106527701508
+      Lost Lace Cln_atlas1_4: 8423877624181019097
+      Lost Lace Cln_atlas1_40: -5176609783515512655
+      Lost Lace Cln_atlas1_41: -7344227304014875144
+      Lost Lace Cln_atlas1_5: 6832195642510946362
+      Lost Lace Cln_atlas1_6: -850090590966922526
+      Lost Lace Cln_atlas1_7: -4357421018660211656
+      Lost Lace Cln_atlas1_8: -6012255198242942956
+      Lost Lace Cln_atlas1_9: -99184643763827786
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

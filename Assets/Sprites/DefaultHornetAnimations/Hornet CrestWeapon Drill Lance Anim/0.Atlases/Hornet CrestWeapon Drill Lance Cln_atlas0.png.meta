@@ -1,0 +1,3185 @@
+fileFormatVersion: 2
+guid: 422452007cfe76847810392df6134849
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -169274627937343819
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_0
+  - first:
+      213: -51555415486933267
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_1
+  - first:
+      213: 7427500848692125408
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_2
+  - first:
+      213: 1499126162360081110
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_3
+  - first:
+      213: -2002900938336625536
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_4
+  - first:
+      213: 6066802834058102620
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_5
+  - first:
+      213: -4430302600955949111
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_6
+  - first:
+      213: 5679696474278468783
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_7
+  - first:
+      213: 3160397376794234423
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_8
+  - first:
+      213: 8852316183139256743
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_9
+  - first:
+      213: -4649803004591984038
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_10
+  - first:
+      213: -9050460932729138598
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_11
+  - first:
+      213: 1760206650334661967
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_12
+  - first:
+      213: 4321487810499612226
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_13
+  - first:
+      213: -2653302321949463273
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_14
+  - first:
+      213: 3949642772817086437
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_15
+  - first:
+      213: -8268512558116844503
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_16
+  - first:
+      213: -2914402448679043937
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_17
+  - first:
+      213: -8224841277302037513
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_18
+  - first:
+      213: -4191174595101658536
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_19
+  - first:
+      213: 981069951346307541
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_20
+  - first:
+      213: -7605024312829776084
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_21
+  - first:
+      213: 5804977927525703739
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_22
+  - first:
+      213: 4531275051651939012
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_23
+  - first:
+      213: 7346962571053177051
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_24
+  - first:
+      213: 4767437317319073780
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_25
+  - first:
+      213: 1160277219716158541
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_26
+  - first:
+      213: 4046276531126819778
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_27
+  - first:
+      213: -6290382709605242973
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_28
+  - first:
+      213: -1008456131015799560
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_29
+  - first:
+      213: 8543402658029843832
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_30
+  - first:
+      213: -724663913858464755
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_31
+  - first:
+      213: 1401070154463964302
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_32
+  - first:
+      213: 2838968913693650968
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_33
+  - first:
+      213: 8676171016569398292
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_34
+  - first:
+      213: 3514668278518051904
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_35
+  - first:
+      213: 3889932972929593157
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_36
+  - first:
+      213: 273103492982692160
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_37
+  - first:
+      213: -1417332554097044335
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_38
+  - first:
+      213: -236846338024701038
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_39
+  - first:
+      213: -197588379983485932
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_40
+  - first:
+      213: 5258831720680315946
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_41
+  - first:
+      213: -6079399187940955738
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_42
+  - first:
+      213: -156946001159079005
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_43
+  - first:
+      213: 4877007927444083973
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_44
+  - first:
+      213: 4460649113052685433
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_45
+  - first:
+      213: 3199762954080342209
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_46
+  - first:
+      213: 7551190668167271326
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_47
+  - first:
+      213: 6004060945547789925
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_48
+  - first:
+      213: 567580916913896582
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_49
+  - first:
+      213: 9127110948497573380
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_50
+  - first:
+      213: -4909749453004409813
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_51
+  - first:
+      213: 5299678279660767151
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_52
+  - first:
+      213: 2149400048418089571
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_53
+  - first:
+      213: -4148734173061132969
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_54
+  - first:
+      213: 80196838152182554
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_55
+  - first:
+      213: -1559328715372593093
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_56
+  - first:
+      213: 3174452692418379359
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_57
+  - first:
+      213: -1222400763597107955
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_58
+  - first:
+      213: -1343432746574992146
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_59
+  - first:
+      213: 8823711987737094433
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_60
+  - first:
+      213: 4616248190206829980
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_61
+  - first:
+      213: 8698683380442425128
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_62
+  - first:
+      213: -3474386662942186147
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_63
+  - first:
+      213: -6919549370320322643
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_64
+  - first:
+      213: -620451200227495653
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_65
+  - first:
+      213: 6208787782376743119
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_66
+  - first:
+      213: 150620151624039184
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_67
+  - first:
+      213: -299123192171848161
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_68
+  - first:
+      213: -1314989351050899878
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_69
+  - first:
+      213: 2337364765563444192
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_70
+  - first:
+      213: -2166566230537836817
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_71
+  - first:
+      213: 7979606287685042550
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_72
+  - first:
+      213: 775664762275221305
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_73
+  - first:
+      213: 4019865544777934878
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_74
+  - first:
+      213: -4186242311529519377
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_75
+  - first:
+      213: 1867213512456589290
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_76
+  - first:
+      213: -3116648827454946841
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_77
+  - first:
+      213: 444920861073327310
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_78
+  - first:
+      213: -8496538797388771328
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_79
+  - first:
+      213: 918517440277771218
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_80
+  - first:
+      213: 6519331458056674182
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_81
+  - first:
+      213: -3304145471897808773
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_82
+  - first:
+      213: 4438657476360623912
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_83
+  - first:
+      213: 5281950262933449937
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_84
+  - first:
+      213: 4547293406856295060
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_85
+  - first:
+      213: 223294372806808797
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_86
+  - first:
+      213: 1223123934101063
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_87
+  - first:
+      213: -1678429983545771007
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_88
+  - first:
+      213: 6427794959348205228
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_89
+  - first:
+      213: 1142588070589053960
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_90
+  - first:
+      213: -9023562219196671552
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_91
+  - first:
+      213: 3716710370685166952
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_92
+  - first:
+      213: 873589304141077920
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_93
+  - first:
+      213: -3821117224152557954
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_94
+  - first:
+      213: 6388553575653829437
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_95
+  - first:
+      213: 3246884973703528410
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_96
+  - first:
+      213: 5920017562857511591
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_97
+  - first:
+      213: 2599626289788878975
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_98
+  - first:
+      213: 5981946462694670722
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_99
+  - first:
+      213: 7677669040150206573
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_100
+  - first:
+      213: -1743997785069658698
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_101
+  - first:
+      213: 1198429211874100304
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_102
+  - first:
+      213: -5906729812901165793
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_103
+  - first:
+      213: 1605392205247291453
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_104
+  - first:
+      213: 6947391279467169938
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_105
+  - first:
+      213: 7983263712819448012
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_106
+  - first:
+      213: -2337566931573268083
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_107
+  - first:
+      213: 3375350694318782746
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_108
+  - first:
+      213: -658443312141060859
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_109
+  - first:
+      213: 1406164883077538149
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_110
+  - first:
+      213: 422131462733723041
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_111
+  - first:
+      213: -7150233391721917516
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_112
+  - first:
+      213: 5777989838419176614
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_113
+  - first:
+      213: 1388875542584422579
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_114
+  - first:
+      213: 6505303444673960793
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_115
+  - first:
+      213: -4208194336251722272
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_116
+  - first:
+      213: 5038692191234912298
+    second: Hornet CrestWeapon Drill Lance Cln_atlas0_117
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1438
+        width: 144
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6ee4c6f9d96adf0800000000000000
+      internalID: -169274627937343819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1486
+        width: 108
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de657ad6f96d84ff0800000000000000
+      internalID: -51555415486933267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 1570
+        width: 114
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eed4375ba8c31760800000000000000
+      internalID: 7427500848692125408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 1465
+        width: 131
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da97fc4d47fdc410800000000000000
+      internalID: 1499126162360081110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1551
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c162a55344434e0800000000000000
+      internalID: -2002900938336625536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 1470
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57cd56c80d913450800000000000000
+      internalID: 6066802834058102620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 1144
+        width: 216
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf0886d1476482c0800000000000000
+      internalID: -4430302600955949111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 1352
+        width: 142
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac186dd9d552de40800000000000000
+      internalID: 5679696474278468783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1340
+        width: 151
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e85e07bacfbdb20800000000000000
+      internalID: 3160397376794234423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 1437
+        width: 61
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9057fbaaeb9da70800000000000000
+      internalID: 8852316183139256743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 1346
+        width: 168
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5230c39dc4987fb0800000000000000
+      internalID: -4649803004591984038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 1246
+        width: 146
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52112babbd466280800000000000000
+      internalID: -9050460932729138598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1025
+        width: 191
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d4a7c5f928d6810800000000000000
+      internalID: 1760206650334661967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 1414
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e8206744209fb30800000000000000
+      internalID: 4321487810499612226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 1404
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71dab7298939d2bd0800000000000000
+      internalID: -2653302321949463273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 1262
+        width: 182
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7837ffc23ffc630800000000000000
+      internalID: 3949642772817086437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1403
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cc69803a7504d80800000000000000
+      internalID: -8268512558116844503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1013
+        width: 161
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cf4f10a66fd87d0800000000000000
+      internalID: -2914402448679043937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1060
+        width: 119
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f321747f6e7bdd80800000000000000
+      internalID: -8224841277302037513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1044
+        width: 146
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852f25b59e4f5d5c0800000000000000
+      internalID: -4191174595101658536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1148
+        width: 130
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d17ecd3ce57d9d00800000000000000
+      internalID: 981069951346307541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 1158
+        width: 165
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f629d3ea6857690800000000000000
+      internalID: -7605024312829776084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 972
+        width: 173
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3027234bac6f8050800000000000000
+      internalID: 5804977927525703739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 1088
+        width: 191
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cabd49d6a252ee30800000000000000
+      internalID: 4531275051651939012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 973
+        width: 93
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd817b15887a5f560800000000000000
+      internalID: 7346962571053177051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 1905
+        y: 1140
+        width: 142
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff9ebb2bf6592240800000000000000
+      internalID: 4767437317319073780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 815
+        width: 198
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44d822ebf12a1010800000000000000
+      internalID: 1160277219716158541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 782
+        width: 203
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb50d42113472830800000000000000
+      internalID: 4046276531126819778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 843
+        width: 287
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a768b4e04214b8a0800000000000000
+      internalID: -6290382709605242973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 931
+        width: 192
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc0d3bed7e3102f0800000000000000
+      internalID: -1008456131015799560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 744
+        width: 104
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8753ffcd373409670800000000000000
+      internalID: 8543402658029843832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 875
+        width: 188
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d040ce0820a71f5f0800000000000000
+      internalID: -724663913858464755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 828
+        width: 117
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ce93ed1e9917310800000000000000
+      internalID: 1401070154463964302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 752
+        width: 171
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810361d7f2b066720800000000000000
+      internalID: 2838968913693650968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 953
+        width: 167
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414a82d3293f76870800000000000000
+      internalID: 8676171016569398292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 938
+        width: 135
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044f6648d2c96c030800000000000000
+      internalID: 3514668278518051904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 793
+        width: 185
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f2c8bdd61dbf530800000000000000
+      internalID: 3889932972929593157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 918
+        width: 199
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049d62e0e224ac300800000000000000
+      internalID: 273103492982692160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 939
+        width: 22
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194d2782d8f945ce0800000000000000
+      internalID: -1417332554097044335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 829
+        width: 111
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2938faba28d86bcf0800000000000000
+      internalID: -236846338024701038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 935
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414e65f4a66024df0800000000000000
+      internalID: -197588379983485932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 809
+        width: 21
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cd4b4669f1bf840800000000000000
+      internalID: 5258831720680315946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 751
+        width: 197
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a92bfa06a2a1aba0800000000000000
+      internalID: -6079399187940955738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 671
+        width: 183
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abbef7817a62ddf0800000000000000
+      internalID: -156946001159079005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 646
+        width: 93
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505911adedc9ea340800000000000000
+      internalID: 4877007927444083973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 738
+        width: 207
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974aa2b1cb867ed30800000000000000
+      internalID: 4460649113052685433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 845
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0d9632477d76c20800000000000000
+      internalID: 3199762954080342209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 810
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93da5f97e73bc860800000000000000
+      internalID: 7551190668167271326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 602
+        width: 197
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5660c2d7e95b25350800000000000000
+      internalID: 6004060945547789925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 805
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c71f536d370e700800000000000000
+      internalID: 567580916913896582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 539
+        width: 98
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406c6c6dc030aae70800000000000000
+      internalID: 9127110948497573380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 811
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24f08da2e01ddbb0800000000000000
+      internalID: -4909749453004409813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 539
+        width: 113
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa78803015d3c8940800000000000000
+      internalID: 5299678279660767151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 727
+        width: 59
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36aea2eb4f334dd10800000000000000
+      internalID: 2149400048418089571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 611
+        width: 197
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dca23204cbc66c0800000000000000
+      internalID: -4148734173061132969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 780
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b9b22799aec1100800000000000000
+      internalID: 80196838152182554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 572
+        width: 211
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3086288bc62c5ae0800000000000000
+      internalID: -1559328715372593093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 582
+        width: 200
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e31ef97ebed0c20800000000000000
+      internalID: 3174452692418379359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 754
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dc0a86bf8290fe0800000000000000
+      internalID: -1222400763597107955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 748
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec25c8e80b2b5de0800000000000000
+      internalID: -1343432746574992146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 689
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129ec658d4f147a70800000000000000
+      internalID: 8823711987737094433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 586
+        width: 182
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9561546545301040800000000000000
+      internalID: 4616248190206829980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 461
+        width: 136
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8276dd8627ee7b870800000000000000
+      internalID: 8698683380442425128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 741
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55e9f6fcbf78cfc0800000000000000
+      internalID: -3474386662942186147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 579
+        width: 219
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf77405282d8ff90800000000000000
+      internalID: -6919549370320322643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 729
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11b9f1bbe6b367f0800000000000000
+      internalID: -620451200227495653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 723
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0e95ea79b0a2650800000000000000
+      internalID: 6208787782376743119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 650
+        width: 48
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bf099da3c171200800000000000000
+      internalID: 150620151624039184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 627
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e1482aa0d49dbf0800000000000000
+      internalID: -299123192171848161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 492
+        width: 208
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e803ff62830cde0800000000000000
+      internalID: -1314989351050899878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 639
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb5ce1dedcff6020800000000000000
+      internalID: 2337364765563444192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 402
+        width: 207
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe66f660e7fcee1e0800000000000000
+      internalID: -2166566230537836817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_72
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 583
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671c0f014a14dbe60800000000000000
+      internalID: 7979606287685042550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_73
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 587
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fc33cddf6b3ca00800000000000000
+      internalID: 775664762275221305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_74
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 558
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1822513a6e69c730800000000000000
+      internalID: 4019865544777934878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_75
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 551
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6a29d1cca77e5c0800000000000000
+      internalID: -4186242311529519377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_76
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 414
+        width: 202
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefc8c1fbcca9e910800000000000000
+      internalID: 1867213512456589290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_77
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 372
+        width: 210
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e109e577607fb4d0800000000000000
+      internalID: -3116648827454946841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_78
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 487
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4cf657a2dac2600800000000000000
+      internalID: 444920861073327310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_79
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 354
+        width: 213
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0005159fafa361a80800000000000000
+      internalID: -8496538797388771328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_80
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 492
+        width: 24
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3f1c3deba3fbc00800000000000000
+      internalID: 918517440277771218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_81
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 407
+        width: 208
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b5f729b61597a50800000000000000
+      internalID: 6519331458056674182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_82
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 512
+        width: 52
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70d05d03315522d0800000000000000
+      internalID: -3304145471897808773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_83
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 477
+        width: 43
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8275b1e2577499d30800000000000000
+      internalID: 4438657476360623912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_84
+      rect:
+        serializedVersion: 2
+        x: 1738
+        y: 379
+        width: 185
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dced6777c14d4940800000000000000
+      internalID: 5281950262933449937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_85
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 489
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492352dc24b3b1f30800000000000000
+      internalID: 4547293406856295060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_86
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 514
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd45e7b8c0d491300800000000000000
+      internalID: 223294372806808797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_87
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ebb9bbc68540000800000000000000
+      internalID: 1223123934101063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_88
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 353
+        width: 299
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cb36a92d405b8e0800000000000000
+      internalID: -1678429983545771007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_89
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 487
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca60ff8a57d143950800000000000000
+      internalID: 6427794959348205228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_90
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 447
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c3f08ebc94bdf00800000000000000
+      internalID: 1142588070589053960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_91
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 416
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9952478fdd5c280800000000000000
+      internalID: -9023562219196671552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_92
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 175
+        width: 139
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86523b1e368649330800000000000000
+      internalID: 3716710370685166952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_93
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 403
+        width: 26
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0add8e8f7dc9f1c00800000000000000
+      internalID: 873589304141077920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_94
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 235
+        width: 233
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e769249312aa8fac0800000000000000
+      internalID: -3821117224152557954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_95
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 179
+        width: 101
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3be56901a3b8a850800000000000000
+      internalID: 6388553575653829437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 209
+        width: 222
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adff62c4ea04f0d20800000000000000
+      internalID: 3246884973703528410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_97
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 387
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa123a9b90282250800000000000000
+      internalID: 5920017562857511591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_98
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 207
+        width: 216
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7002af465ab31420800000000000000
+      internalID: 2599626289788878975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_99
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 395
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28102563d94240350800000000000000
+      internalID: 5981946462694670722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_100
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 399
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68da21605f8c8a60800000000000000
+      internalID: 7677669040150206573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_101
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 401
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bddadb21431cc7e0800000000000000
+      internalID: -1743997785069658698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_102
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 175
+        width: 220
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0540536c40da1a010800000000000000
+      internalID: 1198429211874100304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_103
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 367
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1501d5c784170ea0800000000000000
+      internalID: -5906729812901165793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_104
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 179
+        width: 234
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3022f674bf774610800000000000000
+      internalID: 1605392205247291453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_105
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 222
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29889405f871a6060800000000000000
+      internalID: 6947391279467169938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_106
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 175
+        width: 229
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc88ed6bc004ace60800000000000000
+      internalID: 7983263712819448012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_107
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 174
+        width: 302
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8120ecb24b4f8fd0800000000000000
+      internalID: -2337566931573268083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_108
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 211
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a193d37b297a7de20800000000000000
+      internalID: 3375350694318782746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_109
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 23
+        width: 260
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505b913db4dbcd6f0800000000000000
+      internalID: -658443312141060859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_110
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561277fc283b38310800000000000000
+      internalID: 1406164883077538149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_111
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 0
+        width: 572
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a572cc2456bbd500800000000000000
+      internalID: 422131462733723041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_112
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 0
+        width: 249
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b357412d9445cc90800000000000000
+      internalID: -7150233391721917516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_113
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acaaca152b8f2050800000000000000
+      internalID: 5777989838419176614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_114
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 31
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0f8f882f6464310800000000000000
+      internalID: 1388875542584422579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_115
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 0
+        width: 326
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b9aef240b774a50800000000000000
+      internalID: 6505303444673960793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_116
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 312
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5c7e11c8d7995c0800000000000000
+      internalID: -4208194336251722272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Drill Lance Cln_atlas0_117
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 2
+        width: 226
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20771f0ad70de540800000000000000
+      internalID: 5038692191234912298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hornet CrestWeapon Drill Lance Cln_atlas0_0: -169274627937343819
+      Hornet CrestWeapon Drill Lance Cln_atlas0_1: -51555415486933267
+      Hornet CrestWeapon Drill Lance Cln_atlas0_10: -4649803004591984038
+      Hornet CrestWeapon Drill Lance Cln_atlas0_100: 7677669040150206573
+      Hornet CrestWeapon Drill Lance Cln_atlas0_101: -1743997785069658698
+      Hornet CrestWeapon Drill Lance Cln_atlas0_102: 1198429211874100304
+      Hornet CrestWeapon Drill Lance Cln_atlas0_103: -5906729812901165793
+      Hornet CrestWeapon Drill Lance Cln_atlas0_104: 1605392205247291453
+      Hornet CrestWeapon Drill Lance Cln_atlas0_105: 6947391279467169938
+      Hornet CrestWeapon Drill Lance Cln_atlas0_106: 7983263712819448012
+      Hornet CrestWeapon Drill Lance Cln_atlas0_107: -2337566931573268083
+      Hornet CrestWeapon Drill Lance Cln_atlas0_108: 3375350694318782746
+      Hornet CrestWeapon Drill Lance Cln_atlas0_109: -658443312141060859
+      Hornet CrestWeapon Drill Lance Cln_atlas0_11: -9050460932729138598
+      Hornet CrestWeapon Drill Lance Cln_atlas0_110: 1406164883077538149
+      Hornet CrestWeapon Drill Lance Cln_atlas0_111: 422131462733723041
+      Hornet CrestWeapon Drill Lance Cln_atlas0_112: -7150233391721917516
+      Hornet CrestWeapon Drill Lance Cln_atlas0_113: 5777989838419176614
+      Hornet CrestWeapon Drill Lance Cln_atlas0_114: 1388875542584422579
+      Hornet CrestWeapon Drill Lance Cln_atlas0_115: 6505303444673960793
+      Hornet CrestWeapon Drill Lance Cln_atlas0_116: -4208194336251722272
+      Hornet CrestWeapon Drill Lance Cln_atlas0_117: 5038692191234912298
+      Hornet CrestWeapon Drill Lance Cln_atlas0_12: 1760206650334661967
+      Hornet CrestWeapon Drill Lance Cln_atlas0_13: 4321487810499612226
+      Hornet CrestWeapon Drill Lance Cln_atlas0_14: -2653302321949463273
+      Hornet CrestWeapon Drill Lance Cln_atlas0_15: 3949642772817086437
+      Hornet CrestWeapon Drill Lance Cln_atlas0_16: -8268512558116844503
+      Hornet CrestWeapon Drill Lance Cln_atlas0_17: -2914402448679043937
+      Hornet CrestWeapon Drill Lance Cln_atlas0_18: -8224841277302037513
+      Hornet CrestWeapon Drill Lance Cln_atlas0_19: -4191174595101658536
+      Hornet CrestWeapon Drill Lance Cln_atlas0_2: 7427500848692125408
+      Hornet CrestWeapon Drill Lance Cln_atlas0_20: 981069951346307541
+      Hornet CrestWeapon Drill Lance Cln_atlas0_21: -7605024312829776084
+      Hornet CrestWeapon Drill Lance Cln_atlas0_22: 5804977927525703739
+      Hornet CrestWeapon Drill Lance Cln_atlas0_23: 4531275051651939012
+      Hornet CrestWeapon Drill Lance Cln_atlas0_24: 7346962571053177051
+      Hornet CrestWeapon Drill Lance Cln_atlas0_25: 4767437317319073780
+      Hornet CrestWeapon Drill Lance Cln_atlas0_26: 1160277219716158541
+      Hornet CrestWeapon Drill Lance Cln_atlas0_27: 4046276531126819778
+      Hornet CrestWeapon Drill Lance Cln_atlas0_28: -6290382709605242973
+      Hornet CrestWeapon Drill Lance Cln_atlas0_29: -1008456131015799560
+      Hornet CrestWeapon Drill Lance Cln_atlas0_3: 1499126162360081110
+      Hornet CrestWeapon Drill Lance Cln_atlas0_30: 8543402658029843832
+      Hornet CrestWeapon Drill Lance Cln_atlas0_31: -724663913858464755
+      Hornet CrestWeapon Drill Lance Cln_atlas0_32: 1401070154463964302
+      Hornet CrestWeapon Drill Lance Cln_atlas0_33: 2838968913693650968
+      Hornet CrestWeapon Drill Lance Cln_atlas0_34: 8676171016569398292
+      Hornet CrestWeapon Drill Lance Cln_atlas0_35: 3514668278518051904
+      Hornet CrestWeapon Drill Lance Cln_atlas0_36: 3889932972929593157
+      Hornet CrestWeapon Drill Lance Cln_atlas0_37: 273103492982692160
+      Hornet CrestWeapon Drill Lance Cln_atlas0_38: -1417332554097044335
+      Hornet CrestWeapon Drill Lance Cln_atlas0_39: -236846338024701038
+      Hornet CrestWeapon Drill Lance Cln_atlas0_4: -2002900938336625536
+      Hornet CrestWeapon Drill Lance Cln_atlas0_40: -197588379983485932
+      Hornet CrestWeapon Drill Lance Cln_atlas0_41: 5258831720680315946
+      Hornet CrestWeapon Drill Lance Cln_atlas0_42: -6079399187940955738
+      Hornet CrestWeapon Drill Lance Cln_atlas0_43: -156946001159079005
+      Hornet CrestWeapon Drill Lance Cln_atlas0_44: 4877007927444083973
+      Hornet CrestWeapon Drill Lance Cln_atlas0_45: 4460649113052685433
+      Hornet CrestWeapon Drill Lance Cln_atlas0_46: 3199762954080342209
+      Hornet CrestWeapon Drill Lance Cln_atlas0_47: 7551190668167271326
+      Hornet CrestWeapon Drill Lance Cln_atlas0_48: 6004060945547789925
+      Hornet CrestWeapon Drill Lance Cln_atlas0_49: 567580916913896582
+      Hornet CrestWeapon Drill Lance Cln_atlas0_5: 6066802834058102620
+      Hornet CrestWeapon Drill Lance Cln_atlas0_50: 9127110948497573380
+      Hornet CrestWeapon Drill Lance Cln_atlas0_51: -4909749453004409813
+      Hornet CrestWeapon Drill Lance Cln_atlas0_52: 5299678279660767151
+      Hornet CrestWeapon Drill Lance Cln_atlas0_53: 2149400048418089571
+      Hornet CrestWeapon Drill Lance Cln_atlas0_54: -4148734173061132969
+      Hornet CrestWeapon Drill Lance Cln_atlas0_55: 80196838152182554
+      Hornet CrestWeapon Drill Lance Cln_atlas0_56: -1559328715372593093
+      Hornet CrestWeapon Drill Lance Cln_atlas0_57: 3174452692418379359
+      Hornet CrestWeapon Drill Lance Cln_atlas0_58: -1222400763597107955
+      Hornet CrestWeapon Drill Lance Cln_atlas0_59: -1343432746574992146
+      Hornet CrestWeapon Drill Lance Cln_atlas0_6: -4430302600955949111
+      Hornet CrestWeapon Drill Lance Cln_atlas0_60: 8823711987737094433
+      Hornet CrestWeapon Drill Lance Cln_atlas0_61: 4616248190206829980
+      Hornet CrestWeapon Drill Lance Cln_atlas0_62: 8698683380442425128
+      Hornet CrestWeapon Drill Lance Cln_atlas0_63: -3474386662942186147
+      Hornet CrestWeapon Drill Lance Cln_atlas0_64: -6919549370320322643
+      Hornet CrestWeapon Drill Lance Cln_atlas0_65: -620451200227495653
+      Hornet CrestWeapon Drill Lance Cln_atlas0_66: 6208787782376743119
+      Hornet CrestWeapon Drill Lance Cln_atlas0_67: 150620151624039184
+      Hornet CrestWeapon Drill Lance Cln_atlas0_68: -299123192171848161
+      Hornet CrestWeapon Drill Lance Cln_atlas0_69: -1314989351050899878
+      Hornet CrestWeapon Drill Lance Cln_atlas0_7: 5679696474278468783
+      Hornet CrestWeapon Drill Lance Cln_atlas0_70: 2337364765563444192
+      Hornet CrestWeapon Drill Lance Cln_atlas0_71: -2166566230537836817
+      Hornet CrestWeapon Drill Lance Cln_atlas0_72: 7979606287685042550
+      Hornet CrestWeapon Drill Lance Cln_atlas0_73: 775664762275221305
+      Hornet CrestWeapon Drill Lance Cln_atlas0_74: 4019865544777934878
+      Hornet CrestWeapon Drill Lance Cln_atlas0_75: -4186242311529519377
+      Hornet CrestWeapon Drill Lance Cln_atlas0_76: 1867213512456589290
+      Hornet CrestWeapon Drill Lance Cln_atlas0_77: -3116648827454946841
+      Hornet CrestWeapon Drill Lance Cln_atlas0_78: 444920861073327310
+      Hornet CrestWeapon Drill Lance Cln_atlas0_79: -8496538797388771328
+      Hornet CrestWeapon Drill Lance Cln_atlas0_8: 3160397376794234423
+      Hornet CrestWeapon Drill Lance Cln_atlas0_80: 918517440277771218
+      Hornet CrestWeapon Drill Lance Cln_atlas0_81: 6519331458056674182
+      Hornet CrestWeapon Drill Lance Cln_atlas0_82: -3304145471897808773
+      Hornet CrestWeapon Drill Lance Cln_atlas0_83: 4438657476360623912
+      Hornet CrestWeapon Drill Lance Cln_atlas0_84: 5281950262933449937
+      Hornet CrestWeapon Drill Lance Cln_atlas0_85: 4547293406856295060
+      Hornet CrestWeapon Drill Lance Cln_atlas0_86: 223294372806808797
+      Hornet CrestWeapon Drill Lance Cln_atlas0_87: 1223123934101063
+      Hornet CrestWeapon Drill Lance Cln_atlas0_88: -1678429983545771007
+      Hornet CrestWeapon Drill Lance Cln_atlas0_89: 6427794959348205228
+      Hornet CrestWeapon Drill Lance Cln_atlas0_9: 8852316183139256743
+      Hornet CrestWeapon Drill Lance Cln_atlas0_90: 1142588070589053960
+      Hornet CrestWeapon Drill Lance Cln_atlas0_91: -9023562219196671552
+      Hornet CrestWeapon Drill Lance Cln_atlas0_92: 3716710370685166952
+      Hornet CrestWeapon Drill Lance Cln_atlas0_93: 873589304141077920
+      Hornet CrestWeapon Drill Lance Cln_atlas0_94: -3821117224152557954
+      Hornet CrestWeapon Drill Lance Cln_atlas0_95: 6388553575653829437
+      Hornet CrestWeapon Drill Lance Cln_atlas0_96: 3246884973703528410
+      Hornet CrestWeapon Drill Lance Cln_atlas0_97: 5920017562857511591
+      Hornet CrestWeapon Drill Lance Cln_atlas0_98: 2599626289788878975
+      Hornet CrestWeapon Drill Lance Cln_atlas0_99: 5981946462694670722
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

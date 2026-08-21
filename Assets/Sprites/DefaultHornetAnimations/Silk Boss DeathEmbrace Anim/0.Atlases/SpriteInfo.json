@@ -1,0 +1,122 @@
+{
+    "sid": [
+        4,
+        7,
+        8,
+        5,
+        0,
+        7,
+        3,
+        2,
+        9,
+        6
+    ],
+    "sx": [
+        604,
+        704,
+        659,
+        2,
+        1382,
+        704,
+        2,
+        1312,
+        2,
+        1312
+    ],
+    "sy": [
+        1254,
+        2,
+        626,
+        614,
+        2,
+        2,
+        2,
+        1230,
+        1245,
+        627
+    ],
+    "sxr": [
+        72,
+        0,
+        7,
+        10,
+        8,
+        9,
+        0,
+        64,
+        74,
+        74
+    ],
+    "syr": [
+        62,
+        14,
+        0,
+        3,
+        7,
+        0,
+        25,
+        10,
+        13,
+        17
+    ],
+    "swidth": [
+        645,
+        674,
+        649,
+        653,
+        656,
+        674,
+        698,
+        601,
+        598,
+        599
+    ],
+    "sheight": [
+        563,
+        620,
+        624,
+        627,
+        621,
+        620,
+        608,
+        657,
+        672,
+        663
+    ],
+    "scollectionname": [
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0",
+        "Silk Boss DeathEmbrace Cln_atlas0"
+    ],
+    "spath": [
+        "Silk Boss DeathEmbrace Anim/001.Impact/001-00-004.png",
+        "Silk Boss DeathEmbrace Anim/001.Impact/001-01-007.png",
+        "Silk Boss DeathEmbrace Anim/001.Impact/001-02-008.png",
+        "Silk Boss DeathEmbrace Anim/001.Impact/001-03-005.png",
+        "Silk Boss DeathEmbrace Anim/001.Impact/001-04-000.png",
+        "Silk Boss DeathEmbrace Anim/002.Embrace/002-00-007.png",
+        "Silk Boss DeathEmbrace Anim/002.Embrace/002-01-003.png",
+        "Silk Boss DeathEmbrace Anim/002.Embrace/002-02-002.png",
+        "Silk Boss DeathEmbrace Anim/002.Embrace/002-03-009.png",
+        "Silk Boss DeathEmbrace Anim/002.Embrace/002-04-006.png"
+    ],
+    "sfilpped": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+    ]
+}

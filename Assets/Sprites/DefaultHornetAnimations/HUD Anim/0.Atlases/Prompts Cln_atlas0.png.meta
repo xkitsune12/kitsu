@@ -1,0 +1,3315 @@
+fileFormatVersion: 2
+guid: fba35856c7d6da94992752ba71a2cc4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4043921529449691585
+    second: Prompts Cln_atlas0_0
+  - first:
+      213: -1898906951470675168
+    second: Prompts Cln_atlas0_1
+  - first:
+      213: -3888984192535301033
+    second: Prompts Cln_atlas0_2
+  - first:
+      213: -7614028042480037988
+    second: Prompts Cln_atlas0_3
+  - first:
+      213: -1040716631969971085
+    second: Prompts Cln_atlas0_4
+  - first:
+      213: -98487031466282655
+    second: Prompts Cln_atlas0_5
+  - first:
+      213: 8292548807337304542
+    second: Prompts Cln_atlas0_6
+  - first:
+      213: 5457299285730587311
+    second: Prompts Cln_atlas0_7
+  - first:
+      213: 3554134655400834446
+    second: Prompts Cln_atlas0_8
+  - first:
+      213: -3783458401770928932
+    second: Prompts Cln_atlas0_9
+  - first:
+      213: 1941170038096880205
+    second: Prompts Cln_atlas0_10
+  - first:
+      213: -6448467478041268184
+    second: Prompts Cln_atlas0_11
+  - first:
+      213: 2392340596224199193
+    second: Prompts Cln_atlas0_12
+  - first:
+      213: 3119796613671555704
+    second: Prompts Cln_atlas0_13
+  - first:
+      213: 4780597214465842738
+    second: Prompts Cln_atlas0_14
+  - first:
+      213: -872317896486575560
+    second: Prompts Cln_atlas0_15
+  - first:
+      213: 6499572789746878792
+    second: Prompts Cln_atlas0_16
+  - first:
+      213: -1845777778584585340
+    second: Prompts Cln_atlas0_17
+  - first:
+      213: 7219900354769262789
+    second: Prompts Cln_atlas0_18
+  - first:
+      213: -6593612282280613117
+    second: Prompts Cln_atlas0_19
+  - first:
+      213: -2511795027875249363
+    second: Prompts Cln_atlas0_20
+  - first:
+      213: 3161519887516658335
+    second: Prompts Cln_atlas0_21
+  - first:
+      213: -4180647150263551498
+    second: Prompts Cln_atlas0_22
+  - first:
+      213: -2434305597692582794
+    second: Prompts Cln_atlas0_23
+  - first:
+      213: 42038104285754248
+    second: Prompts Cln_atlas0_24
+  - first:
+      213: -3139748715579693932
+    second: Prompts Cln_atlas0_25
+  - first:
+      213: -8792771567770782819
+    second: Prompts Cln_atlas0_26
+  - first:
+      213: 3616943746256918968
+    second: Prompts Cln_atlas0_27
+  - first:
+      213: -7454422536897472175
+    second: Prompts Cln_atlas0_28
+  - first:
+      213: 8179956771374286508
+    second: Prompts Cln_atlas0_29
+  - first:
+      213: -3902967381422458881
+    second: Prompts Cln_atlas0_30
+  - first:
+      213: 7463522797110253058
+    second: Prompts Cln_atlas0_31
+  - first:
+      213: 743023272683418667
+    second: Prompts Cln_atlas0_32
+  - first:
+      213: 3705615573747353291
+    second: Prompts Cln_atlas0_33
+  - first:
+      213: -2025339641051564502
+    second: Prompts Cln_atlas0_34
+  - first:
+      213: -932808274769359477
+    second: Prompts Cln_atlas0_35
+  - first:
+      213: -996011263884863769
+    second: Prompts Cln_atlas0_36
+  - first:
+      213: -1838674674501954224
+    second: Prompts Cln_atlas0_37
+  - first:
+      213: 8724571609302760918
+    second: Prompts Cln_atlas0_38
+  - first:
+      213: -6869288985721148710
+    second: Prompts Cln_atlas0_39
+  - first:
+      213: 6346451209756379085
+    second: Prompts Cln_atlas0_40
+  - first:
+      213: 7695352692784720856
+    second: Prompts Cln_atlas0_41
+  - first:
+      213: 1952656085476394086
+    second: Prompts Cln_atlas0_42
+  - first:
+      213: -5990581486148227706
+    second: Prompts Cln_atlas0_43
+  - first:
+      213: 5961769795438123809
+    second: Prompts Cln_atlas0_44
+  - first:
+      213: 4219127019723376402
+    second: Prompts Cln_atlas0_45
+  - first:
+      213: 2545678471103081687
+    second: Prompts Cln_atlas0_46
+  - first:
+      213: -2971390977863842111
+    second: Prompts Cln_atlas0_47
+  - first:
+      213: 5268012548523998127
+    second: Prompts Cln_atlas0_48
+  - first:
+      213: -4971224368697551136
+    second: Prompts Cln_atlas0_49
+  - first:
+      213: 5119939899784019420
+    second: Prompts Cln_atlas0_50
+  - first:
+      213: -479014246170854206
+    second: Prompts Cln_atlas0_51
+  - first:
+      213: -1993395579244120217
+    second: Prompts Cln_atlas0_52
+  - first:
+      213: 9040594315397610282
+    second: Prompts Cln_atlas0_53
+  - first:
+      213: 6654029682493363157
+    second: Prompts Cln_atlas0_54
+  - first:
+      213: -7019690357479580658
+    second: Prompts Cln_atlas0_55
+  - first:
+      213: 748687155192057710
+    second: Prompts Cln_atlas0_56
+  - first:
+      213: 7531619295076515828
+    second: Prompts Cln_atlas0_57
+  - first:
+      213: 3298515251038313371
+    second: Prompts Cln_atlas0_58
+  - first:
+      213: -3395924032768971120
+    second: Prompts Cln_atlas0_59
+  - first:
+      213: -5443328714936383847
+    second: Prompts Cln_atlas0_60
+  - first:
+      213: -6309401439394707051
+    second: Prompts Cln_atlas0_61
+  - first:
+      213: 895934055553594632
+    second: Prompts Cln_atlas0_62
+  - first:
+      213: -2629398868182436007
+    second: Prompts Cln_atlas0_63
+  - first:
+      213: 466856490178861813
+    second: Prompts Cln_atlas0_64
+  - first:
+      213: 8133489770486555884
+    second: Prompts Cln_atlas0_65
+  - first:
+      213: -8431093410600400227
+    second: Prompts Cln_atlas0_66
+  - first:
+      213: 8819329581437922127
+    second: Prompts Cln_atlas0_67
+  - first:
+      213: 6077990266696209336
+    second: Prompts Cln_atlas0_68
+  - first:
+      213: -2992033505890072582
+    second: Prompts Cln_atlas0_69
+  - first:
+      213: 2839328641545297254
+    second: Prompts Cln_atlas0_70
+  - first:
+      213: 3820125963502059262
+    second: Prompts Cln_atlas0_71
+  - first:
+      213: 1372567778886363921
+    second: Prompts Cln_atlas0_72
+  - first:
+      213: 6416447542810882883
+    second: Prompts Cln_atlas0_73
+  - first:
+      213: -9000136004475858572
+    second: Prompts Cln_atlas0_74
+  - first:
+      213: 4312797247600024475
+    second: Prompts Cln_atlas0_75
+  - first:
+      213: 1141344261241442614
+    second: Prompts Cln_atlas0_76
+  - first:
+      213: -5531774471674128934
+    second: Prompts Cln_atlas0_77
+  - first:
+      213: -7799761137203836250
+    second: Prompts Cln_atlas0_78
+  - first:
+      213: 3107331868897271825
+    second: Prompts Cln_atlas0_79
+  - first:
+      213: 8794321371598067776
+    second: Prompts Cln_atlas0_80
+  - first:
+      213: -4630643381053615066
+    second: Prompts Cln_atlas0_81
+  - first:
+      213: 4036011021729966826
+    second: Prompts Cln_atlas0_82
+  - first:
+      213: 1214790868348401883
+    second: Prompts Cln_atlas0_83
+  - first:
+      213: 7113271010405016329
+    second: Prompts Cln_atlas0_84
+  - first:
+      213: 851579703491064371
+    second: Prompts Cln_atlas0_85
+  - first:
+      213: -4174292332761405404
+    second: Prompts Cln_atlas0_86
+  - first:
+      213: -2545054200068398777
+    second: Prompts Cln_atlas0_87
+  - first:
+      213: 429830021795736179
+    second: Prompts Cln_atlas0_88
+  - first:
+      213: -4799931083869497394
+    second: Prompts Cln_atlas0_89
+  - first:
+      213: 6870789014488451415
+    second: Prompts Cln_atlas0_90
+  - first:
+      213: 9665454704174623
+    second: Prompts Cln_atlas0_91
+  - first:
+      213: 5900668903054735191
+    second: Prompts Cln_atlas0_92
+  - first:
+      213: 3251962216557543544
+    second: Prompts Cln_atlas0_93
+  - first:
+      213: 8841961526559984794
+    second: Prompts Cln_atlas0_94
+  - first:
+      213: -4286282079614065225
+    second: Prompts Cln_atlas0_95
+  - first:
+      213: -6631384058981747804
+    second: Prompts Cln_atlas0_96
+  - first:
+      213: -4427900105235847080
+    second: Prompts Cln_atlas0_97
+  - first:
+      213: 736626031731534969
+    second: Prompts Cln_atlas0_98
+  - first:
+      213: -8711231913596922432
+    second: Prompts Cln_atlas0_99
+  - first:
+      213: 6913009000177557666
+    second: Prompts Cln_atlas0_100
+  - first:
+      213: 5452282605360669303
+    second: Prompts Cln_atlas0_101
+  - first:
+      213: -3032684215841295841
+    second: Prompts Cln_atlas0_102
+  - first:
+      213: -924199040100580153
+    second: Prompts Cln_atlas0_103
+  - first:
+      213: -2451354874242755100
+    second: Prompts Cln_atlas0_104
+  - first:
+      213: -9109629895685504310
+    second: Prompts Cln_atlas0_105
+  - first:
+      213: 2060360238926801460
+    second: Prompts Cln_atlas0_106
+  - first:
+      213: 1267422351178424994
+    second: Prompts Cln_atlas0_107
+  - first:
+      213: -3088643627646176348
+    second: Prompts Cln_atlas0_108
+  - first:
+      213: -4382230245284072627
+    second: Prompts Cln_atlas0_109
+  - first:
+      213: -5570951623001957197
+    second: Prompts Cln_atlas0_110
+  - first:
+      213: 5239121255884173431
+    second: Prompts Cln_atlas0_111
+  - first:
+      213: 5050991109447925064
+    second: Prompts Cln_atlas0_112
+  - first:
+      213: 8136443755495470868
+    second: Prompts Cln_atlas0_113
+  - first:
+      213: -8033929395739477609
+    second: Prompts Cln_atlas0_114
+  - first:
+      213: 6029590693814719658
+    second: Prompts Cln_atlas0_115
+  - first:
+      213: -7350432167998771775
+    second: Prompts Cln_atlas0_116
+  - first:
+      213: -6675860495152264796
+    second: Prompts Cln_atlas0_117
+  - first:
+      213: 7185435614952884832
+    second: Prompts Cln_atlas0_118
+  - first:
+      213: -6862638040685801063
+    second: Prompts Cln_atlas0_119
+  - first:
+      213: -1118009488056754311
+    second: Prompts Cln_atlas0_120
+  - first:
+      213: -6594112684275001933
+    second: Prompts Cln_atlas0_121
+  - first:
+      213: -832773507597401304
+    second: Prompts Cln_atlas0_122
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2027
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36c8996bca11e7c0800000000000000
+      internalID: -4043921529449691585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2021
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b0210403ab5a5e0800000000000000
+      internalID: -1898906951470675168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 2006
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754f2da4b7d870ac0800000000000000
+      internalID: -3888984192535301033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 2009
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f4d1216d9855690800000000000000
+      internalID: -7614028042480037988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 2003
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374c697bcb1ae81f0800000000000000
+      internalID: -1040716631969971085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 2033
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1613872119a12aef0800000000000000
+      internalID: -98487031466282655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 2003
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1ede7543d051370800000000000000
+      internalID: 8292548807337304542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2003
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2f6fe49c83cbb40800000000000000
+      internalID: 5457299285730587311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1909
+        width: 628
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85721373a2d25130800000000000000
+      internalID: 3554134655400834446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 1907
+        width: 216
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd40af311a47e7bc0800000000000000
+      internalID: -3783458401770928932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 1904
+        width: 184
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4265696ddb60fa10800000000000000
+      internalID: 1941170038096880205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 1429
+        y: 1863
+        width: 268
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820f0b18ef07286a0800000000000000
+      internalID: -6448467478041268184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 2003
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a80bbd81d433120800000000000000
+      internalID: 2392340596224199193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 2014
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8721c51ad7ebb4b20800000000000000
+      internalID: 3119796613671555704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1938
+        width: 408
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e557e76d7185240800000000000000
+      internalID: 4780597214465842738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1894
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832a3b0be77e4e3f0800000000000000
+      internalID: -872317896486575560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1776
+        width: 437
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84948ac140f133a50800000000000000
+      internalID: 6499572789746878792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1886
+        width: 140
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48bf725c3ea7266e0800000000000000
+      internalID: -1845777778584585340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 1899
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c81db7be1d323460800000000000000
+      internalID: 7219900354769262789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1886
+        width: 140
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30be2005098ce74a0800000000000000
+      internalID: -6593612282280613117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1729
+        width: 599
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2347eeeabf442dd0800000000000000
+      internalID: -2511795027875249363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1745
+        width: 388
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a63c55699ffdb20800000000000000
+      internalID: 3161519887516658335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 1871
+        width: 117
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9ba4d119b5bf5c0800000000000000
+      internalID: -4180647150263551498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1799
+        width: 65
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674e9c6d4fb973ed0800000000000000
+      internalID: -2434305597692582794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 1744
+        width: 184
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883bbf0ee69559000800000000000000
+      internalID: 42038104285754248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1285
+        width: 104
+        height: 493
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49422e3ad2f5d64d0800000000000000
+      internalID: -3139748715579693932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1499
+        width: 306
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d933edf58dcc9f580800000000000000
+      internalID: -8792771567770782819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1716
+        width: 310
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9d6308c27f13230800000000000000
+      internalID: 3616943746256918968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1688
+        width: 379
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1595f8aa2329c8890800000000000000
+      internalID: -7454422536897472175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1642
+        width: 719
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6c0d3285b058170800000000000000
+      internalID: 8179956771374286508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 1260
+        width: 600
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7b06c68dfd5d9c0800000000000000
+      internalID: -3902967381422458881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1474
+        width: 145
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20659c6c072c39760800000000000000
+      internalID: 7463522797110253058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1640
+        width: 355
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24b424dabfbf4a00800000000000000
+      internalID: 743023272683418667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1622
+        width: 88
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6cd5b2bbdfc6330800000000000000
+      internalID: 3705615573747353291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1615
+        width: 71
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26ba91c35c84e3e0800000000000000
+      internalID: -2025339641051564502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1622
+        width: 87
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dc3daf0dffd03f0800000000000000
+      internalID: -932808274769359477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1556
+        width: 299
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6dad758057d22f0800000000000000
+      internalID: -996011263884863769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1403
+        width: 128
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055ddc01027bb76e0800000000000000
+      internalID: -1838674674501954224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1604
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddf2f567a7e31970800000000000000
+      internalID: 8724571609302760918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1285
+        width: 158
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada669200126ba0a0800000000000000
+      internalID: -6869288985721148710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1409
+        width: 365
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc780e510cf131850800000000000000
+      internalID: 6346451209756379085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 1423
+        width: 27
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db67ca90826bca60800000000000000
+      internalID: 7695352692784720856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1403
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66443573d5a391b10800000000000000
+      internalID: 1952656085476394086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1387
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d6a18b0ed2ddca0800000000000000
+      internalID: -5990581486148227706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1382
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b1eb9ca067cb250800000000000000
+      internalID: 5961769795438123809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1403
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2174dd8aba95d8a30800000000000000
+      internalID: 4219127019723376402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1365
+        width: 81
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc6576f411145320800000000000000
+      internalID: 2545678471103081687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 1365
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c600a316af73c6d0800000000000000
+      internalID: -2971390977863842111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1362
+        width: 89
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabb213708dbb1940800000000000000
+      internalID: 5268012548523998127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1333
+        width: 33
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6540d76c9a20bb0800000000000000
+      internalID: -4971224368697551136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1333
+        width: 36
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddb9f5563ead0740800000000000000
+      internalID: 5119939899784019420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1386
+        width: 44
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc72aeb4133a59f0800000000000000
+      internalID: -479014246170854206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1219
+        width: 593
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767f15a38490654e0800000000000000
+      internalID: -1993395579244120217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1367
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2bb0b771a4a67d70800000000000000
+      internalID: 9040594315397610282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 1335
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d31cedddbcd75c50800000000000000
+      internalID: 6654029682493363157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 978
+        width: 149
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cd131dfcc059e90800000000000000
+      internalID: -7019690357479580658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1164
+        width: 412
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fce1d300fd36a00800000000000000
+      internalID: 748687155192057710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 981
+        width: 152
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff738a38dfa58860800000000000000
+      internalID: 7531619295076515828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1164
+        width: 120
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bd850052ea6cd20800000000000000
+      internalID: 3298515251038313371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 1174
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ee796a5114fd0d0800000000000000
+      internalID: -3395924032768971120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1198
+        width: 116
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996888eaf596574b0800000000000000
+      internalID: -5443328714936383847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1115
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5994a8bc1d08078a0800000000000000
+      internalID: -6309401439394707051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1115
+        width: 48
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8057273d64ffe6c00800000000000000
+      internalID: 895934055553594632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1198
+        width: 147
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957fb2919af728bd0800000000000000
+      internalID: -2629398868182436007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1168
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa523a118b9a7600800000000000000
+      internalID: 466856490178861813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1116
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4ef1a6ad5ffd070800000000000000
+      internalID: 8133489770486555884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1115
+        width: 28
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ac601863dbefa80800000000000000
+      internalID: -8431093410600400227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1078
+        width: 329
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ba3ba078d846a70800000000000000
+      internalID: 8819329581437922127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1168
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b395bae1fb595450800000000000000
+      internalID: 6077990266696209336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 945
+        width: 117
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af70b5df0692a76d0800000000000000
+      internalID: -2992033505890072582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 935
+        width: 521
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d56e72b52576720800000000000000
+      internalID: 2839328641545297254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1127
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe79cbe250d30530800000000000000
+      internalID: 3820125963502059262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_72
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 1055
+        width: 118
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b2baa6f175c0310800000000000000
+      internalID: 1372567778886363921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_73
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 928
+        width: 128
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343bb2d5b0dcb0950800000000000000
+      internalID: 6416447542810882883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_74
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 983
+        width: 65
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471530b1df7191380800000000000000
+      internalID: -9000136004475858572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_75
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 519
+        width: 152
+        height: 454
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b5b7b1f322adb30800000000000000
+      internalID: 4312797247600024475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_76
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 478
+        width: 455
+        height: 434
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6311ab9fe8ed6df00800000000000000
+      internalID: 1141344261241442614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_77
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 888
+        width: 184
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad51a463d603b33b0800000000000000
+      internalID: -5531774471674128934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_78
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 888
+        width: 342
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa8114129ea1c390800000000000000
+      internalID: -7799761137203836250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_79
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 873
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1106fd41fd57f1b20800000000000000
+      internalID: 3107331868897271825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_80
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 834
+        width: 162
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0489ab271b4bb0a70800000000000000
+      internalID: 8794321371598067776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_81
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 864
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62419ce0166acbfb0800000000000000
+      internalID: -4630643381053615066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_82
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 873
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeaa6cbf3aac20830800000000000000
+      internalID: 4036011021729966826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_83
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 873
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd87b48cbddcbd010800000000000000
+      internalID: 1214790868348401883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_84
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 864
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9036646db4a67b260800000000000000
+      internalID: 7113271010405016329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_85
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 782
+        width: 18
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332748c7a3b61db00800000000000000
+      internalID: 851579703491064371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_86
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 714
+        width: 27
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428ae1d5d3fe116c0800000000000000
+      internalID: -4174292332761405404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_87
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 816
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741aec670b62eacd0800000000000000
+      internalID: -2545054200068398777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_88
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 819
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37aeee2a02017f500800000000000000
+      internalID: 429830021795736179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_89
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 819
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec75a9f3c18336db0800000000000000
+      internalID: -4799931083869497394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_90
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 816
+        width: 21
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7598d37a432f95f50800000000000000
+      internalID: 6870789014488451415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_91
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 819
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f162c3a0ea6522000800000000000000
+      internalID: 9665454704174623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_92
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 819
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75775cfaa1363e150800000000000000
+      internalID: 5900668903054735191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_93
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 800
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87087e4086a412d20800000000000000
+      internalID: 3251962216557543544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_94
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 669
+        width: 59
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c47446925f4ba70800000000000000
+      internalID: 8841961526559984794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_95
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 807
+        width: 29
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b52b7588211484c0800000000000000
+      internalID: -4286282079614065225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_96
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 698
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3743b355798f3a0800000000000000
+      internalID: -6631384058981747804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_97
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 683
+        width: 33
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858a0867050fc82c0800000000000000
+      internalID: -4427900105235847080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_98
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 699
+        width: 52
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ce9a91975093a00800000000000000
+      internalID: 736626031731534969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_99
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 699
+        width: 61
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5520a8abc7b1780800000000000000
+      internalID: -8711231913596922432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_100
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 517
+        width: 137
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a069a81f01ffef50800000000000000
+      internalID: 6913009000177557666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_101
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 627
+        width: 103
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772609364266aab40800000000000000
+      internalID: 5452282605360669303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_102
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 652
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1278d606cdb9e5d0800000000000000
+      internalID: -3032684215841295841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_103
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 652
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c44c01aed59c23f0800000000000000
+      internalID: -924199040100580153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_104
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 517
+        width: 77
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5965ecab90bfdd0800000000000000
+      internalID: -2451354874242755100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_105
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 555
+        width: 60
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac20360ffd7149180800000000000000
+      internalID: -9109629895685504310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_106
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 514
+        width: 142
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a229698bed79c10800000000000000
+      internalID: 2060360238926801460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_107
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 345
+        width: 558
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2616ec9e9c69110800000000000000
+      internalID: 1267422351178424994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_108
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 470
+        width: 74
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a330682cfee225d0800000000000000
+      internalID: -3088643627646176348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_109
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 469
+        width: 75
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43bed95fc03f23c0800000000000000
+      internalID: -4382230245284072627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_110
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 441
+        width: 79
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc151ad30100b2b0800000000000000
+      internalID: -5570951623001957197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_111
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 441
+        width: 124
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770bc20360915b840800000000000000
+      internalID: 5239121255884173431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_112
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 478
+        width: 14
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dbc4a17a9b81640800000000000000
+      internalID: 5050991109447925064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_113
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 433
+        width: 25
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417b045ac747ae070800000000000000
+      internalID: 8136443755495470868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_114
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 0
+        width: 154
+        height: 519
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7993168b7cfb18090800000000000000
+      internalID: -8033929395739477609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_115
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 441
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4d3d53ac86da350800000000000000
+      internalID: 6029590693814719658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_116
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 393
+        width: 348
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd24d033e40ef990800000000000000
+      internalID: -7350432167998771775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_117
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 420
+        width: 14
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9c268ff349a53a0800000000000000
+      internalID: -6675860495152264796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_118
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 564
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a05b92f9bc7b360800000000000000
+      internalID: 7185435614952884832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_119
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 345
+        width: 348
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99117d2df0303c0a0800000000000000
+      internalID: -6862638040685801063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_120
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 293
+        width: 279
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f5cd84b480c70f0800000000000000
+      internalID: -1118009488056754311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_121
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1897
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b514e463710d74a0800000000000000
+      internalID: -6594112684275001933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Prompts Cln_atlas0_122
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 151
+        width: 295
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8230d4538e46174f0800000000000000
+      internalID: -832773507597401304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Prompts Cln_atlas0_0: -4043921529449691585
+      Prompts Cln_atlas0_1: -1898906951470675168
+      Prompts Cln_atlas0_10: 1941170038096880205
+      Prompts Cln_atlas0_100: 6913009000177557666
+      Prompts Cln_atlas0_101: 5452282605360669303
+      Prompts Cln_atlas0_102: -3032684215841295841
+      Prompts Cln_atlas0_103: -924199040100580153
+      Prompts Cln_atlas0_104: -2451354874242755100
+      Prompts Cln_atlas0_105: -9109629895685504310
+      Prompts Cln_atlas0_106: 2060360238926801460
+      Prompts Cln_atlas0_107: 1267422351178424994
+      Prompts Cln_atlas0_108: -3088643627646176348
+      Prompts Cln_atlas0_109: -4382230245284072627
+      Prompts Cln_atlas0_11: -6448467478041268184
+      Prompts Cln_atlas0_110: -5570951623001957197
+      Prompts Cln_atlas0_111: 5239121255884173431
+      Prompts Cln_atlas0_112: 5050991109447925064
+      Prompts Cln_atlas0_113: 8136443755495470868
+      Prompts Cln_atlas0_114: -8033929395739477609
+      Prompts Cln_atlas0_115: 6029590693814719658
+      Prompts Cln_atlas0_116: -7350432167998771775
+      Prompts Cln_atlas0_117: -6675860495152264796
+      Prompts Cln_atlas0_118: 7185435614952884832
+      Prompts Cln_atlas0_119: -6862638040685801063
+      Prompts Cln_atlas0_12: 2392340596224199193
+      Prompts Cln_atlas0_120: -1118009488056754311
+      Prompts Cln_atlas0_121: -6594112684275001933
+      Prompts Cln_atlas0_122: -832773507597401304
+      Prompts Cln_atlas0_13: 3119796613671555704
+      Prompts Cln_atlas0_14: 4780597214465842738
+      Prompts Cln_atlas0_15: -872317896486575560
+      Prompts Cln_atlas0_16: 6499572789746878792
+      Prompts Cln_atlas0_17: -1845777778584585340
+      Prompts Cln_atlas0_18: 7219900354769262789
+      Prompts Cln_atlas0_19: -6593612282280613117
+      Prompts Cln_atlas0_2: -3888984192535301033
+      Prompts Cln_atlas0_20: -2511795027875249363
+      Prompts Cln_atlas0_21: 3161519887516658335
+      Prompts Cln_atlas0_22: -4180647150263551498
+      Prompts Cln_atlas0_23: -2434305597692582794
+      Prompts Cln_atlas0_24: 42038104285754248
+      Prompts Cln_atlas0_25: -3139748715579693932
+      Prompts Cln_atlas0_26: -8792771567770782819
+      Prompts Cln_atlas0_27: 3616943746256918968
+      Prompts Cln_atlas0_28: -7454422536897472175
+      Prompts Cln_atlas0_29: 8179956771374286508
+      Prompts Cln_atlas0_3: -7614028042480037988
+      Prompts Cln_atlas0_30: -3902967381422458881
+      Prompts Cln_atlas0_31: 7463522797110253058
+      Prompts Cln_atlas0_32: 743023272683418667
+      Prompts Cln_atlas0_33: 3705615573747353291
+      Prompts Cln_atlas0_34: -2025339641051564502
+      Prompts Cln_atlas0_35: -932808274769359477
+      Prompts Cln_atlas0_36: -996011263884863769
+      Prompts Cln_atlas0_37: -1838674674501954224
+      Prompts Cln_atlas0_38: 8724571609302760918
+      Prompts Cln_atlas0_39: -6869288985721148710
+      Prompts Cln_atlas0_4: -1040716631969971085
+      Prompts Cln_atlas0_40: 6346451209756379085
+      Prompts Cln_atlas0_41: 7695352692784720856
+      Prompts Cln_atlas0_42: 1952656085476394086
+      Prompts Cln_atlas0_43: -5990581486148227706
+      Prompts Cln_atlas0_44: 5961769795438123809
+      Prompts Cln_atlas0_45: 4219127019723376402
+      Prompts Cln_atlas0_46: 2545678471103081687
+      Prompts Cln_atlas0_47: -2971390977863842111
+      Prompts Cln_atlas0_48: 5268012548523998127
+      Prompts Cln_atlas0_49: -4971224368697551136
+      Prompts Cln_atlas0_5: -98487031466282655
+      Prompts Cln_atlas0_50: 5119939899784019420
+      Prompts Cln_atlas0_51: -479014246170854206
+      Prompts Cln_atlas0_52: -1993395579244120217
+      Prompts Cln_atlas0_53: 9040594315397610282
+      Prompts Cln_atlas0_54: 6654029682493363157
+      Prompts Cln_atlas0_55: -7019690357479580658
+      Prompts Cln_atlas0_56: 748687155192057710
+      Prompts Cln_atlas0_57: 7531619295076515828
+      Prompts Cln_atlas0_58: 3298515251038313371
+      Prompts Cln_atlas0_59: -3395924032768971120
+      Prompts Cln_atlas0_6: 8292548807337304542
+      Prompts Cln_atlas0_60: -5443328714936383847
+      Prompts Cln_atlas0_61: -6309401439394707051
+      Prompts Cln_atlas0_62: 895934055553594632
+      Prompts Cln_atlas0_63: -2629398868182436007
+      Prompts Cln_atlas0_64: 466856490178861813
+      Prompts Cln_atlas0_65: 8133489770486555884
+      Prompts Cln_atlas0_66: -8431093410600400227
+      Prompts Cln_atlas0_67: 8819329581437922127
+      Prompts Cln_atlas0_68: 6077990266696209336
+      Prompts Cln_atlas0_69: -2992033505890072582
+      Prompts Cln_atlas0_7: 5457299285730587311
+      Prompts Cln_atlas0_70: 2839328641545297254
+      Prompts Cln_atlas0_71: 3820125963502059262
+      Prompts Cln_atlas0_72: 1372567778886363921
+      Prompts Cln_atlas0_73: 6416447542810882883
+      Prompts Cln_atlas0_74: -9000136004475858572
+      Prompts Cln_atlas0_75: 4312797247600024475
+      Prompts Cln_atlas0_76: 1141344261241442614
+      Prompts Cln_atlas0_77: -5531774471674128934
+      Prompts Cln_atlas0_78: -7799761137203836250
+      Prompts Cln_atlas0_79: 3107331868897271825
+      Prompts Cln_atlas0_8: 3554134655400834446
+      Prompts Cln_atlas0_80: 8794321371598067776
+      Prompts Cln_atlas0_81: -4630643381053615066
+      Prompts Cln_atlas0_82: 4036011021729966826
+      Prompts Cln_atlas0_83: 1214790868348401883
+      Prompts Cln_atlas0_84: 7113271010405016329
+      Prompts Cln_atlas0_85: 851579703491064371
+      Prompts Cln_atlas0_86: -4174292332761405404
+      Prompts Cln_atlas0_87: -2545054200068398777
+      Prompts Cln_atlas0_88: 429830021795736179
+      Prompts Cln_atlas0_89: -4799931083869497394
+      Prompts Cln_atlas0_9: -3783458401770928932
+      Prompts Cln_atlas0_90: 6870789014488451415
+      Prompts Cln_atlas0_91: 9665454704174623
+      Prompts Cln_atlas0_92: 5900668903054735191
+      Prompts Cln_atlas0_93: 3251962216557543544
+      Prompts Cln_atlas0_94: 8841961526559984794
+      Prompts Cln_atlas0_95: -4286282079614065225
+      Prompts Cln_atlas0_96: -6631384058981747804
+      Prompts Cln_atlas0_97: -4427900105235847080
+      Prompts Cln_atlas0_98: 736626031731534969
+      Prompts Cln_atlas0_99: -8711231913596922432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

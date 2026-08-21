@@ -1,0 +1,2873 @@
+fileFormatVersion: 2
+guid: e1cf1c1a45d38024f8aea798dd2b8564
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6370996877465391921
+    second: Bone Beast Child Call Cln_atlas0_0
+  - first:
+      213: -5266572363676281255
+    second: Bone Beast Child Call Cln_atlas0_1
+  - first:
+      213: 2052888010383187495
+    second: Bone Beast Child Call Cln_atlas0_2
+  - first:
+      213: 270459118980267211
+    second: Bone Beast Child Call Cln_atlas0_3
+  - first:
+      213: 5137626492894212928
+    second: Bone Beast Child Call Cln_atlas0_4
+  - first:
+      213: 256570282680237306
+    second: Bone Beast Child Call Cln_atlas0_5
+  - first:
+      213: -4265873193143577852
+    second: Bone Beast Child Call Cln_atlas0_6
+  - first:
+      213: -3017848227780603743
+    second: Bone Beast Child Call Cln_atlas0_7
+  - first:
+      213: -5044989437368543404
+    second: Bone Beast Child Call Cln_atlas0_8
+  - first:
+      213: 5972373171636480094
+    second: Bone Beast Child Call Cln_atlas0_9
+  - first:
+      213: 2824552536845211227
+    second: Bone Beast Child Call Cln_atlas0_10
+  - first:
+      213: -5669693910212907018
+    second: Bone Beast Child Call Cln_atlas0_11
+  - first:
+      213: 3305701384446733933
+    second: Bone Beast Child Call Cln_atlas0_12
+  - first:
+      213: -2288963640311542194
+    second: Bone Beast Child Call Cln_atlas0_13
+  - first:
+      213: -5090333503670052222
+    second: Bone Beast Child Call Cln_atlas0_14
+  - first:
+      213: -5514058538369730071
+    second: Bone Beast Child Call Cln_atlas0_15
+  - first:
+      213: 855094372449319462
+    second: Bone Beast Child Call Cln_atlas0_16
+  - first:
+      213: -9174317234949588003
+    second: Bone Beast Child Call Cln_atlas0_17
+  - first:
+      213: -4726335801151664507
+    second: Bone Beast Child Call Cln_atlas0_18
+  - first:
+      213: 5419784419590961776
+    second: Bone Beast Child Call Cln_atlas0_19
+  - first:
+      213: -4145564475030111159
+    second: Bone Beast Child Call Cln_atlas0_20
+  - first:
+      213: 203738891470449408
+    second: Bone Beast Child Call Cln_atlas0_21
+  - first:
+      213: -5555476224199435283
+    second: Bone Beast Child Call Cln_atlas0_22
+  - first:
+      213: 767128720147980592
+    second: Bone Beast Child Call Cln_atlas0_23
+  - first:
+      213: 55115749536467982
+    second: Bone Beast Child Call Cln_atlas0_24
+  - first:
+      213: -3228930676183925970
+    second: Bone Beast Child Call Cln_atlas0_25
+  - first:
+      213: -5313341129370552985
+    second: Bone Beast Child Call Cln_atlas0_26
+  - first:
+      213: 957374463810409223
+    second: Bone Beast Child Call Cln_atlas0_27
+  - first:
+      213: 5914297756960476067
+    second: Bone Beast Child Call Cln_atlas0_28
+  - first:
+      213: 963163340102068533
+    second: Bone Beast Child Call Cln_atlas0_29
+  - first:
+      213: 5410490961897940982
+    second: Bone Beast Child Call Cln_atlas0_30
+  - first:
+      213: 2657201325922123204
+    second: Bone Beast Child Call Cln_atlas0_31
+  - first:
+      213: 3960810332436894182
+    second: Bone Beast Child Call Cln_atlas0_32
+  - first:
+      213: 8758796197961084966
+    second: Bone Beast Child Call Cln_atlas0_33
+  - first:
+      213: -8676686042070040567
+    second: Bone Beast Child Call Cln_atlas0_34
+  - first:
+      213: 7208512777533371024
+    second: Bone Beast Child Call Cln_atlas0_35
+  - first:
+      213: -3263253270707097880
+    second: Bone Beast Child Call Cln_atlas0_36
+  - first:
+      213: -7047255107843791629
+    second: Bone Beast Child Call Cln_atlas0_37
+  - first:
+      213: -1238899938046963740
+    second: Bone Beast Child Call Cln_atlas0_38
+  - first:
+      213: 4303047995686826081
+    second: Bone Beast Child Call Cln_atlas0_39
+  - first:
+      213: -4440722566527235885
+    second: Bone Beast Child Call Cln_atlas0_40
+  - first:
+      213: 2892689914533942003
+    second: Bone Beast Child Call Cln_atlas0_41
+  - first:
+      213: 6785209298161710911
+    second: Bone Beast Child Call Cln_atlas0_42
+  - first:
+      213: -2661662797036718353
+    second: Bone Beast Child Call Cln_atlas0_43
+  - first:
+      213: -577001732317442716
+    second: Bone Beast Child Call Cln_atlas0_44
+  - first:
+      213: -8291167504700031781
+    second: Bone Beast Child Call Cln_atlas0_45
+  - first:
+      213: -2997270042025878324
+    second: Bone Beast Child Call Cln_atlas0_46
+  - first:
+      213: -4321903783615175938
+    second: Bone Beast Child Call Cln_atlas0_47
+  - first:
+      213: -6732734192647376965
+    second: Bone Beast Child Call Cln_atlas0_48
+  - first:
+      213: 2839085690152176845
+    second: Bone Beast Child Call Cln_atlas0_49
+  - first:
+      213: -9183755032484088593
+    second: Bone Beast Child Call Cln_atlas0_50
+  - first:
+      213: 5547199780343229483
+    second: Bone Beast Child Call Cln_atlas0_51
+  - first:
+      213: -348723181992055105
+    second: Bone Beast Child Call Cln_atlas0_52
+  - first:
+      213: 4179748139291306676
+    second: Bone Beast Child Call Cln_atlas0_53
+  - first:
+      213: 805390002290011037
+    second: Bone Beast Child Call Cln_atlas0_54
+  - first:
+      213: 3381597445178138877
+    second: Bone Beast Child Call Cln_atlas0_55
+  - first:
+      213: -7889727419261934178
+    second: Bone Beast Child Call Cln_atlas0_56
+  - first:
+      213: 7907462161529749273
+    second: Bone Beast Child Call Cln_atlas0_57
+  - first:
+      213: -1968494151647647542
+    second: Bone Beast Child Call Cln_atlas0_58
+  - first:
+      213: -6183020910846462855
+    second: Bone Beast Child Call Cln_atlas0_59
+  - first:
+      213: -5394714811895068512
+    second: Bone Beast Child Call Cln_atlas0_60
+  - first:
+      213: -6340874617701553975
+    second: Bone Beast Child Call Cln_atlas0_61
+  - first:
+      213: 6382138042996078285
+    second: Bone Beast Child Call Cln_atlas0_62
+  - first:
+      213: 5955842508319160523
+    second: Bone Beast Child Call Cln_atlas0_63
+  - first:
+      213: -3741608189857771148
+    second: Bone Beast Child Call Cln_atlas0_64
+  - first:
+      213: 953369229275294815
+    second: Bone Beast Child Call Cln_atlas0_65
+  - first:
+      213: -4148714549027267759
+    second: Bone Beast Child Call Cln_atlas0_66
+  - first:
+      213: -2923969489565244770
+    second: Bone Beast Child Call Cln_atlas0_67
+  - first:
+      213: -2674049010284703503
+    second: Bone Beast Child Call Cln_atlas0_68
+  - first:
+      213: -705914401220077223
+    second: Bone Beast Child Call Cln_atlas0_69
+  - first:
+      213: -1024521257654656205
+    second: Bone Beast Child Call Cln_atlas0_70
+  - first:
+      213: -4615633398423376681
+    second: Bone Beast Child Call Cln_atlas0_71
+  - first:
+      213: -5621433912206492631
+    second: Bone Beast Child Call Cln_atlas0_72
+  - first:
+      213: -1440805562252346839
+    second: Bone Beast Child Call Cln_atlas0_73
+  - first:
+      213: -1224353592218116423
+    second: Bone Beast Child Call Cln_atlas0_74
+  - first:
+      213: -8310222630615299454
+    second: Bone Beast Child Call Cln_atlas0_75
+  - first:
+      213: 5444768547171587234
+    second: Bone Beast Child Call Cln_atlas0_76
+  - first:
+      213: -3123542328577573481
+    second: Bone Beast Child Call Cln_atlas0_77
+  - first:
+      213: -3113056576833266379
+    second: Bone Beast Child Call Cln_atlas0_78
+  - first:
+      213: -2814788828225012131
+    second: Bone Beast Child Call Cln_atlas0_79
+  - first:
+      213: -5902470012183112111
+    second: Bone Beast Child Call Cln_atlas0_80
+  - first:
+      213: -6418412694513642431
+    second: Bone Beast Child Call Cln_atlas0_81
+  - first:
+      213: 7297729063976752323
+    second: Bone Beast Child Call Cln_atlas0_82
+  - first:
+      213: -9160166215104823432
+    second: Bone Beast Child Call Cln_atlas0_83
+  - first:
+      213: -4631780988502655167
+    second: Bone Beast Child Call Cln_atlas0_84
+  - first:
+      213: -8520391923666074538
+    second: Bone Beast Child Call Cln_atlas0_85
+  - first:
+      213: -6176976309196671923
+    second: Bone Beast Child Call Cln_atlas0_86
+  - first:
+      213: -4696643687485546151
+    second: Bone Beast Child Call Cln_atlas0_87
+  - first:
+      213: 6377218995073804058
+    second: Bone Beast Child Call Cln_atlas0_88
+  - first:
+      213: 5860920374355553893
+    second: Bone Beast Child Call Cln_atlas0_89
+  - first:
+      213: -5783633684172022646
+    second: Bone Beast Child Call Cln_atlas0_90
+  - first:
+      213: 6323544405147484669
+    second: Bone Beast Child Call Cln_atlas0_91
+  - first:
+      213: -2128549124435377276
+    second: Bone Beast Child Call Cln_atlas0_92
+  - first:
+      213: -1921913091083215614
+    second: Bone Beast Child Call Cln_atlas0_93
+  - first:
+      213: 7620775904202072003
+    second: Bone Beast Child Call Cln_atlas0_94
+  - first:
+      213: 2327706154658323415
+    second: Bone Beast Child Call Cln_atlas0_95
+  - first:
+      213: -1849657136678674749
+    second: Bone Beast Child Call Cln_atlas0_96
+  - first:
+      213: -8417607187556504526
+    second: Bone Beast Child Call Cln_atlas0_97
+  - first:
+      213: -4284319355416353144
+    second: Bone Beast Child Call Cln_atlas0_98
+  - first:
+      213: 4039562679996794125
+    second: Bone Beast Child Call Cln_atlas0_99
+  - first:
+      213: -4846099220141881862
+    second: Bone Beast Child Call Cln_atlas0_100
+  - first:
+      213: -1937059305113443882
+    second: Bone Beast Child Call Cln_atlas0_101
+  - first:
+      213: -7714484973982730470
+    second: Bone Beast Child Call Cln_atlas0_102
+  - first:
+      213: -8309667896701859497
+    second: Bone Beast Child Call Cln_atlas0_103
+  - first:
+      213: 3034718224879657377
+    second: Bone Beast Child Call Cln_atlas0_104
+  - first:
+      213: -3442658276962683827
+    second: Bone Beast Child Call Cln_atlas0_105
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1879
+        width: 145
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc6d8d481ca597a0800000000000000
+      internalID: -6370996877465391921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 2040
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9569f27b65069e6b0800000000000000
+      internalID: -5266572363676281255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1875
+        width: 118
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e5c8ec4c25d7c10800000000000000
+      internalID: 2052888010383187495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1868
+        width: 128
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc7511c22dd0c300800000000000000
+      internalID: 270459118980267211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1876
+        width: 131
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043789133148c4740800000000000000
+      internalID: 5137626492894212928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1876
+        width: 140
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afcb31f00558f8300800000000000000
+      internalID: 256570282680237306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 1939
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403d0d1bee29cc4c0800000000000000
+      internalID: -4265873193143577852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1929
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0581da6037e16d0800000000000000
+      internalID: -3017848227780603743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1849
+        width: 257
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457dc0216d89cf9b0800000000000000
+      internalID: -5044989437368543404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1924
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e582771b1c122e250800000000000000
+      internalID: 5972373171636480094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1809
+        width: 88
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5656103193d23720800000000000000
+      internalID: 2824552536845211227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1652
+        width: 175
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff60909d633151b0800000000000000
+      internalID: -5669693910212907018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1722
+        width: 149
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ee67115e530ed20800000000000000
+      internalID: 3305701384446733933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1724
+        width: 176
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e027352b7fb30e0800000000000000
+      internalID: -2288963640311542194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1723
+        width: 157
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a1a7de5a08b59b0800000000000000
+      internalID: -5090333503670052222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1598
+        width: 140
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e933cd59f02a73b0800000000000000
+      internalID: -5514058538369730071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1723
+        width: 124
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62af64f1dc7eddb00800000000000000
+      internalID: 855094372449319462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1737
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbf51a15174ea080800000000000000
+      internalID: -9174317234949588003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1598
+        width: 181
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ec42b41aea86eb0800000000000000
+      internalID: -4726335801151664507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1716
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a7ae0e631f63b40800000000000000
+      internalID: 5419784419590961776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 1589
+        width: 296
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94cf958f21ff776c0800000000000000
+      internalID: -4145564475030111159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1592
+        width: 87
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b270d3173d3d200800000000000000
+      internalID: 203738891470449408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1510
+        width: 181
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: debd67aeecbf6e2b0800000000000000
+      internalID: -5555476224199435283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1423
+        width: 182
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031ab6da18365aa00800000000000000
+      internalID: 767128720147980592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1413
+        width: 182
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c86a07b7fc3c000800000000000000
+      internalID: 55115749536467982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1369
+        width: 190
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bf1b958a88033d0800000000000000
+      internalID: -3228930676183925970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 1569
+        width: 137
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7653565e4683346b0800000000000000
+      internalID: -5313341129370552985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1495
+        width: 103
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7031370a007494d00800000000000000
+      internalID: 957374463810409223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 1588
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abc483897ec31250800000000000000
+      internalID: 5914297756960476067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1373
+        width: 185
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539667b64f7dd5d00800000000000000
+      internalID: 963163340102068533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1447
+        width: 186
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f763642ddce51b40800000000000000
+      internalID: 5410490961897940982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 1319
+        width: 289
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdf848078640e420800000000000000
+      internalID: 2657201325922123204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1230
+        width: 185
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e119971300a7f630800000000000000
+      internalID: 3960810332436894182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1283
+        width: 189
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62033876cbe7d8970800000000000000
+      internalID: 8758796197961084966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1274
+        width: 214
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90043da0408369780800000000000000
+      internalID: -8676686042070040567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1230
+        width: 186
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092bdb7cd28c90460800000000000000
+      internalID: 7208512777533371024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1080
+        width: 370
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee2f53907896b2d0800000000000000
+      internalID: -3263253270707097880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1311
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4e96f31de133e90800000000000000
+      internalID: -7047255107843791629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1280
+        width: 92
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef0570021b8ecee0800000000000000
+      internalID: -1238899938046963740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1296
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160be528a5f77bb30800000000000000
+      internalID: 4303047995686826081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1082
+        width: 185
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8451c8a526f52c0800000000000000
+      internalID: -4440722566527235885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1140
+        width: 186
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f29621b626e42820800000000000000
+      internalID: 2892689914533942003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 848
+        width: 190
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f373b9738e7e92e50800000000000000
+      internalID: 6785209298161710911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1126
+        width: 186
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6f0c6c9cfdf0bd0800000000000000
+      internalID: -2661662797036718353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1021
+        width: 272
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d0f664bf31ef7f0800000000000000
+      internalID: -577001732317442716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 976
+        width: 188
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcb71d351bdfec80800000000000000
+      internalID: -8291167504700031781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 1102
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc9029e6ce8766d0800000000000000
+      internalID: -2997270042025878324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 931
+        width: 185
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2633048638504c0800000000000000
+      internalID: -4321903783615175938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 930
+        width: 186
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf60206ce58092a0800000000000000
+      internalID: -6732734192647376965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1076
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc4a60a465766720800000000000000
+      internalID: 2839085690152176845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 871
+        width: 227
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe47490a47fbc8080800000000000000
+      internalID: -9183755032484088593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 186
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2cab755fcc9bfc40800000000000000
+      internalID: 5547199780343229483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 834
+        width: 187
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe6b641d16192bf0800000000000000
+      internalID: -348723181992055105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 784
+        width: 184
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baee0599c2710a30800000000000000
+      internalID: 4179748139291306676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 723
+        width: 213
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ba520a0f15d2b00800000000000000
+      internalID: 805390002290011037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 871
+        width: 77
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0263db5f8ddee20800000000000000
+      internalID: 3381597445178138877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 654
+        width: 192
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95ab38b6be028290800000000000000
+      internalID: -7889727419261934178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 701
+        width: 190
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fb2dcb0f2fcbd60800000000000000
+      internalID: 7907462161529749273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 587
+        width: 194
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8ab94aff08ea4e0800000000000000
+      internalID: -1968494151647647542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 682
+        width: 190
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9743f2a9d3f713aa0800000000000000
+      internalID: -6183020910846462855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 663
+        width: 193
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8c474067f1225b0800000000000000
+      internalID: -5394714811895068512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 602
+        width: 194
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8ab9e6120b008a0800000000000000
+      internalID: -6340874617701553975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 536
+        width: 196
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6b9407cb8e19850800000000000000
+      internalID: 6382138042996078285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 559
+        width: 194
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8f886b43767a250800000000000000
+      internalID: 5955842508319160523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 529
+        width: 170
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471d5dadc23231cc0800000000000000
+      internalID: -3741608189857771148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 645
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cedba434c0b3d00800000000000000
+      internalID: 953369229275294815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 446
+        width: 219
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b1cb6391ecc66c0800000000000000
+      internalID: -4148714549027267759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 532
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e922268bd39fb67d0800000000000000
+      internalID: -2923969489565244770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 448
+        width: 198
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0def5c79ed3ead0800000000000000
+      internalID: -2674049010284703503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 447
+        width: 197
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959d17997961436f0800000000000000
+      internalID: -705914401220077223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 476
+        width: 181
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33368a4285b28c1f0800000000000000
+      internalID: -1024521257654656205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 452
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcab89f0e9f1ffb0800000000000000
+      internalID: -4615633398423376681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_72
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 415
+        width: 197
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cf896f3a7acf1b0800000000000000
+      internalID: -5621433912206492631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_73
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 449
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92aba8f89fa310ce0800000000000000
+      internalID: -1440805562252346839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_74
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 339
+        width: 138
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be9d5015e8320fe0800000000000000
+      internalID: -1224353592218116423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 346
+        width: 437
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a43c10c882cac80800000000000000
+      internalID: -8310222630615299454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_76
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 356
+        width: 213
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4d1626524bf8b40800000000000000
+      internalID: 5444768547171587234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_77
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 415
+        width: 26
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dbc382dc2f6a4d0800000000000000
+      internalID: -3123542328577573481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_78
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 425
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dd82c79833cc4d0800000000000000
+      internalID: -3113056576833266379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_79
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 439
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ef8ef597cdfe8d0800000000000000
+      internalID: -2814788828225012131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_80
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 319
+        width: 222
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1561e6aebc6361ea0800000000000000
+      internalID: -5902470012183112111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_81
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 402
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14418a919a73de6a0800000000000000
+      internalID: -6418412694513642431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_82
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 335
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4d06d2bedb64560800000000000000
+      internalID: 7297729063976752323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_83
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 257
+        width: 222
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f74292c5d80e080800000000000000
+      internalID: -9160166215104823432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_84
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 352
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f34ee2bbb98bfb0800000000000000
+      internalID: -4631780988502655167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 234
+        width: 220
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654c6ca30bc71c980800000000000000
+      internalID: -8520391923666074538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_86
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 214
+        width: 219
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44345816c8f64aa0800000000000000
+      internalID: -6176976309196671923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_87
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 106
+        width: 209
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951e7da337b22deb0800000000000000
+      internalID: -4696643687485546151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_88
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 257
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a176f3853ee608850800000000000000
+      internalID: 6377218995073804058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_89
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 213
+        width: 224
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56eef4a270c265150800000000000000
+      internalID: 5860920374355553893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_90
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 215
+        width: 120
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c51f7aec76cbfa0800000000000000
+      internalID: -5783633684172022646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 127
+        width: 222
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df18936022eb1c750800000000000000
+      internalID: 6323544405147484669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_92
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 230
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4838f0f49dfd572e0800000000000000
+      internalID: -2128549124435377276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_93
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 221
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ddfc4f93ef355e0800000000000000
+      internalID: -1921913091083215614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_94
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 217
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf12daee4f62c960800000000000000
+      internalID: 7620775904202072003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_95
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 107
+        width: 229
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db56e93a6cad4020800000000000000
+      internalID: 2327706154658323415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_96
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 106
+        width: 233
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce500452a2b456e0800000000000000
+      internalID: -1849657136678674749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_97
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 0
+        width: 107
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c6bee7cd6ae2b80800000000000000
+      internalID: -8417607187556504526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_98
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 198
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886e31cde3a0b84c0800000000000000
+      internalID: -4284319355416353144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_99
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 174
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05422ddad86f0830800000000000000
+      internalID: 4039562679996794125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 222
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5452d5f623fbcb0800000000000000
+      internalID: -4846099220141881862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_101
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 0
+        width: 231
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d129d133de2e15e0800000000000000
+      internalID: -1937059305113443882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_102
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 0
+        width: 226
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17bbac0ac4a0f490800000000000000
+      internalID: -7714484973982730470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_103
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 103
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7594e9f03112eac80800000000000000
+      internalID: -8309667896701859497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_104
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 0
+        width: 226
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a12b5b952c7d1a20800000000000000
+      internalID: 3034718224879657377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bone Beast Child Call Cln_atlas0_105
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 108
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44b49e79883930d0800000000000000
+      internalID: -3442658276962683827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bone Beast Child Call Cln_atlas0_0: -6370996877465391921
+      Bone Beast Child Call Cln_atlas0_1: -5266572363676281255
+      Bone Beast Child Call Cln_atlas0_10: 2824552536845211227
+      Bone Beast Child Call Cln_atlas0_100: -4846099220141881862
+      Bone Beast Child Call Cln_atlas0_101: -1937059305113443882
+      Bone Beast Child Call Cln_atlas0_102: -7714484973982730470
+      Bone Beast Child Call Cln_atlas0_103: -8309667896701859497
+      Bone Beast Child Call Cln_atlas0_104: 3034718224879657377
+      Bone Beast Child Call Cln_atlas0_105: -3442658276962683827
+      Bone Beast Child Call Cln_atlas0_11: -5669693910212907018
+      Bone Beast Child Call Cln_atlas0_12: 3305701384446733933
+      Bone Beast Child Call Cln_atlas0_13: -2288963640311542194
+      Bone Beast Child Call Cln_atlas0_14: -5090333503670052222
+      Bone Beast Child Call Cln_atlas0_15: -5514058538369730071
+      Bone Beast Child Call Cln_atlas0_16: 855094372449319462
+      Bone Beast Child Call Cln_atlas0_17: -9174317234949588003
+      Bone Beast Child Call Cln_atlas0_18: -4726335801151664507
+      Bone Beast Child Call Cln_atlas0_19: 5419784419590961776
+      Bone Beast Child Call Cln_atlas0_2: 2052888010383187495
+      Bone Beast Child Call Cln_atlas0_20: -4145564475030111159
+      Bone Beast Child Call Cln_atlas0_21: 203738891470449408
+      Bone Beast Child Call Cln_atlas0_22: -5555476224199435283
+      Bone Beast Child Call Cln_atlas0_23: 767128720147980592
+      Bone Beast Child Call Cln_atlas0_24: 55115749536467982
+      Bone Beast Child Call Cln_atlas0_25: -3228930676183925970
+      Bone Beast Child Call Cln_atlas0_26: -5313341129370552985
+      Bone Beast Child Call Cln_atlas0_27: 957374463810409223
+      Bone Beast Child Call Cln_atlas0_28: 5914297756960476067
+      Bone Beast Child Call Cln_atlas0_29: 963163340102068533
+      Bone Beast Child Call Cln_atlas0_3: 270459118980267211
+      Bone Beast Child Call Cln_atlas0_30: 5410490961897940982
+      Bone Beast Child Call Cln_atlas0_31: 2657201325922123204
+      Bone Beast Child Call Cln_atlas0_32: 3960810332436894182
+      Bone Beast Child Call Cln_atlas0_33: 8758796197961084966
+      Bone Beast Child Call Cln_atlas0_34: -8676686042070040567
+      Bone Beast Child Call Cln_atlas0_35: 7208512777533371024
+      Bone Beast Child Call Cln_atlas0_36: -3263253270707097880
+      Bone Beast Child Call Cln_atlas0_37: -7047255107843791629
+      Bone Beast Child Call Cln_atlas0_38: -1238899938046963740
+      Bone Beast Child Call Cln_atlas0_39: 4303047995686826081
+      Bone Beast Child Call Cln_atlas0_4: 5137626492894212928
+      Bone Beast Child Call Cln_atlas0_40: -4440722566527235885
+      Bone Beast Child Call Cln_atlas0_41: 2892689914533942003
+      Bone Beast Child Call Cln_atlas0_42: 6785209298161710911
+      Bone Beast Child Call Cln_atlas0_43: -2661662797036718353
+      Bone Beast Child Call Cln_atlas0_44: -577001732317442716
+      Bone Beast Child Call Cln_atlas0_45: -8291167504700031781
+      Bone Beast Child Call Cln_atlas0_46: -2997270042025878324
+      Bone Beast Child Call Cln_atlas0_47: -4321903783615175938
+      Bone Beast Child Call Cln_atlas0_48: -6732734192647376965
+      Bone Beast Child Call Cln_atlas0_49: 2839085690152176845
+      Bone Beast Child Call Cln_atlas0_5: 256570282680237306
+      Bone Beast Child Call Cln_atlas0_50: -9183755032484088593
+      Bone Beast Child Call Cln_atlas0_51: 5547199780343229483
+      Bone Beast Child Call Cln_atlas0_52: -348723181992055105
+      Bone Beast Child Call Cln_atlas0_53: 4179748139291306676
+      Bone Beast Child Call Cln_atlas0_54: 805390002290011037
+      Bone Beast Child Call Cln_atlas0_55: 3381597445178138877
+      Bone Beast Child Call Cln_atlas0_56: -7889727419261934178
+      Bone Beast Child Call Cln_atlas0_57: 7907462161529749273
+      Bone Beast Child Call Cln_atlas0_58: -1968494151647647542
+      Bone Beast Child Call Cln_atlas0_59: -6183020910846462855
+      Bone Beast Child Call Cln_atlas0_6: -4265873193143577852
+      Bone Beast Child Call Cln_atlas0_60: -5394714811895068512
+      Bone Beast Child Call Cln_atlas0_61: -6340874617701553975
+      Bone Beast Child Call Cln_atlas0_62: 6382138042996078285
+      Bone Beast Child Call Cln_atlas0_63: 5955842508319160523
+      Bone Beast Child Call Cln_atlas0_64: -3741608189857771148
+      Bone Beast Child Call Cln_atlas0_65: 953369229275294815
+      Bone Beast Child Call Cln_atlas0_66: -4148714549027267759
+      Bone Beast Child Call Cln_atlas0_67: -2923969489565244770
+      Bone Beast Child Call Cln_atlas0_68: -2674049010284703503
+      Bone Beast Child Call Cln_atlas0_69: -705914401220077223
+      Bone Beast Child Call Cln_atlas0_7: -3017848227780603743
+      Bone Beast Child Call Cln_atlas0_70: -1024521257654656205
+      Bone Beast Child Call Cln_atlas0_71: -4615633398423376681
+      Bone Beast Child Call Cln_atlas0_72: -5621433912206492631
+      Bone Beast Child Call Cln_atlas0_73: -1440805562252346839
+      Bone Beast Child Call Cln_atlas0_74: -1224353592218116423
+      Bone Beast Child Call Cln_atlas0_75: -8310222630615299454
+      Bone Beast Child Call Cln_atlas0_76: 5444768547171587234
+      Bone Beast Child Call Cln_atlas0_77: -3123542328577573481
+      Bone Beast Child Call Cln_atlas0_78: -3113056576833266379
+      Bone Beast Child Call Cln_atlas0_79: -2814788828225012131
+      Bone Beast Child Call Cln_atlas0_8: -5044989437368543404
+      Bone Beast Child Call Cln_atlas0_80: -5902470012183112111
+      Bone Beast Child Call Cln_atlas0_81: -6418412694513642431
+      Bone Beast Child Call Cln_atlas0_82: 7297729063976752323
+      Bone Beast Child Call Cln_atlas0_83: -9160166215104823432
+      Bone Beast Child Call Cln_atlas0_84: -4631780988502655167
+      Bone Beast Child Call Cln_atlas0_85: -8520391923666074538
+      Bone Beast Child Call Cln_atlas0_86: -6176976309196671923
+      Bone Beast Child Call Cln_atlas0_87: -4696643687485546151
+      Bone Beast Child Call Cln_atlas0_88: 6377218995073804058
+      Bone Beast Child Call Cln_atlas0_89: 5860920374355553893
+      Bone Beast Child Call Cln_atlas0_9: 5972373171636480094
+      Bone Beast Child Call Cln_atlas0_90: -5783633684172022646
+      Bone Beast Child Call Cln_atlas0_91: 6323544405147484669
+      Bone Beast Child Call Cln_atlas0_92: -2128549124435377276
+      Bone Beast Child Call Cln_atlas0_93: -1921913091083215614
+      Bone Beast Child Call Cln_atlas0_94: 7620775904202072003
+      Bone Beast Child Call Cln_atlas0_95: 2327706154658323415
+      Bone Beast Child Call Cln_atlas0_96: -1849657136678674749
+      Bone Beast Child Call Cln_atlas0_97: -8417607187556504526
+      Bone Beast Child Call Cln_atlas0_98: -4284319355416353144
+      Bone Beast Child Call Cln_atlas0_99: 4039562679996794125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

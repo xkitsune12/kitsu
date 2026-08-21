@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: b7f1fd2bd8e437c409a30cc2de0ddc6b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1270014830276540743
+    second: Hornet Heart Grab Cln_atlas0_0
+  - first:
+      213: -3739660275854492135
+    second: Hornet Heart Grab Cln_atlas0_1
+  - first:
+      213: -2349822614748284365
+    second: Hornet Heart Grab Cln_atlas0_2
+  - first:
+      213: 1357316425233190139
+    second: Hornet Heart Grab Cln_atlas0_3
+  - first:
+      213: 5965005060286387835
+    second: Hornet Heart Grab Cln_atlas0_4
+  - first:
+      213: -7592386730043392772
+    second: Hornet Heart Grab Cln_atlas0_5
+  - first:
+      213: -7079023401450823034
+    second: Hornet Heart Grab Cln_atlas0_6
+  - first:
+      213: 988063829164437657
+    second: Hornet Heart Grab Cln_atlas0_7
+  - first:
+      213: -2813983631428798629
+    second: Hornet Heart Grab Cln_atlas0_8
+  - first:
+      213: 4749946340946874148
+    second: Hornet Heart Grab Cln_atlas0_9
+  - first:
+      213: -8301822273951387589
+    second: Hornet Heart Grab Cln_atlas0_10
+  - first:
+      213: 2813255099182438260
+    second: Hornet Heart Grab Cln_atlas0_11
+  - first:
+      213: -5460336929326816425
+    second: Hornet Heart Grab Cln_atlas0_12
+  - first:
+      213: -984423937752035002
+    second: Hornet Heart Grab Cln_atlas0_13
+  - first:
+      213: 2861365049104949272
+    second: Hornet Heart Grab Cln_atlas0_14
+  - first:
+      213: -3913585298608745057
+    second: Hornet Heart Grab Cln_atlas0_15
+  - first:
+      213: -211720171245501613
+    second: Hornet Heart Grab Cln_atlas0_16
+  - first:
+      213: -8704062236407125210
+    second: Hornet Heart Grab Cln_atlas0_17
+  - first:
+      213: 5553730811824250214
+    second: Hornet Heart Grab Cln_atlas0_18
+  - first:
+      213: 4783564627599976388
+    second: Hornet Heart Grab Cln_atlas0_19
+  - first:
+      213: -8964699425472746780
+    second: Hornet Heart Grab Cln_atlas0_20
+  - first:
+      213: 6377953156208982538
+    second: Hornet Heart Grab Cln_atlas0_21
+  - first:
+      213: -8993557772397624890
+    second: Hornet Heart Grab Cln_atlas0_22
+  - first:
+      213: -1846205491718722411
+    second: Hornet Heart Grab Cln_atlas0_23
+  - first:
+      213: 5123865628168222396
+    second: Hornet Heart Grab Cln_atlas0_24
+  - first:
+      213: -4230909855653430691
+    second: Hornet Heart Grab Cln_atlas0_25
+  - first:
+      213: 1971830972515959662
+    second: Hornet Heart Grab Cln_atlas0_26
+  - first:
+      213: 8753789729442615415
+    second: Hornet Heart Grab Cln_atlas0_27
+  - first:
+      213: -3542115527345509402
+    second: Hornet Heart Grab Cln_atlas0_28
+  - first:
+      213: -48227454537716923
+    second: Hornet Heart Grab Cln_atlas0_29
+  - first:
+      213: -1852990996060172228
+    second: Hornet Heart Grab Cln_atlas0_30
+  - first:
+      213: -7429019181099232396
+    second: Hornet Heart Grab Cln_atlas0_31
+  - first:
+      213: 1783088871988343165
+    second: Hornet Heart Grab Cln_atlas0_32
+  - first:
+      213: -9031417690216420248
+    second: Hornet Heart Grab Cln_atlas0_33
+  - first:
+      213: 4883298059634116653
+    second: Hornet Heart Grab Cln_atlas0_34
+  - first:
+      213: -6096237506736155091
+    second: Hornet Heart Grab Cln_atlas0_35
+  - first:
+      213: -2755341876300477770
+    second: Hornet Heart Grab Cln_atlas0_36
+  - first:
+      213: -52887498000293963
+    second: Hornet Heart Grab Cln_atlas0_37
+  - first:
+      213: -7424669560123982420
+    second: Hornet Heart Grab Cln_atlas0_38
+  - first:
+      213: 355499063383857301
+    second: Hornet Heart Grab Cln_atlas0_39
+  - first:
+      213: 4792274342075872833
+    second: Hornet Heart Grab Cln_atlas0_40
+  - first:
+      213: -5020472163892044161
+    second: Hornet Heart Grab Cln_atlas0_41
+  - first:
+      213: 2552614438763271745
+    second: Hornet Heart Grab Cln_atlas0_42
+  - first:
+      213: -2844314369237066117
+    second: Hornet Heart Grab Cln_atlas0_43
+  - first:
+      213: -2067751855942623646
+    second: Hornet Heart Grab Cln_atlas0_44
+  - first:
+      213: 2259139751910216395
+    second: Hornet Heart Grab Cln_atlas0_45
+  - first:
+      213: -25717442904487816
+    second: Hornet Heart Grab Cln_atlas0_46
+  - first:
+      213: -7987520099845058698
+    second: Hornet Heart Grab Cln_atlas0_47
+  - first:
+      213: 334000098992939197
+    second: Hornet Heart Grab Cln_atlas0_48
+  - first:
+      213: -3831604776387531577
+    second: Hornet Heart Grab Cln_atlas0_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1301
+        width: 156
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7497c1262cfff9110800000000000000
+      internalID: 1270014830276540743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1225
+        width: 158
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ebd0deace0a1cc0800000000000000
+      internalID: -3739660275854492135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1175
+        width: 150
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33abfb228c0c36fd0800000000000000
+      internalID: -2349822614748284365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1253
+        width: 164
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcc3dde81826d210800000000000000
+      internalID: 1357316425233190139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1333
+        width: 172
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7617c59f74f7c250800000000000000
+      internalID: 5965005060286387835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1329
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcbf56ce7c62a690800000000000000
+      internalID: -7592386730043392772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1201
+        width: 165
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682a8dff8b142cd90800000000000000
+      internalID: -7079023401450823034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99032c051de46bd00800000000000000
+      internalID: 988063829164437657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1322
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b573cecdbc8b2f8d0800000000000000
+      internalID: -2813983631428798629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1308
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f0e42e7033be140800000000000000
+      internalID: 4749946340946874148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1101
+        width: 158
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30b3b470a00acc80800000000000000
+      internalID: -8301822273951387589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1299
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47753518b90ba0720800000000000000
+      internalID: 2813255099182438260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1152
+        width: 168
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753278d2e7cf834b0800000000000000
+      internalID: -5460336929326816425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 1086
+        width: 203
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64116e1f4af9652f0800000000000000
+      internalID: -984423937752035002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1242
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8106e9c1a5c95b720800000000000000
+      internalID: 2861365049104949272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 889
+        width: 161
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f951c3ee7e620b9c0800000000000000
+      internalID: -3913585298608745057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1025
+        width: 160
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353802140a1df0df0800000000000000
+      internalID: -211720171245501613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 967
+        width: 131
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62baf081385f43780800000000000000
+      internalID: -8704062236407125210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 928
+        width: 202
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d1de89fb0d21d40800000000000000
+      internalID: 5553730811824250214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 995
+        width: 202
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c768343fa2a26240800000000000000
+      internalID: 4783564627599976388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1038
+        width: 140
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea6c8a9e5df69380800000000000000
+      internalID: -8964699425472746780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1032
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0afaed8a9a038850800000000000000
+      internalID: 6377953156208982538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 715
+        width: 340
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1494d1bd6703380800000000000000
+      internalID: -8993557772397624890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 763
+        width: 126
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ceabb03e5f066e0800000000000000
+      internalID: -1846205491718722411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 775
+        width: 217
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6fcc334a0ab1740800000000000000
+      internalID: 5123865628168222396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 837
+        width: 202
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5af31117e9c845c0800000000000000
+      internalID: -4230909855653430691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 681
+        width: 219
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e634de182d95d5b10800000000000000
+      internalID: 1971830972515959662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 837
+        width: 133
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770d3ed1165bb7970800000000000000
+      internalID: 8753789729442615415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 361
+        width: 221
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebec2fd1b0e7dec0800000000000000
+      internalID: -3542115527345509402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 542
+        width: 135
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54babd7b269a45ff0800000000000000
+      internalID: -48227454537716923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 530
+        width: 124
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3016d3b18ad846e0800000000000000
+      internalID: -1852990996060172228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 415
+        width: 292
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47354095a62d6e890800000000000000
+      internalID: -7429019181099232396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 358
+        width: 119
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7131d1c1edceb810800000000000000
+      internalID: 1783088871988343165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 525
+        width: 240
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ca8741675f9a280800000000000000
+      internalID: -9031417690216420248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 358
+        width: 227
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2888d066b5f4c340800000000000000
+      internalID: 4883298059634116653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 530
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2614907940d56ba0800000000000000
+      internalID: -6096237506736155091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 411
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba0a54792f03c9d0800000000000000
+      internalID: -2755341876300477770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 271
+        width: 164
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf12acc91b144ff0800000000000000
+      internalID: -52887498000293963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 203
+        width: 257
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad77266f5646f890800000000000000
+      internalID: -7424669560123982420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 353
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5989afeb38cfee400800000000000000
+      internalID: 355499063383857301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 188
+        width: 252
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146b6a1af14918240800000000000000
+      internalID: 4792274342075872833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 207
+        width: 206
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e5a72aa23b35ab0800000000000000
+      internalID: -5020472163892044161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 10
+        width: 162
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1469407ce45bc6320800000000000000
+      internalID: 2552614438763271745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 260
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ed518a627f688d0800000000000000
+      internalID: -2844314369237066117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 344
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e92e674aedd43e0800000000000000
+      internalID: -2067751855942623646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 203
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2929a82a31a5f10800000000000000
+      internalID: 2259139751910216395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87885273f12a4aff0800000000000000
+      internalID: -25717442904487816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 3
+        width: 293
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f4174f9c0a62190800000000000000
+      internalID: -7987520099845058698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 217
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db06b67025b92a400800000000000000
+      internalID: 334000098992939197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Heart Grab Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc2bbfa1c763dac0800000000000000
+      internalID: -3831604776387531577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hornet Heart Grab Cln_atlas0_0: 1270014830276540743
+      Hornet Heart Grab Cln_atlas0_1: -3739660275854492135
+      Hornet Heart Grab Cln_atlas0_10: -8301822273951387589
+      Hornet Heart Grab Cln_atlas0_11: 2813255099182438260
+      Hornet Heart Grab Cln_atlas0_12: -5460336929326816425
+      Hornet Heart Grab Cln_atlas0_13: -984423937752035002
+      Hornet Heart Grab Cln_atlas0_14: 2861365049104949272
+      Hornet Heart Grab Cln_atlas0_15: -3913585298608745057
+      Hornet Heart Grab Cln_atlas0_16: -211720171245501613
+      Hornet Heart Grab Cln_atlas0_17: -8704062236407125210
+      Hornet Heart Grab Cln_atlas0_18: 5553730811824250214
+      Hornet Heart Grab Cln_atlas0_19: 4783564627599976388
+      Hornet Heart Grab Cln_atlas0_2: -2349822614748284365
+      Hornet Heart Grab Cln_atlas0_20: -8964699425472746780
+      Hornet Heart Grab Cln_atlas0_21: 6377953156208982538
+      Hornet Heart Grab Cln_atlas0_22: -8993557772397624890
+      Hornet Heart Grab Cln_atlas0_23: -1846205491718722411
+      Hornet Heart Grab Cln_atlas0_24: 5123865628168222396
+      Hornet Heart Grab Cln_atlas0_25: -4230909855653430691
+      Hornet Heart Grab Cln_atlas0_26: 1971830972515959662
+      Hornet Heart Grab Cln_atlas0_27: 8753789729442615415
+      Hornet Heart Grab Cln_atlas0_28: -3542115527345509402
+      Hornet Heart Grab Cln_atlas0_29: -48227454537716923
+      Hornet Heart Grab Cln_atlas0_3: 1357316425233190139
+      Hornet Heart Grab Cln_atlas0_30: -1852990996060172228
+      Hornet Heart Grab Cln_atlas0_31: -7429019181099232396
+      Hornet Heart Grab Cln_atlas0_32: 1783088871988343165
+      Hornet Heart Grab Cln_atlas0_33: -9031417690216420248
+      Hornet Heart Grab Cln_atlas0_34: 4883298059634116653
+      Hornet Heart Grab Cln_atlas0_35: -6096237506736155091
+      Hornet Heart Grab Cln_atlas0_36: -2755341876300477770
+      Hornet Heart Grab Cln_atlas0_37: -52887498000293963
+      Hornet Heart Grab Cln_atlas0_38: -7424669560123982420
+      Hornet Heart Grab Cln_atlas0_39: 355499063383857301
+      Hornet Heart Grab Cln_atlas0_4: 5965005060286387835
+      Hornet Heart Grab Cln_atlas0_40: 4792274342075872833
+      Hornet Heart Grab Cln_atlas0_41: -5020472163892044161
+      Hornet Heart Grab Cln_atlas0_42: 2552614438763271745
+      Hornet Heart Grab Cln_atlas0_43: -2844314369237066117
+      Hornet Heart Grab Cln_atlas0_44: -2067751855942623646
+      Hornet Heart Grab Cln_atlas0_45: 2259139751910216395
+      Hornet Heart Grab Cln_atlas0_46: -25717442904487816
+      Hornet Heart Grab Cln_atlas0_47: -7987520099845058698
+      Hornet Heart Grab Cln_atlas0_48: 334000098992939197
+      Hornet Heart Grab Cln_atlas0_49: -3831604776387531577
+      Hornet Heart Grab Cln_atlas0_5: -7592386730043392772
+      Hornet Heart Grab Cln_atlas0_6: -7079023401450823034
+      Hornet Heart Grab Cln_atlas0_7: 988063829164437657
+      Hornet Heart Grab Cln_atlas0_8: -2813983631428798629
+      Hornet Heart Grab Cln_atlas0_9: 4749946340946874148
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

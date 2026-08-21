@@ -1,0 +1,2509 @@
+fileFormatVersion: 2
+guid: a031f17548fd4cc40837af3f3e871b14
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7040596792597260150
+    second: Rosary Thief Cln_atlas0_0
+  - first:
+      213: -1994875599988371203
+    second: Rosary Thief Cln_atlas0_1
+  - first:
+      213: -2040736710128079367
+    second: Rosary Thief Cln_atlas0_2
+  - first:
+      213: 3354953612545510778
+    second: Rosary Thief Cln_atlas0_3
+  - first:
+      213: -2260068251801741692
+    second: Rosary Thief Cln_atlas0_4
+  - first:
+      213: -4884091226220038095
+    second: Rosary Thief Cln_atlas0_5
+  - first:
+      213: 514502773604850159
+    second: Rosary Thief Cln_atlas0_6
+  - first:
+      213: -1064670338837779221
+    second: Rosary Thief Cln_atlas0_7
+  - first:
+      213: 5656631643921244252
+    second: Rosary Thief Cln_atlas0_8
+  - first:
+      213: 812836112403797915
+    second: Rosary Thief Cln_atlas0_9
+  - first:
+      213: 5850387056487638949
+    second: Rosary Thief Cln_atlas0_10
+  - first:
+      213: 6120252723410517531
+    second: Rosary Thief Cln_atlas0_11
+  - first:
+      213: -8694057514029733488
+    second: Rosary Thief Cln_atlas0_12
+  - first:
+      213: -8816735845921772175
+    second: Rosary Thief Cln_atlas0_13
+  - first:
+      213: 626782361445090388
+    second: Rosary Thief Cln_atlas0_14
+  - first:
+      213: -6130909927738923068
+    second: Rosary Thief Cln_atlas0_15
+  - first:
+      213: -5585380640916629324
+    second: Rosary Thief Cln_atlas0_16
+  - first:
+      213: -7425486143420783826
+    second: Rosary Thief Cln_atlas0_17
+  - first:
+      213: -4606559976031754682
+    second: Rosary Thief Cln_atlas0_18
+  - first:
+      213: -157851721346264431
+    second: Rosary Thief Cln_atlas0_19
+  - first:
+      213: -7044857637830965211
+    second: Rosary Thief Cln_atlas0_20
+  - first:
+      213: -999748135711147735
+    second: Rosary Thief Cln_atlas0_21
+  - first:
+      213: 7539396161644594973
+    second: Rosary Thief Cln_atlas0_22
+  - first:
+      213: -587629750002707420
+    second: Rosary Thief Cln_atlas0_23
+  - first:
+      213: -8564542281456674886
+    second: Rosary Thief Cln_atlas0_24
+  - first:
+      213: -84410776006300788
+    second: Rosary Thief Cln_atlas0_25
+  - first:
+      213: 1994225819458377730
+    second: Rosary Thief Cln_atlas0_26
+  - first:
+      213: -7619000260830556403
+    second: Rosary Thief Cln_atlas0_27
+  - first:
+      213: 2590131964829977998
+    second: Rosary Thief Cln_atlas0_28
+  - first:
+      213: 9172121107481647311
+    second: Rosary Thief Cln_atlas0_29
+  - first:
+      213: 328838041058570169
+    second: Rosary Thief Cln_atlas0_30
+  - first:
+      213: 5460428847495738941
+    second: Rosary Thief Cln_atlas0_31
+  - first:
+      213: -1781418361489955509
+    second: Rosary Thief Cln_atlas0_32
+  - first:
+      213: -5103628375561993789
+    second: Rosary Thief Cln_atlas0_33
+  - first:
+      213: 5934024918546722131
+    second: Rosary Thief Cln_atlas0_34
+  - first:
+      213: -3911216007132141976
+    second: Rosary Thief Cln_atlas0_35
+  - first:
+      213: 3300708368751885659
+    second: Rosary Thief Cln_atlas0_36
+  - first:
+      213: -2458570410762725618
+    second: Rosary Thief Cln_atlas0_37
+  - first:
+      213: 5486868152128712136
+    second: Rosary Thief Cln_atlas0_38
+  - first:
+      213: -9151570140516205874
+    second: Rosary Thief Cln_atlas0_39
+  - first:
+      213: 7035855274432735966
+    second: Rosary Thief Cln_atlas0_40
+  - first:
+      213: 6365397325586582398
+    second: Rosary Thief Cln_atlas0_41
+  - first:
+      213: 2598162050470566082
+    second: Rosary Thief Cln_atlas0_42
+  - first:
+      213: 8991648741605465001
+    second: Rosary Thief Cln_atlas0_43
+  - first:
+      213: 3940852097648532098
+    second: Rosary Thief Cln_atlas0_44
+  - first:
+      213: 5817726564483033941
+    second: Rosary Thief Cln_atlas0_45
+  - first:
+      213: -1443117528290000067
+    second: Rosary Thief Cln_atlas0_46
+  - first:
+      213: -106763771825042290
+    second: Rosary Thief Cln_atlas0_47
+  - first:
+      213: -5916945631949904668
+    second: Rosary Thief Cln_atlas0_48
+  - first:
+      213: 4215855479521144556
+    second: Rosary Thief Cln_atlas0_49
+  - first:
+      213: 4571032978537461823
+    second: Rosary Thief Cln_atlas0_50
+  - first:
+      213: 5389410859043382969
+    second: Rosary Thief Cln_atlas0_51
+  - first:
+      213: -394927408541914725
+    second: Rosary Thief Cln_atlas0_52
+  - first:
+      213: -8247142699990424953
+    second: Rosary Thief Cln_atlas0_53
+  - first:
+      213: 1495837579796710832
+    second: Rosary Thief Cln_atlas0_54
+  - first:
+      213: -5102976562677810046
+    second: Rosary Thief Cln_atlas0_55
+  - first:
+      213: -421939876675545280
+    second: Rosary Thief Cln_atlas0_56
+  - first:
+      213: 8767677384267305336
+    second: Rosary Thief Cln_atlas0_57
+  - first:
+      213: 3963531078545707698
+    second: Rosary Thief Cln_atlas0_58
+  - first:
+      213: 9074915105640256736
+    second: Rosary Thief Cln_atlas0_59
+  - first:
+      213: -6797222482397867030
+    second: Rosary Thief Cln_atlas0_60
+  - first:
+      213: 5402413191478136400
+    second: Rosary Thief Cln_atlas0_61
+  - first:
+      213: 8346265296744089729
+    second: Rosary Thief Cln_atlas0_62
+  - first:
+      213: -3202992240100593621
+    second: Rosary Thief Cln_atlas0_63
+  - first:
+      213: 6396326941523696462
+    second: Rosary Thief Cln_atlas0_64
+  - first:
+      213: 4568114278093496923
+    second: Rosary Thief Cln_atlas0_65
+  - first:
+      213: -6482039097278002175
+    second: Rosary Thief Cln_atlas0_66
+  - first:
+      213: -7066018252601926786
+    second: Rosary Thief Cln_atlas0_67
+  - first:
+      213: 5317083803319601779
+    second: Rosary Thief Cln_atlas0_68
+  - first:
+      213: 8386688622236489460
+    second: Rosary Thief Cln_atlas0_69
+  - first:
+      213: -5112558219762767113
+    second: Rosary Thief Cln_atlas0_70
+  - first:
+      213: -5086698697115032596
+    second: Rosary Thief Cln_atlas0_71
+  - first:
+      213: -2186950361135698253
+    second: Rosary Thief Cln_atlas0_72
+  - first:
+      213: 2886142004669099883
+    second: Rosary Thief Cln_atlas0_73
+  - first:
+      213: -5546241602561995016
+    second: Rosary Thief Cln_atlas0_74
+  - first:
+      213: 7858303054814292262
+    second: Rosary Thief Cln_atlas0_75
+  - first:
+      213: 3164858058063782046
+    second: Rosary Thief Cln_atlas0_76
+  - first:
+      213: -4089537881722231304
+    second: Rosary Thief Cln_atlas0_77
+  - first:
+      213: 3185887182476788350
+    second: Rosary Thief Cln_atlas0_78
+  - first:
+      213: -5039552981148749655
+    second: Rosary Thief Cln_atlas0_79
+  - first:
+      213: -2828574502910038440
+    second: Rosary Thief Cln_atlas0_80
+  - first:
+      213: -6377533112183605101
+    second: Rosary Thief Cln_atlas0_81
+  - first:
+      213: 7573804551692867497
+    second: Rosary Thief Cln_atlas0_82
+  - first:
+      213: 2683632579390960886
+    second: Rosary Thief Cln_atlas0_83
+  - first:
+      213: 2854737308418269909
+    second: Rosary Thief Cln_atlas0_84
+  - first:
+      213: -6457440629793799217
+    second: Rosary Thief Cln_atlas0_85
+  - first:
+      213: 1845923274235475061
+    second: Rosary Thief Cln_atlas0_86
+  - first:
+      213: 5048713554021516005
+    second: Rosary Thief Cln_atlas0_87
+  - first:
+      213: 5641036166480238948
+    second: Rosary Thief Cln_atlas0_88
+  - first:
+      213: -82268968521399918
+    second: Rosary Thief Cln_atlas0_89
+  - first:
+      213: 3980577003770488865
+    second: Rosary Thief Cln_atlas0_90
+  - first:
+      213: 1085849672524762229
+    second: Rosary Thief Cln_atlas0_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1595
+        width: 120
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677a38dea7935b160800000000000000
+      internalID: 7040596792597260150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1409
+        width: 121
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0599b0637c054e0800000000000000
+      internalID: -1994875599988371203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 1478
+        width: 144
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd67b046c8dda3e0800000000000000
+      internalID: -2040736710128079367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 1406
+        width: 111
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d40b909803f8e20800000000000000
+      internalID: 3354953612545510778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1294
+        width: 143
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486183b36ef92a0e0800000000000000
+      internalID: -2260068251801741692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1382
+        width: 159
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1387d8228e8383cb0800000000000000
+      internalID: -4884091226220038095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1363
+        width: 169
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe99ba0fb81e32700800000000000000
+      internalID: 514502773604850159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1396
+        width: 166
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becedaab7f78931f0800000000000000
+      internalID: -1064670338837779221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 1459
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50e8219284608e40800000000000000
+      internalID: 5656631643921244252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 1394
+        width: 160
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97107c3326c74b00800000000000000
+      internalID: 812836112403797915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1336
+        width: 156
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72d7cf700c03150800000000000000
+      internalID: 5850387056487638949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 1328
+        width: 164
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e308aec618fe450800000000000000
+      internalID: 6120252723410517531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1219
+        width: 134
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099217b01c0885780800000000000000
+      internalID: -8694057514029733488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1147
+        width: 173
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d21611679a4a580800000000000000
+      internalID: -8816735845921772175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1203
+        width: 143
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4544a65ac37c2b800800000000000000
+      internalID: 626782361445090388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1223
+        width: 179
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7a43757e1aaeaa0800000000000000
+      internalID: -6130909927738923068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1272
+        width: 174
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b812d256edbc72b0800000000000000
+      internalID: -5585380640916629324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1115
+        width: 160
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23a1d8c1bf53f890800000000000000
+      internalID: -7425486143420783826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1261
+        width: 182
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6466810cb163210c0800000000000000
+      internalID: -4606559976031754682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 1270
+        width: 182
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192d8fd12b23fcdf0800000000000000
+      internalID: -157851721346264431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 1203
+        width: 167
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52843ebbd43ab3e90800000000000000
+      internalID: -7044857637830965211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 1189
+        width: 168
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929f3121e5e2022f0800000000000000
+      internalID: -999748135711147735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 1225
+        width: 129
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1705c31dd051a860800000000000000
+      internalID: 7539396161644594973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 1006
+        width: 311
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42413a31bd158d7f0800000000000000
+      internalID: -587629750002707420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1028
+        width: 136
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab716f10c22a42980800000000000000
+      internalID: -8564542281456674886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 994
+        width: 171
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bede0b8dc14def0800000000000000
+      internalID: -84410776006300788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1026
+        width: 143
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2089ab221d9ecab10800000000000000
+      internalID: 1994225819458377730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1069
+        width: 166
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f069541afd34690800000000000000
+      internalID: -7619000260830556403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1111
+        width: 167
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d43158c4ff1f320800000000000000
+      internalID: 2590131964829977998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 1128
+        width: 175
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc85e402d8be94f70800000000000000
+      internalID: 9172121107481647311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 979
+        width: 170
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf6ee1c474409400800000000000000
+      internalID: 328838041058570169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1057
+        width: 174
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3677403b1757cb40800000000000000
+      internalID: 5460428847495738941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 1040
+        width: 167
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45680740712747e0800000000000000
+      internalID: -1781418361489955509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 1083
+        width: 163
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1060958054c29b0800000000000000
+      internalID: -5103628375561993789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 842
+        width: 129
+        height: 374
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d2b4e3934e95250800000000000000
+      internalID: 5934024918546722131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 872
+        width: 172
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866211793c198b9c0800000000000000
+      internalID: -3911216007132141976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 681
+        width: 179
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d7d9206c87ecd20800000000000000
+      internalID: 3300708368751885659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 677
+        width: 332
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07933bcc3761edd0800000000000000
+      internalID: -2458570410762725618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 966
+        width: 172
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd29018385452c40800000000000000
+      internalID: 5486868152128712136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 988
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecab57db1771ff080800000000000000
+      internalID: -9151570140516205874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 959
+        width: 159
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda2f93381164a160800000000000000
+      internalID: 7035855274432735966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 904
+        width: 166
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b4fcd642f665850800000000000000
+      internalID: 6365397325586582398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 666
+        width: 155
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8d2378e968e0420800000000000000
+      internalID: 2598162050470566082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 896
+        width: 161
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab5b7404e0c8cc70800000000000000
+      internalID: 8991648741605465001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 842
+        width: 187
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a91b07a18b0b630800000000000000
+      internalID: 3940852097648532098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 481
+        width: 187
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b6d5c9c77bcb050800000000000000
+      internalID: 5817726564483033941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 787
+        width: 184
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d338225014409fbe0800000000000000
+      internalID: -1443117528290000067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 654
+        width: 174
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ccc794ae2b48ef0800000000000000
+      internalID: -106763771825042290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 816
+        width: 181
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4a35c0c49c2eda0800000000000000
+      internalID: -5916945631949904668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 827
+        width: 169
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceeed39d83ab18a30800000000000000
+      internalID: 4215855479521144556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 649
+        width: 156
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38325e86429f6f30800000000000000
+      internalID: 4571032978537461823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 736
+        width: 180
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6e9e93f980bca40800000000000000
+      internalID: 5389410859043382969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 725
+        width: 183
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b992bc54d9fe48af0800000000000000
+      internalID: -394927408541914725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 680
+        width: 188
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7826d1bd8634c8d80800000000000000
+      internalID: -8247142699990424953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 489
+        width: 349
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b586718a5842c410800000000000000
+      internalID: 1495837579796710832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 615
+        width: 175
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cf17c5ad59e29b0800000000000000
+      internalID: -5102976562677810046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 466
+        width: 131
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0479e2eeae7f42af0800000000000000
+      internalID: -421939876675545280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 624
+        width: 159
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8719a7ab02c0da970800000000000000
+      internalID: 8767677384267305336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 643
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b210f8248a410730800000000000000
+      internalID: 3963531078545707698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 563
+        width: 181
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e49386253390fd70800000000000000
+      internalID: 9074915105640256736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 451
+        width: 143
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3506d5a2a6ba1a0800000000000000
+      internalID: -6797222482397867030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 565
+        width: 200
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e40f7ac2a39fa40800000000000000
+      internalID: 5402413191478136400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 518
+        width: 194
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1880a952114e3d370800000000000000
+      internalID: 8346265296744089729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 299
+        width: 335
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20b87e178fac83d0800000000000000
+      internalID: -3202992240100593621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 283
+        width: 267
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bd7c0d67154c850800000000000000
+      internalID: 6396326941523696462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 463
+        width: 195
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b522727abb3356f30800000000000000
+      internalID: 4568114278093496923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 251
+        width: 287
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c0d8ac8cb2b06a0800000000000000
+      internalID: -6482039097278002175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 450
+        width: 178
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b5c3d26d570fd90800000000000000
+      internalID: -7066018252601926786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 450
+        width: 142
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a09d94c831ac940800000000000000
+      internalID: 5317083803319601779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 390
+        width: 184
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6573a0ed0836470800000000000000
+      internalID: 8386688622236489460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 395
+        width: 185
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa6989f26b8c09b0800000000000000
+      internalID: -5112558219762767113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 352
+        width: 193
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce324074c7a6869b0800000000000000
+      internalID: -5086698697115032596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_72
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 267
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be2817cb3466a1e0800000000000000
+      internalID: -2186950361135698253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_73
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 287
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fa2af9cd2ad0820800000000000000
+      internalID: 2886142004669099883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_74
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 200
+        width: 270
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe8cc0d5aac703b0800000000000000
+      internalID: -5546241602561995016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_75
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 230
+        width: 198
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629a2974efc4e0d60800000000000000
+      internalID: 7858303054814292262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_76
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 226
+        width: 142
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90ac6bb2a5dbeb20800000000000000
+      internalID: 3164858058063782046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_77
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 174
+        width: 143
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f56170c6fa0f37c0800000000000000
+      internalID: -4089537881722231304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_78
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 171
+        width: 187
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72cffd438b863c20800000000000000
+      internalID: 3185887182476788350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 341
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a03edba349ef0ab0800000000000000
+      internalID: -5039552981148749655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_80
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 257
+        width: 8
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ee15dd972eeb8d0800000000000000
+      internalID: -2828574502910038440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_81
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 11
+        width: 302
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39831019c637e77a0800000000000000
+      internalID: -6377533112183605101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_82
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 251
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7d3edac1f8b1960800000000000000
+      internalID: 7573804551692867497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_83
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 333
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4734acc9d2e3520800000000000000
+      internalID: 2683632579390960886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_84
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 83
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2635bf4701e9720800000000000000
+      internalID: 2854737308418269909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_85
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 0
+        width: 357
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc347fec5ff8266a0800000000000000
+      internalID: -6457440629793799217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_86
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 0
+        width: 304
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5747e6310790e9910800000000000000
+      internalID: 1845923274235475061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_87
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 0
+        width: 197
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e207286a32a01640800000000000000
+      internalID: 5048713554021516005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_88
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 0
+        width: 198
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4699f24818cf84e40800000000000000
+      internalID: 5641036166480238948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_89
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2918e3b1fc8bbdef0800000000000000
+      internalID: -82268968521399918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_90
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 3
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12824d6e1b9dd3730800000000000000
+      internalID: 3980577003770488865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rosary Thief Cln_atlas0_91
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c005a2686b11f00800000000000000
+      internalID: 1085849672524762229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rosary Thief Cln_atlas0_0: 7040596792597260150
+      Rosary Thief Cln_atlas0_1: -1994875599988371203
+      Rosary Thief Cln_atlas0_10: 5850387056487638949
+      Rosary Thief Cln_atlas0_11: 6120252723410517531
+      Rosary Thief Cln_atlas0_12: -8694057514029733488
+      Rosary Thief Cln_atlas0_13: -8816735845921772175
+      Rosary Thief Cln_atlas0_14: 626782361445090388
+      Rosary Thief Cln_atlas0_15: -6130909927738923068
+      Rosary Thief Cln_atlas0_16: -5585380640916629324
+      Rosary Thief Cln_atlas0_17: -7425486143420783826
+      Rosary Thief Cln_atlas0_18: -4606559976031754682
+      Rosary Thief Cln_atlas0_19: -157851721346264431
+      Rosary Thief Cln_atlas0_2: -2040736710128079367
+      Rosary Thief Cln_atlas0_20: -7044857637830965211
+      Rosary Thief Cln_atlas0_21: -999748135711147735
+      Rosary Thief Cln_atlas0_22: 7539396161644594973
+      Rosary Thief Cln_atlas0_23: -587629750002707420
+      Rosary Thief Cln_atlas0_24: -8564542281456674886
+      Rosary Thief Cln_atlas0_25: -84410776006300788
+      Rosary Thief Cln_atlas0_26: 1994225819458377730
+      Rosary Thief Cln_atlas0_27: -7619000260830556403
+      Rosary Thief Cln_atlas0_28: 2590131964829977998
+      Rosary Thief Cln_atlas0_29: 9172121107481647311
+      Rosary Thief Cln_atlas0_3: 3354953612545510778
+      Rosary Thief Cln_atlas0_30: 328838041058570169
+      Rosary Thief Cln_atlas0_31: 5460428847495738941
+      Rosary Thief Cln_atlas0_32: -1781418361489955509
+      Rosary Thief Cln_atlas0_33: -5103628375561993789
+      Rosary Thief Cln_atlas0_34: 5934024918546722131
+      Rosary Thief Cln_atlas0_35: -3911216007132141976
+      Rosary Thief Cln_atlas0_36: 3300708368751885659
+      Rosary Thief Cln_atlas0_37: -2458570410762725618
+      Rosary Thief Cln_atlas0_38: 5486868152128712136
+      Rosary Thief Cln_atlas0_39: -9151570140516205874
+      Rosary Thief Cln_atlas0_4: -2260068251801741692
+      Rosary Thief Cln_atlas0_40: 7035855274432735966
+      Rosary Thief Cln_atlas0_41: 6365397325586582398
+      Rosary Thief Cln_atlas0_42: 2598162050470566082
+      Rosary Thief Cln_atlas0_43: 8991648741605465001
+      Rosary Thief Cln_atlas0_44: 3940852097648532098
+      Rosary Thief Cln_atlas0_45: 5817726564483033941
+      Rosary Thief Cln_atlas0_46: -1443117528290000067
+      Rosary Thief Cln_atlas0_47: -106763771825042290
+      Rosary Thief Cln_atlas0_48: -5916945631949904668
+      Rosary Thief Cln_atlas0_49: 4215855479521144556
+      Rosary Thief Cln_atlas0_5: -4884091226220038095
+      Rosary Thief Cln_atlas0_50: 4571032978537461823
+      Rosary Thief Cln_atlas0_51: 5389410859043382969
+      Rosary Thief Cln_atlas0_52: -394927408541914725
+      Rosary Thief Cln_atlas0_53: -8247142699990424953
+      Rosary Thief Cln_atlas0_54: 1495837579796710832
+      Rosary Thief Cln_atlas0_55: -5102976562677810046
+      Rosary Thief Cln_atlas0_56: -421939876675545280
+      Rosary Thief Cln_atlas0_57: 8767677384267305336
+      Rosary Thief Cln_atlas0_58: 3963531078545707698
+      Rosary Thief Cln_atlas0_59: 9074915105640256736
+      Rosary Thief Cln_atlas0_6: 514502773604850159
+      Rosary Thief Cln_atlas0_60: -6797222482397867030
+      Rosary Thief Cln_atlas0_61: 5402413191478136400
+      Rosary Thief Cln_atlas0_62: 8346265296744089729
+      Rosary Thief Cln_atlas0_63: -3202992240100593621
+      Rosary Thief Cln_atlas0_64: 6396326941523696462
+      Rosary Thief Cln_atlas0_65: 4568114278093496923
+      Rosary Thief Cln_atlas0_66: -6482039097278002175
+      Rosary Thief Cln_atlas0_67: -7066018252601926786
+      Rosary Thief Cln_atlas0_68: 5317083803319601779
+      Rosary Thief Cln_atlas0_69: 8386688622236489460
+      Rosary Thief Cln_atlas0_7: -1064670338837779221
+      Rosary Thief Cln_atlas0_70: -5112558219762767113
+      Rosary Thief Cln_atlas0_71: -5086698697115032596
+      Rosary Thief Cln_atlas0_72: -2186950361135698253
+      Rosary Thief Cln_atlas0_73: 2886142004669099883
+      Rosary Thief Cln_atlas0_74: -5546241602561995016
+      Rosary Thief Cln_atlas0_75: 7858303054814292262
+      Rosary Thief Cln_atlas0_76: 3164858058063782046
+      Rosary Thief Cln_atlas0_77: -4089537881722231304
+      Rosary Thief Cln_atlas0_78: 3185887182476788350
+      Rosary Thief Cln_atlas0_79: -5039552981148749655
+      Rosary Thief Cln_atlas0_8: 5656631643921244252
+      Rosary Thief Cln_atlas0_80: -2828574502910038440
+      Rosary Thief Cln_atlas0_81: -6377533112183605101
+      Rosary Thief Cln_atlas0_82: 7573804551692867497
+      Rosary Thief Cln_atlas0_83: 2683632579390960886
+      Rosary Thief Cln_atlas0_84: 2854737308418269909
+      Rosary Thief Cln_atlas0_85: -6457440629793799217
+      Rosary Thief Cln_atlas0_86: 1845923274235475061
+      Rosary Thief Cln_atlas0_87: 5048713554021516005
+      Rosary Thief Cln_atlas0_88: 5641036166480238948
+      Rosary Thief Cln_atlas0_89: -82268968521399918
+      Rosary Thief Cln_atlas0_9: 812836112403797915
+      Rosary Thief Cln_atlas0_90: 3980577003770488865
+      Rosary Thief Cln_atlas0_91: 1085849672524762229
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

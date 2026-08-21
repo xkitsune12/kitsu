@@ -1,0 +1,1989 @@
+fileFormatVersion: 2
+guid: f7c57b954694efb4b8bca3902fc4acc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7004179075918964423
+    second: Dice Game Cln_atlas0_0
+  - first:
+      213: 3137051746798143267
+    second: Dice Game Cln_atlas0_1
+  - first:
+      213: 524174473341360354
+    second: Dice Game Cln_atlas0_2
+  - first:
+      213: 4940581226752834308
+    second: Dice Game Cln_atlas0_3
+  - first:
+      213: -337273058827599990
+    second: Dice Game Cln_atlas0_4
+  - first:
+      213: 9078782732669885519
+    second: Dice Game Cln_atlas0_5
+  - first:
+      213: 5359654906972453901
+    second: Dice Game Cln_atlas0_6
+  - first:
+      213: -6818144349879746399
+    second: Dice Game Cln_atlas0_7
+  - first:
+      213: -3775886222201022884
+    second: Dice Game Cln_atlas0_8
+  - first:
+      213: 6681945925579075045
+    second: Dice Game Cln_atlas0_9
+  - first:
+      213: -2082436308307357894
+    second: Dice Game Cln_atlas0_10
+  - first:
+      213: 6049085825497898240
+    second: Dice Game Cln_atlas0_11
+  - first:
+      213: 8869684421797283679
+    second: Dice Game Cln_atlas0_12
+  - first:
+      213: 7954977532070471595
+    second: Dice Game Cln_atlas0_13
+  - first:
+      213: 7746195478464105396
+    second: Dice Game Cln_atlas0_14
+  - first:
+      213: -3142343073311644888
+    second: Dice Game Cln_atlas0_15
+  - first:
+      213: -389421496840224479
+    second: Dice Game Cln_atlas0_16
+  - first:
+      213: -9176169830905492084
+    second: Dice Game Cln_atlas0_17
+  - first:
+      213: 5196914928400683618
+    second: Dice Game Cln_atlas0_18
+  - first:
+      213: 967383146176786843
+    second: Dice Game Cln_atlas0_19
+  - first:
+      213: -194863266904733242
+    second: Dice Game Cln_atlas0_20
+  - first:
+      213: -1299024957610524265
+    second: Dice Game Cln_atlas0_21
+  - first:
+      213: 9071333627653425188
+    second: Dice Game Cln_atlas0_22
+  - first:
+      213: 4529107670892328898
+    second: Dice Game Cln_atlas0_23
+  - first:
+      213: -7319648944498815344
+    second: Dice Game Cln_atlas0_24
+  - first:
+      213: -7942641598953620058
+    second: Dice Game Cln_atlas0_25
+  - first:
+      213: 6928561381889771569
+    second: Dice Game Cln_atlas0_26
+  - first:
+      213: -4288747008039708863
+    second: Dice Game Cln_atlas0_27
+  - first:
+      213: 6454797554418424300
+    second: Dice Game Cln_atlas0_28
+  - first:
+      213: -8947486316557715920
+    second: Dice Game Cln_atlas0_29
+  - first:
+      213: 8203542647234021860
+    second: Dice Game Cln_atlas0_30
+  - first:
+      213: 5631431419694513058
+    second: Dice Game Cln_atlas0_31
+  - first:
+      213: 3230962638392030854
+    second: Dice Game Cln_atlas0_32
+  - first:
+      213: -4067604256664614624
+    second: Dice Game Cln_atlas0_33
+  - first:
+      213: 3947362822914348045
+    second: Dice Game Cln_atlas0_34
+  - first:
+      213: 4633648468954521777
+    second: Dice Game Cln_atlas0_35
+  - first:
+      213: -1424910562937922954
+    second: Dice Game Cln_atlas0_36
+  - first:
+      213: 4667624408792860976
+    second: Dice Game Cln_atlas0_37
+  - first:
+      213: 4678161621426745475
+    second: Dice Game Cln_atlas0_38
+  - first:
+      213: -3628390162248211129
+    second: Dice Game Cln_atlas0_39
+  - first:
+      213: 8136122000880725894
+    second: Dice Game Cln_atlas0_40
+  - first:
+      213: 1777246932155267940
+    second: Dice Game Cln_atlas0_41
+  - first:
+      213: 3204400066582421639
+    second: Dice Game Cln_atlas0_42
+  - first:
+      213: -6470045873240534108
+    second: Dice Game Cln_atlas0_43
+  - first:
+      213: -6965013211744847394
+    second: Dice Game Cln_atlas0_44
+  - first:
+      213: -3173198357172506349
+    second: Dice Game Cln_atlas0_45
+  - first:
+      213: 5773649306792267880
+    second: Dice Game Cln_atlas0_46
+  - first:
+      213: 7448478782472086088
+    second: Dice Game Cln_atlas0_47
+  - first:
+      213: 2044994194824951775
+    second: Dice Game Cln_atlas0_48
+  - first:
+      213: -1179114720003851121
+    second: Dice Game Cln_atlas0_49
+  - first:
+      213: 5621258410541269146
+    second: Dice Game Cln_atlas0_50
+  - first:
+      213: 269140632788807970
+    second: Dice Game Cln_atlas0_51
+  - first:
+      213: -2645699017952435101
+    second: Dice Game Cln_atlas0_52
+  - first:
+      213: -711969047035449881
+    second: Dice Game Cln_atlas0_53
+  - first:
+      213: -598935868824661675
+    second: Dice Game Cln_atlas0_54
+  - first:
+      213: -8823815190315135851
+    second: Dice Game Cln_atlas0_55
+  - first:
+      213: 1655023769745210704
+    second: Dice Game Cln_atlas0_56
+  - first:
+      213: -8485002882726576380
+    second: Dice Game Cln_atlas0_57
+  - first:
+      213: 3205923614534256710
+    second: Dice Game Cln_atlas0_58
+  - first:
+      213: -1639810939614585899
+    second: Dice Game Cln_atlas0_59
+  - first:
+      213: 6242885310037426560
+    second: Dice Game Cln_atlas0_60
+  - first:
+      213: 8580889365169831075
+    second: Dice Game Cln_atlas0_61
+  - first:
+      213: 4630974572327096039
+    second: Dice Game Cln_atlas0_62
+  - first:
+      213: 3411489019682575221
+    second: Dice Game Cln_atlas0_63
+  - first:
+      213: 1980368371328753050
+    second: Dice Game Cln_atlas0_64
+  - first:
+      213: 2449253168020219278
+    second: Dice Game Cln_atlas0_65
+  - first:
+      213: 2191899296594479654
+    second: Dice Game Cln_atlas0_66
+  - first:
+      213: 9209004150036942165
+    second: Dice Game Cln_atlas0_67
+  - first:
+      213: 6850931335231632387
+    second: Dice Game Cln_atlas0_68
+  - first:
+      213: 1335959570147620534
+    second: Dice Game Cln_atlas0_69
+  - first:
+      213: 1711491026425233433
+    second: Dice Game Cln_atlas0_70
+  - first:
+      213: 6898905938892654691
+    second: Dice Game Cln_atlas0_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 1478
+        width: 134
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93950ac7d382cce90800000000000000
+      internalID: -7004179075918964423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 1451
+        width: 135
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3270ce161fb098b20800000000000000
+      internalID: 3137051746798143267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 1585
+        width: 207
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8d6d308ed364700800000000000000
+      internalID: 524174473341360354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 1449
+        width: 207
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bf09c0378709440800000000000000
+      internalID: 4940581226752834308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1304
+        width: 206
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f7540a0f3c15bf0800000000000000
+      internalID: -337273058827599990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 1412
+        width: 205
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c1dbd3bc05efd70800000000000000
+      internalID: 9078782732669885519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 1279
+        width: 206
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cb5c0cdb1516a40800000000000000
+      internalID: 5359654906972453901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 1274
+        width: 138
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0c41e76d51161a0800000000000000
+      internalID: -6818144349879746399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 1317
+        width: 202
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c569a658c7b599bc0800000000000000
+      internalID: -3775886222201022884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 1112
+        width: 207
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed6286ba6a0bbc50800000000000000
+      internalID: 6681945925579075045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1232
+        width: 197
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fc6f7f533b913e0800000000000000
+      internalID: -2082436308307357894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1085
+        width: 201
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d17a4428ba2f350800000000000000
+      internalID: 6049085825497898240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1064
+        width: 133
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f570b0fecf2771b70800000000000000
+      internalID: 8869684421797283679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1179
+        width: 206
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7264b0be1c56e60800000000000000
+      internalID: 7954977532070471595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1171
+        width: 206
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb079e1fb3008b60800000000000000
+      internalID: 7746195478464105396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1070
+        width: 343
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823a9d8af972464d0800000000000000
+      internalID: -3142343073311644888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 1178
+        width: 206
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12100fc363f789af0800000000000000
+      internalID: -389421496840224479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 203
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8dc83ef722b7a080800000000000000
+      internalID: -9176169830905492084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 891
+        width: 204
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2625f3bc7962f1840800000000000000
+      internalID: 5196914928400683618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 991
+        width: 198
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91319598d5dc6d00800000000000000
+      internalID: 967383146176786843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1058
+        width: 206
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c90f5424e4bb4df0800000000000000
+      internalID: -194863266904733242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 887
+        width: 204
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791024ffeafe8fde0800000000000000
+      internalID: -1299024957610524265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1046
+        width: 206
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42886535fd9d3ed70800000000000000
+      internalID: 9071333627653425188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 1035
+        width: 206
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7b8013e6f9ade30800000000000000
+      internalID: 4529107670892328898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1007
+        width: 206
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ec59ee0126b6a90800000000000000
+      internalID: -7319648944498815344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 867
+        width: 141
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adf0243c8116c190800000000000000
+      internalID: -7942641598953620058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 835
+        width: 206
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13887042ed1372060800000000000000
+      internalID: 6928561381889771569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 908
+        width: 141
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1471646a15f4b74c0800000000000000
+      internalID: -4288747008039708863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 738
+        width: 203
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce99b204d2c049950800000000000000
+      internalID: 6454797554418424300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 815
+        width: 201
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036b8e4d99424d380800000000000000
+      internalID: -8947486316557715920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 875
+        width: 204
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9c62cc296d8d170800000000000000
+      internalID: 8203542647234021860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 898
+        width: 206
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab7dd32a0dd62e40800000000000000
+      internalID: 5631431419694513058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 722
+        width: 199
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6867ae7b66fa6dc20800000000000000
+      internalID: 3230962638392030854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 868
+        width: 205
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02983aaca77fc87c0800000000000000
+      internalID: -4067604256664614624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 690
+        width: 133
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04946bc299d7c630800000000000000
+      internalID: 3947362822914348045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 562
+        width: 218
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0211e7bb60e4040800000000000000
+      internalID: 4633648468954521777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 717
+        width: 205
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a126b7463b93ce0800000000000000
+      internalID: -1424910562937922954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 641
+        width: 204
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0398a0f6babb6c040800000000000000
+      internalID: 4667624408792860976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 711
+        width: 201
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380b10f653b2ce040800000000000000
+      internalID: 4678161621426745475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 703
+        width: 206
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7456ca81f5e55adc0800000000000000
+      internalID: -3628390162248211129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 550
+        width: 206
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f6cbf4adf49e070800000000000000
+      internalID: 8136122000880725894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 696
+        width: 204
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b74452bac0aa810800000000000000
+      internalID: 1777246932155267940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 724
+        width: 204
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78022e602e0587c20800000000000000
+      internalID: 3204400066582421639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 552
+        width: 204
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3140dde87c536a0800000000000000
+      internalID: -6470045873240534108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 690
+        width: 202
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9bb0ad26d475f90800000000000000
+      internalID: -6965013211744847394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 376
+        width: 225
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31131ee08e886f3d0800000000000000
+      internalID: -3173198357172506349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 537
+        width: 218
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8609805547f102050800000000000000
+      internalID: 5773649306792267880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 354
+        width: 229
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842684a2dff4e5760800000000000000
+      internalID: 7448478782472086088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 423
+        width: 181
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7f646a267416c10800000000000000
+      internalID: 2044994194824951775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 534
+        width: 201
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c7cbcc861f2afe0800000000000000
+      internalID: -1179114720003851121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 530
+        width: 206
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a904dfeddb8b20e40800000000000000
+      internalID: 5621258410541269146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 377
+        width: 206
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2213004cafd2cb300800000000000000
+      internalID: 269140632788807970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 349
+        width: 235
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364685cb2c6984bd0800000000000000
+      internalID: -2645699017952435101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 348
+        width: 175
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ede0648ce39e16f0800000000000000
+      internalID: -711969047035449881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 345
+        width: 234
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5515777200720b7f0800000000000000
+      internalID: -598935868824661675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 175
+        width: 247
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c0291c5d28b8580800000000000000
+      internalID: -8823815190315135851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 351
+        width: 23
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05dbd729953d7f610800000000000000
+      internalID: 1655023769745210704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 175
+        width: 180
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fbae865d63f3a80800000000000000
+      internalID: -8485002882726576380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 358
+        width: 221
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648c95daa8abd7c20800000000000000
+      internalID: 3205923614534256710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 357
+        width: 208
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db197573a83e39e0800000000000000
+      internalID: -1639810939614585899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 0
+        width: 276
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081094efc1f23a650800000000000000
+      internalID: 6242885310037426560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 203
+        width: 203
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acffd30a61751770800000000000000
+      internalID: 8580889365169831075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 175
+        width: 254
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee4c6b66d6844040800000000000000
+      internalID: 4630974572327096039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 179
+        width: 232
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5735355403b085f20800000000000000
+      internalID: 3411489019682575221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 0
+        width: 270
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d18719a8eab7b10800000000000000
+      internalID: 1980368371328753050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 0
+        width: 204
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8568d497ce7df120800000000000000
+      internalID: 2449253168020219278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 172
+        width: 202
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a41fc0cc03b6e10800000000000000
+      internalID: 2191899296594479654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 172
+        width: 407
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55dcc0aab74fccf70800000000000000
+      internalID: 9209004150036942165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 352
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304f21960c5631f50800000000000000
+      internalID: 6850931335231632387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 336
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6beec96284a8210800000000000000
+      internalID: 1335959570147620534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 0
+        width: 212
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910485a450070c710800000000000000
+      internalID: 1711491026425233433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dice Game Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 0
+        width: 418
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36887824666ddbf50800000000000000
+      internalID: 6898905938892654691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dice Game Cln_atlas0_0: -7004179075918964423
+      Dice Game Cln_atlas0_1: 3137051746798143267
+      Dice Game Cln_atlas0_10: -2082436308307357894
+      Dice Game Cln_atlas0_11: 6049085825497898240
+      Dice Game Cln_atlas0_12: 8869684421797283679
+      Dice Game Cln_atlas0_13: 7954977532070471595
+      Dice Game Cln_atlas0_14: 7746195478464105396
+      Dice Game Cln_atlas0_15: -3142343073311644888
+      Dice Game Cln_atlas0_16: -389421496840224479
+      Dice Game Cln_atlas0_17: -9176169830905492084
+      Dice Game Cln_atlas0_18: 5196914928400683618
+      Dice Game Cln_atlas0_19: 967383146176786843
+      Dice Game Cln_atlas0_2: 524174473341360354
+      Dice Game Cln_atlas0_20: -194863266904733242
+      Dice Game Cln_atlas0_21: -1299024957610524265
+      Dice Game Cln_atlas0_22: 9071333627653425188
+      Dice Game Cln_atlas0_23: 4529107670892328898
+      Dice Game Cln_atlas0_24: -7319648944498815344
+      Dice Game Cln_atlas0_25: -7942641598953620058
+      Dice Game Cln_atlas0_26: 6928561381889771569
+      Dice Game Cln_atlas0_27: -4288747008039708863
+      Dice Game Cln_atlas0_28: 6454797554418424300
+      Dice Game Cln_atlas0_29: -8947486316557715920
+      Dice Game Cln_atlas0_3: 4940581226752834308
+      Dice Game Cln_atlas0_30: 8203542647234021860
+      Dice Game Cln_atlas0_31: 5631431419694513058
+      Dice Game Cln_atlas0_32: 3230962638392030854
+      Dice Game Cln_atlas0_33: -4067604256664614624
+      Dice Game Cln_atlas0_34: 3947362822914348045
+      Dice Game Cln_atlas0_35: 4633648468954521777
+      Dice Game Cln_atlas0_36: -1424910562937922954
+      Dice Game Cln_atlas0_37: 4667624408792860976
+      Dice Game Cln_atlas0_38: 4678161621426745475
+      Dice Game Cln_atlas0_39: -3628390162248211129
+      Dice Game Cln_atlas0_4: -337273058827599990
+      Dice Game Cln_atlas0_40: 8136122000880725894
+      Dice Game Cln_atlas0_41: 1777246932155267940
+      Dice Game Cln_atlas0_42: 3204400066582421639
+      Dice Game Cln_atlas0_43: -6470045873240534108
+      Dice Game Cln_atlas0_44: -6965013211744847394
+      Dice Game Cln_atlas0_45: -3173198357172506349
+      Dice Game Cln_atlas0_46: 5773649306792267880
+      Dice Game Cln_atlas0_47: 7448478782472086088
+      Dice Game Cln_atlas0_48: 2044994194824951775
+      Dice Game Cln_atlas0_49: -1179114720003851121
+      Dice Game Cln_atlas0_5: 9078782732669885519
+      Dice Game Cln_atlas0_50: 5621258410541269146
+      Dice Game Cln_atlas0_51: 269140632788807970
+      Dice Game Cln_atlas0_52: -2645699017952435101
+      Dice Game Cln_atlas0_53: -711969047035449881
+      Dice Game Cln_atlas0_54: -598935868824661675
+      Dice Game Cln_atlas0_55: -8823815190315135851
+      Dice Game Cln_atlas0_56: 1655023769745210704
+      Dice Game Cln_atlas0_57: -8485002882726576380
+      Dice Game Cln_atlas0_58: 3205923614534256710
+      Dice Game Cln_atlas0_59: -1639810939614585899
+      Dice Game Cln_atlas0_6: 5359654906972453901
+      Dice Game Cln_atlas0_60: 6242885310037426560
+      Dice Game Cln_atlas0_61: 8580889365169831075
+      Dice Game Cln_atlas0_62: 4630974572327096039
+      Dice Game Cln_atlas0_63: 3411489019682575221
+      Dice Game Cln_atlas0_64: 1980368371328753050
+      Dice Game Cln_atlas0_65: 2449253168020219278
+      Dice Game Cln_atlas0_66: 2191899296594479654
+      Dice Game Cln_atlas0_67: 9209004150036942165
+      Dice Game Cln_atlas0_68: 6850931335231632387
+      Dice Game Cln_atlas0_69: 1335959570147620534
+      Dice Game Cln_atlas0_7: -6818144349879746399
+      Dice Game Cln_atlas0_70: 1711491026425233433
+      Dice Game Cln_atlas0_71: 6898905938892654691
+      Dice Game Cln_atlas0_8: -3775886222201022884
+      Dice Game Cln_atlas0_9: 6681945925579075045
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

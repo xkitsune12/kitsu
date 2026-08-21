@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: 943e55e8d330a3b48a02bbacfbfd3085
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8038281854710659737
+    second: Dustroach Pollywog Cln_atlas0_0
+  - first:
+      213: 1429216868435082461
+    second: Dustroach Pollywog Cln_atlas0_1
+  - first:
+      213: 8198914846083797664
+    second: Dustroach Pollywog Cln_atlas0_2
+  - first:
+      213: -499715401605434086
+    second: Dustroach Pollywog Cln_atlas0_3
+  - first:
+      213: -4286437286395349539
+    second: Dustroach Pollywog Cln_atlas0_4
+  - first:
+      213: -8953451282148854862
+    second: Dustroach Pollywog Cln_atlas0_5
+  - first:
+      213: 4321046603670207183
+    second: Dustroach Pollywog Cln_atlas0_6
+  - first:
+      213: -3254452851207900564
+    second: Dustroach Pollywog Cln_atlas0_7
+  - first:
+      213: 3247982125864434329
+    second: Dustroach Pollywog Cln_atlas0_8
+  - first:
+      213: -7484228792487956949
+    second: Dustroach Pollywog Cln_atlas0_9
+  - first:
+      213: 4017716940829115191
+    second: Dustroach Pollywog Cln_atlas0_10
+  - first:
+      213: -8929036858889540208
+    second: Dustroach Pollywog Cln_atlas0_11
+  - first:
+      213: -447525988584719289
+    second: Dustroach Pollywog Cln_atlas0_12
+  - first:
+      213: -6929286514920042812
+    second: Dustroach Pollywog Cln_atlas0_13
+  - first:
+      213: -4882944580340211131
+    second: Dustroach Pollywog Cln_atlas0_14
+  - first:
+      213: -446969182900178003
+    second: Dustroach Pollywog Cln_atlas0_15
+  - first:
+      213: -3184511825248445015
+    second: Dustroach Pollywog Cln_atlas0_16
+  - first:
+      213: -8170599153110972689
+    second: Dustroach Pollywog Cln_atlas0_17
+  - first:
+      213: 6974727976410394661
+    second: Dustroach Pollywog Cln_atlas0_18
+  - first:
+      213: -5159948526991672034
+    second: Dustroach Pollywog Cln_atlas0_19
+  - first:
+      213: 72999596763497389
+    second: Dustroach Pollywog Cln_atlas0_20
+  - first:
+      213: 7077712206778796291
+    second: Dustroach Pollywog Cln_atlas0_21
+  - first:
+      213: 2453302919487048048
+    second: Dustroach Pollywog Cln_atlas0_22
+  - first:
+      213: -3494682189821744503
+    second: Dustroach Pollywog Cln_atlas0_23
+  - first:
+      213: 2057754846899505301
+    second: Dustroach Pollywog Cln_atlas0_24
+  - first:
+      213: 5860068358073643238
+    second: Dustroach Pollywog Cln_atlas0_25
+  - first:
+      213: 6911356804955263034
+    second: Dustroach Pollywog Cln_atlas0_26
+  - first:
+      213: -1794467404669457333
+    second: Dustroach Pollywog Cln_atlas0_27
+  - first:
+      213: -4441566830009850860
+    second: Dustroach Pollywog Cln_atlas0_28
+  - first:
+      213: 7265859813625713047
+    second: Dustroach Pollywog Cln_atlas0_29
+  - first:
+      213: -7029548387940879200
+    second: Dustroach Pollywog Cln_atlas0_30
+  - first:
+      213: 4107668653721306815
+    second: Dustroach Pollywog Cln_atlas0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 592
+        width: 122
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765c085ed39427090800000000000000
+      internalID: -8038281854710659737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 750
+        width: 130
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcb1166b2995d310800000000000000
+      internalID: 1429216868435082461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 781
+        width: 141
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a25080ec9568c170800000000000000
+      internalID: 8198914846083797664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 627
+        width: 321
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1534866d77a019f0800000000000000
+      internalID: -499715401605434086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 773
+        width: 154
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd57a60aff38384c0800000000000000
+      internalID: -4286437286395349539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 656
+        width: 162
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b370cd0f73feb380800000000000000
+      internalID: -8953451282148854862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 394
+        width: 159
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcabbadfdf077fb30800000000000000
+      internalID: 4321046603670207183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 559
+        width: 139
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62fe79ef5cd5d2d0800000000000000
+      internalID: -3254452851207900564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 383
+        width: 180
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ab7f0f886231d20800000000000000
+      internalID: 3247982125864434329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 486
+        width: 189
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e210ef09da22890800000000000000
+      internalID: -7484228792487956949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 487
+        width: 186
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733403a554cc1c730800000000000000
+      internalID: 4017716940829115191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 507
+        width: 161
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09de48fe840b51480800000000000000
+      internalID: -8929036858889540208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 507
+        width: 127
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cf6a60c711ac9f0800000000000000
+      internalID: -447525988584719289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 187
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce494ba0aa36df90800000000000000
+      internalID: -6929286514920042812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 355
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54227ee66cb4c3cb0800000000000000
+      internalID: -4882944580340211131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 336
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da330b375eb0cc9f0800000000000000
+      internalID: -446969182900178003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 332
+        width: 195
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad19010e575ec3d0800000000000000
+      internalID: -3184511825248445015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 337
+        width: 179
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe686b42c533c9e80800000000000000
+      internalID: -8170599153110972689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 311
+        width: 179
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520bbee04263bc060800000000000000
+      internalID: 6974727976410394661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 305
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d7c5d372e2468b0800000000000000
+      internalID: -5159948526991672034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 303
+        width: 56
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3c5d91fb8530100800000000000000
+      internalID: 72999596763497389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 153
+        width: 191
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3090f73b0c5193260800000000000000
+      internalID: 7077712206778796291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 148
+        width: 204
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0794472d102eb0220800000000000000
+      internalID: 2453302919487048048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 226
+        width: 45
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a6ac06015608fc0800000000000000
+      internalID: -3494682189821744503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 219
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598884c712d9e8c10800000000000000
+      internalID: 2057754846899505301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 216
+        width: 76
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e07c7aaf15235150800000000000000
+      internalID: 5860068358073643238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 0
+        width: 127
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30565b65621aef50800000000000000
+      internalID: 6911356804955263034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 281
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ce8a72765c817e0800000000000000
+      internalID: -1794467404669457333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 30
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414ea1320826c52c0800000000000000
+      internalID: -4441566830009850860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 0
+        width: 277
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79152fa110585d460800000000000000
+      internalID: 7265859813625713047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 0
+        width: 276
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a43d5d3cf6027e90800000000000000
+      internalID: -7029548387940879200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Pollywog Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 0
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6c01090ee510930800000000000000
+      internalID: 4107668653721306815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dustroach Pollywog Cln_atlas0_0: -8038281854710659737
+      Dustroach Pollywog Cln_atlas0_1: 1429216868435082461
+      Dustroach Pollywog Cln_atlas0_10: 4017716940829115191
+      Dustroach Pollywog Cln_atlas0_11: -8929036858889540208
+      Dustroach Pollywog Cln_atlas0_12: -447525988584719289
+      Dustroach Pollywog Cln_atlas0_13: -6929286514920042812
+      Dustroach Pollywog Cln_atlas0_14: -4882944580340211131
+      Dustroach Pollywog Cln_atlas0_15: -446969182900178003
+      Dustroach Pollywog Cln_atlas0_16: -3184511825248445015
+      Dustroach Pollywog Cln_atlas0_17: -8170599153110972689
+      Dustroach Pollywog Cln_atlas0_18: 6974727976410394661
+      Dustroach Pollywog Cln_atlas0_19: -5159948526991672034
+      Dustroach Pollywog Cln_atlas0_2: 8198914846083797664
+      Dustroach Pollywog Cln_atlas0_20: 72999596763497389
+      Dustroach Pollywog Cln_atlas0_21: 7077712206778796291
+      Dustroach Pollywog Cln_atlas0_22: 2453302919487048048
+      Dustroach Pollywog Cln_atlas0_23: -3494682189821744503
+      Dustroach Pollywog Cln_atlas0_24: 2057754846899505301
+      Dustroach Pollywog Cln_atlas0_25: 5860068358073643238
+      Dustroach Pollywog Cln_atlas0_26: 6911356804955263034
+      Dustroach Pollywog Cln_atlas0_27: -1794467404669457333
+      Dustroach Pollywog Cln_atlas0_28: -4441566830009850860
+      Dustroach Pollywog Cln_atlas0_29: 7265859813625713047
+      Dustroach Pollywog Cln_atlas0_3: -499715401605434086
+      Dustroach Pollywog Cln_atlas0_30: -7029548387940879200
+      Dustroach Pollywog Cln_atlas0_31: 4107668653721306815
+      Dustroach Pollywog Cln_atlas0_4: -4286437286395349539
+      Dustroach Pollywog Cln_atlas0_5: -8953451282148854862
+      Dustroach Pollywog Cln_atlas0_6: 4321046603670207183
+      Dustroach Pollywog Cln_atlas0_7: -3254452851207900564
+      Dustroach Pollywog Cln_atlas0_8: 3247982125864434329
+      Dustroach Pollywog Cln_atlas0_9: -7484228792487956949
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

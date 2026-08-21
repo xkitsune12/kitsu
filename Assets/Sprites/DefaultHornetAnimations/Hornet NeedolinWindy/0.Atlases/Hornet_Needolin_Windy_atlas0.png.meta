@@ -1,0 +1,1521 @@
+fileFormatVersion: 2
+guid: 641d82710d693db41a8d16ba09766cca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5643930630214530780
+    second: Hornet_Needolin_Windy_atlas0_0
+  - first:
+      213: 3135804682049449554
+    second: Hornet_Needolin_Windy_atlas0_1
+  - first:
+      213: 2873740859776786660
+    second: Hornet_Needolin_Windy_atlas0_2
+  - first:
+      213: -7793901586015469927
+    second: Hornet_Needolin_Windy_atlas0_3
+  - first:
+      213: 5106890892684592801
+    second: Hornet_Needolin_Windy_atlas0_4
+  - first:
+      213: -1040289569504101782
+    second: Hornet_Needolin_Windy_atlas0_5
+  - first:
+      213: 3828306439618441864
+    second: Hornet_Needolin_Windy_atlas0_6
+  - first:
+      213: -6327572710153283654
+    second: Hornet_Needolin_Windy_atlas0_7
+  - first:
+      213: -3247417507259314198
+    second: Hornet_Needolin_Windy_atlas0_8
+  - first:
+      213: 3254115256798924916
+    second: Hornet_Needolin_Windy_atlas0_9
+  - first:
+      213: -7796764927382892553
+    second: Hornet_Needolin_Windy_atlas0_10
+  - first:
+      213: 1324161315113709012
+    second: Hornet_Needolin_Windy_atlas0_11
+  - first:
+      213: -7134297250933369026
+    second: Hornet_Needolin_Windy_atlas0_12
+  - first:
+      213: 8693084716862443480
+    second: Hornet_Needolin_Windy_atlas0_13
+  - first:
+      213: -4601059622866938635
+    second: Hornet_Needolin_Windy_atlas0_14
+  - first:
+      213: 7493085803328925576
+    second: Hornet_Needolin_Windy_atlas0_15
+  - first:
+      213: -4260843727665566178
+    second: Hornet_Needolin_Windy_atlas0_16
+  - first:
+      213: 9136570327205497130
+    second: Hornet_Needolin_Windy_atlas0_17
+  - first:
+      213: -3415961081855932850
+    second: Hornet_Needolin_Windy_atlas0_18
+  - first:
+      213: 3999466543813729418
+    second: Hornet_Needolin_Windy_atlas0_19
+  - first:
+      213: 6988868950270218328
+    second: Hornet_Needolin_Windy_atlas0_20
+  - first:
+      213: -7306991637579537055
+    second: Hornet_Needolin_Windy_atlas0_21
+  - first:
+      213: -5643009032364467751
+    second: Hornet_Needolin_Windy_atlas0_22
+  - first:
+      213: -3350493934733847193
+    second: Hornet_Needolin_Windy_atlas0_23
+  - first:
+      213: 8842167321271470824
+    second: Hornet_Needolin_Windy_atlas0_24
+  - first:
+      213: 8657812626711121937
+    second: Hornet_Needolin_Windy_atlas0_25
+  - first:
+      213: 2719620429856175352
+    second: Hornet_Needolin_Windy_atlas0_26
+  - first:
+      213: 627220455608006712
+    second: Hornet_Needolin_Windy_atlas0_27
+  - first:
+      213: 7887735506722185993
+    second: Hornet_Needolin_Windy_atlas0_28
+  - first:
+      213: -5531058595249942384
+    second: Hornet_Needolin_Windy_atlas0_29
+  - first:
+      213: 3521476106915824541
+    second: Hornet_Needolin_Windy_atlas0_30
+  - first:
+      213: -1665062844989834068
+    second: Hornet_Needolin_Windy_atlas0_31
+  - first:
+      213: 105809495561516036
+    second: Hornet_Needolin_Windy_atlas0_32
+  - first:
+      213: -8140861487581638790
+    second: Hornet_Needolin_Windy_atlas0_33
+  - first:
+      213: 2308818840416701711
+    second: Hornet_Needolin_Windy_atlas0_34
+  - first:
+      213: 5446570292240289184
+    second: Hornet_Needolin_Windy_atlas0_35
+  - first:
+      213: -6642971750850205581
+    second: Hornet_Needolin_Windy_atlas0_36
+  - first:
+      213: -7548971897613908117
+    second: Hornet_Needolin_Windy_atlas0_37
+  - first:
+      213: -4193920813861955383
+    second: Hornet_Needolin_Windy_atlas0_38
+  - first:
+      213: -5271659076333168979
+    second: Hornet_Needolin_Windy_atlas0_39
+  - first:
+      213: 6471564319706542567
+    second: Hornet_Needolin_Windy_atlas0_40
+  - first:
+      213: 7670176427806912246
+    second: Hornet_Needolin_Windy_atlas0_41
+  - first:
+      213: -1849309965420643610
+    second: Hornet_Needolin_Windy_atlas0_42
+  - first:
+      213: 1564715543241458769
+    second: Hornet_Needolin_Windy_atlas0_43
+  - first:
+      213: -1546449941377613674
+    second: Hornet_Needolin_Windy_atlas0_44
+  - first:
+      213: -7092210897263990394
+    second: Hornet_Needolin_Windy_atlas0_45
+  - first:
+      213: 7893296851227540707
+    second: Hornet_Needolin_Windy_atlas0_46
+  - first:
+      213: 8746979871400407073
+    second: Hornet_Needolin_Windy_atlas0_47
+  - first:
+      213: 6565931099707175675
+    second: Hornet_Needolin_Windy_atlas0_48
+  - first:
+      213: 1020405812787990598
+    second: Hornet_Needolin_Windy_atlas0_49
+  - first:
+      213: -5733205515021844672
+    second: Hornet_Needolin_Windy_atlas0_50
+  - first:
+      213: 4094107064048818310
+    second: Hornet_Needolin_Windy_atlas0_51
+  - first:
+      213: 1049214071557864748
+    second: Hornet_Needolin_Windy_atlas0_52
+  - first:
+      213: 509038038884342701
+    second: Hornet_Needolin_Windy_atlas0_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1579
+        width: 94
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd632ee5105435e40800000000000000
+      internalID: 5643930630214530780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1358
+        width: 97
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e609e7ebd948b20800000000000000
+      internalID: 3135804682049449554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1488
+        width: 92
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e06583161491e720800000000000000
+      internalID: 2873740859776786660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 1488
+        width: 95
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99eb1372dcf76d390800000000000000
+      internalID: -7793901586015469927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1396
+        width: 96
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6842d95325fd640800000000000000
+      internalID: 5106890892684592801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1267
+        width: 107
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6af922f5262091f0800000000000000
+      internalID: -1040289569504101782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1267
+        width: 94
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8823cc07c60e02530800000000000000
+      internalID: 3828306439618441864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1475
+        width: 186
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab79bd02522ff28a0800000000000000
+      internalID: -6327572710153283654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1382
+        width: 223
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef8c629bfadee2d0800000000000000
+      internalID: -3247417507259314198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1260
+        width: 95
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470dda3c590f82d20800000000000000
+      internalID: 3254115256798924916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1135
+        width: 104
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff4e1a8b935cc390800000000000000
+      internalID: -7796764927382892553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1147
+        width: 194
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddaaac43bd506210800000000000000
+      internalID: 1324161315113709012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1175
+        width: 99
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37121c0372edfc90800000000000000
+      internalID: -7134297250933369026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1161
+        width: 99
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df86f6fd7a04a870800000000000000
+      internalID: 8693084716862443480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1161
+        width: 96
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f49f9486a0c520c0800000000000000
+      internalID: -4601059622866938635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1062
+        width: 116
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f61fa86d9ccf760800000000000000
+      internalID: 7493085803328925576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1214
+        width: 223
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1eea0164317ed4c0800000000000000
+      internalID: -4260843727665566178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1120
+        width: 223
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2945721e4e9bce70800000000000000
+      internalID: 9136570327205497130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 910
+        width: 109
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e460b6d9e711890d0800000000000000
+      internalID: -3415961081855932850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1042
+        width: 227
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c931ba1a5f08730800000000000000
+      internalID: 3999466543813729418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 934
+        width: 227
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8501d9a18437df060800000000000000
+      internalID: 6988868950270218328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 950
+        width: 107
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1656259d1d9589a90800000000000000
+      internalID: -7306991637579537055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1043
+        width: 193
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d95899de2100b1b0800000000000000
+      internalID: -5643009032364467751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 938
+        width: 227
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765961e9487a081d0800000000000000
+      internalID: -3350493934733847193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 837
+        width: 112
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea04f4b450b5ba70800000000000000
+      internalID: 8842167321271470824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 895
+        width: 104
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110120386bab62870800000000000000
+      internalID: 8657812626711121937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 895
+        width: 109
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4f87d2f580eb520800000000000000
+      internalID: 2719620429856175352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 685
+        width: 122
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838bf546ea554b800800000000000000
+      internalID: 627220455608006712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 826
+        width: 227
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903696007add67d60800000000000000
+      internalID: 7887735506722185993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 725
+        width: 108
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090914e238bbd33b0800000000000000
+      internalID: -5531058595249942384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 830
+        width: 228
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d934eb59cdbced030800000000000000
+      internalID: 3521476106915824541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 685
+        width: 186
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacfda31a2284e8e0800000000000000
+      internalID: -1665062844989834068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 390
+        width: 297
+        height: 449
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404bec4fc29e77100800000000000000
+      internalID: 105809495561516036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 670
+        width: 112
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fc903fb99d50f80800000000000000
+      internalID: -8140861487581638790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 541
+        width: 185
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d44c1b0829a0020800000000000000
+      internalID: 2308818840416701711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 684
+        width: 186
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad8d29d2da169b40800000000000000
+      internalID: 5446570292240289184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 541
+        width: 186
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3786e99736c6fc3a0800000000000000
+      internalID: -6642971750850205581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 540
+        width: 148
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6701572e0aac3790800000000000000
+      internalID: -7548971897613908117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 262
+        width: 229
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c814a97d333cc5c0800000000000000
+      internalID: -4193920813861955383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 265
+        width: 231
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da69232200e47d6b0800000000000000
+      internalID: -5271659076333168979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 393
+        width: 186
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e17331067d9fc950800000000000000
+      internalID: 6471564319706542567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 390
+        width: 111
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe6100a2d0f17a60800000000000000
+      internalID: 7670176427806912246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 446
+        width: 133
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea338f626ee556e0800000000000000
+      internalID: -1849309965420643610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 223
+        width: 116
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15480711f7cf6b510800000000000000
+      internalID: 1564715543241458769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 229
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6908345c8f7e98ae0800000000000000
+      internalID: -1546449941377613674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 137
+        width: 228
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689ec6cd3c7639d90800000000000000
+      internalID: -7092210897263990394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 264
+        width: 226
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec702c6aaf9a8d60800000000000000
+      internalID: 7893296851227540707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 131
+        width: 226
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120305c79d3836970800000000000000
+      internalID: 8746979871400407073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 261
+        width: 229
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf27cb12c8fde1b50800000000000000
+      internalID: 6565931099707175675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 229
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640d8fd2ea5392e00800000000000000
+      internalID: 1020405812787990598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 0
+        width: 228
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fffccb5ff8f60b0800000000000000
+      internalID: -5733205515021844672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 226
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6881c09eea031d830800000000000000
+      internalID: 4094107064048818310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 130
+        width: 229
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d3c8c93ae8f8e00800000000000000
+      internalID: 1049214071557864748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet_Needolin_Windy_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 344
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabdcdc3667701700800000000000000
+      internalID: 509038038884342701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hornet_Needolin_Windy_atlas0_0: 5643930630214530780
+      Hornet_Needolin_Windy_atlas0_1: 3135804682049449554
+      Hornet_Needolin_Windy_atlas0_10: -7796764927382892553
+      Hornet_Needolin_Windy_atlas0_11: 1324161315113709012
+      Hornet_Needolin_Windy_atlas0_12: -7134297250933369026
+      Hornet_Needolin_Windy_atlas0_13: 8693084716862443480
+      Hornet_Needolin_Windy_atlas0_14: -4601059622866938635
+      Hornet_Needolin_Windy_atlas0_15: 7493085803328925576
+      Hornet_Needolin_Windy_atlas0_16: -4260843727665566178
+      Hornet_Needolin_Windy_atlas0_17: 9136570327205497130
+      Hornet_Needolin_Windy_atlas0_18: -3415961081855932850
+      Hornet_Needolin_Windy_atlas0_19: 3999466543813729418
+      Hornet_Needolin_Windy_atlas0_2: 2873740859776786660
+      Hornet_Needolin_Windy_atlas0_20: 6988868950270218328
+      Hornet_Needolin_Windy_atlas0_21: -7306991637579537055
+      Hornet_Needolin_Windy_atlas0_22: -5643009032364467751
+      Hornet_Needolin_Windy_atlas0_23: -3350493934733847193
+      Hornet_Needolin_Windy_atlas0_24: 8842167321271470824
+      Hornet_Needolin_Windy_atlas0_25: 8657812626711121937
+      Hornet_Needolin_Windy_atlas0_26: 2719620429856175352
+      Hornet_Needolin_Windy_atlas0_27: 627220455608006712
+      Hornet_Needolin_Windy_atlas0_28: 7887735506722185993
+      Hornet_Needolin_Windy_atlas0_29: -5531058595249942384
+      Hornet_Needolin_Windy_atlas0_3: -7793901586015469927
+      Hornet_Needolin_Windy_atlas0_30: 3521476106915824541
+      Hornet_Needolin_Windy_atlas0_31: -1665062844989834068
+      Hornet_Needolin_Windy_atlas0_32: 105809495561516036
+      Hornet_Needolin_Windy_atlas0_33: -8140861487581638790
+      Hornet_Needolin_Windy_atlas0_34: 2308818840416701711
+      Hornet_Needolin_Windy_atlas0_35: 5446570292240289184
+      Hornet_Needolin_Windy_atlas0_36: -6642971750850205581
+      Hornet_Needolin_Windy_atlas0_37: -7548971897613908117
+      Hornet_Needolin_Windy_atlas0_38: -4193920813861955383
+      Hornet_Needolin_Windy_atlas0_39: -5271659076333168979
+      Hornet_Needolin_Windy_atlas0_4: 5106890892684592801
+      Hornet_Needolin_Windy_atlas0_40: 6471564319706542567
+      Hornet_Needolin_Windy_atlas0_41: 7670176427806912246
+      Hornet_Needolin_Windy_atlas0_42: -1849309965420643610
+      Hornet_Needolin_Windy_atlas0_43: 1564715543241458769
+      Hornet_Needolin_Windy_atlas0_44: -1546449941377613674
+      Hornet_Needolin_Windy_atlas0_45: -7092210897263990394
+      Hornet_Needolin_Windy_atlas0_46: 7893296851227540707
+      Hornet_Needolin_Windy_atlas0_47: 8746979871400407073
+      Hornet_Needolin_Windy_atlas0_48: 6565931099707175675
+      Hornet_Needolin_Windy_atlas0_49: 1020405812787990598
+      Hornet_Needolin_Windy_atlas0_5: -1040289569504101782
+      Hornet_Needolin_Windy_atlas0_50: -5733205515021844672
+      Hornet_Needolin_Windy_atlas0_51: 4094107064048818310
+      Hornet_Needolin_Windy_atlas0_52: 1049214071557864748
+      Hornet_Needolin_Windy_atlas0_53: 509038038884342701
+      Hornet_Needolin_Windy_atlas0_6: 3828306439618441864
+      Hornet_Needolin_Windy_atlas0_7: -6327572710153283654
+      Hornet_Needolin_Windy_atlas0_8: -3247417507259314198
+      Hornet_Needolin_Windy_atlas0_9: 3254115256798924916
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

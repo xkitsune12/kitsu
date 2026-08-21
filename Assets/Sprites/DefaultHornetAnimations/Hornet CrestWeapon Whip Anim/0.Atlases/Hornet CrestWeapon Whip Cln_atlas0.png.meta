@@ -1,0 +1,1677 @@
+fileFormatVersion: 2
+guid: c1c1be7914b9705489a8352c4bcb9171
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5183282855422183466
+    second: Hornet CrestWeapon Whip Cln_atlas0_0
+  - first:
+      213: 5655636640762703788
+    second: Hornet CrestWeapon Whip Cln_atlas0_1
+  - first:
+      213: -5371840615339701565
+    second: Hornet CrestWeapon Whip Cln_atlas0_2
+  - first:
+      213: 4696843253398977858
+    second: Hornet CrestWeapon Whip Cln_atlas0_3
+  - first:
+      213: 8783289903254007547
+    second: Hornet CrestWeapon Whip Cln_atlas0_4
+  - first:
+      213: 9159125511367591945
+    second: Hornet CrestWeapon Whip Cln_atlas0_5
+  - first:
+      213: 8062994788026591578
+    second: Hornet CrestWeapon Whip Cln_atlas0_6
+  - first:
+      213: -3779706672546333028
+    second: Hornet CrestWeapon Whip Cln_atlas0_7
+  - first:
+      213: -6639610048095815465
+    second: Hornet CrestWeapon Whip Cln_atlas0_8
+  - first:
+      213: 1989308658551958952
+    second: Hornet CrestWeapon Whip Cln_atlas0_9
+  - first:
+      213: -8214800753345319473
+    second: Hornet CrestWeapon Whip Cln_atlas0_10
+  - first:
+      213: -2797724182197134743
+    second: Hornet CrestWeapon Whip Cln_atlas0_11
+  - first:
+      213: 2719183392445428719
+    second: Hornet CrestWeapon Whip Cln_atlas0_12
+  - first:
+      213: -4494699870613833336
+    second: Hornet CrestWeapon Whip Cln_atlas0_13
+  - first:
+      213: 2744866185168217042
+    second: Hornet CrestWeapon Whip Cln_atlas0_14
+  - first:
+      213: 8172967902895191940
+    second: Hornet CrestWeapon Whip Cln_atlas0_15
+  - first:
+      213: 847984900834494722
+    second: Hornet CrestWeapon Whip Cln_atlas0_16
+  - first:
+      213: 8763154075868711839
+    second: Hornet CrestWeapon Whip Cln_atlas0_17
+  - first:
+      213: -3783357685230228435
+    second: Hornet CrestWeapon Whip Cln_atlas0_18
+  - first:
+      213: 2955672248936579446
+    second: Hornet CrestWeapon Whip Cln_atlas0_19
+  - first:
+      213: -5887902811140462465
+    second: Hornet CrestWeapon Whip Cln_atlas0_20
+  - first:
+      213: 6600303113957550487
+    second: Hornet CrestWeapon Whip Cln_atlas0_21
+  - first:
+      213: 8369205007477890433
+    second: Hornet CrestWeapon Whip Cln_atlas0_22
+  - first:
+      213: -3507262027592735760
+    second: Hornet CrestWeapon Whip Cln_atlas0_23
+  - first:
+      213: -3775316804206112617
+    second: Hornet CrestWeapon Whip Cln_atlas0_24
+  - first:
+      213: 5277874332519132305
+    second: Hornet CrestWeapon Whip Cln_atlas0_25
+  - first:
+      213: 6588086905888669346
+    second: Hornet CrestWeapon Whip Cln_atlas0_26
+  - first:
+      213: -5277680569737057717
+    second: Hornet CrestWeapon Whip Cln_atlas0_27
+  - first:
+      213: -1071552333128745004
+    second: Hornet CrestWeapon Whip Cln_atlas0_28
+  - first:
+      213: 6524362548762471514
+    second: Hornet CrestWeapon Whip Cln_atlas0_29
+  - first:
+      213: 8529679807189129900
+    second: Hornet CrestWeapon Whip Cln_atlas0_30
+  - first:
+      213: -6164522280066812215
+    second: Hornet CrestWeapon Whip Cln_atlas0_31
+  - first:
+      213: 4192639328222705478
+    second: Hornet CrestWeapon Whip Cln_atlas0_32
+  - first:
+      213: 2773040089723878576
+    second: Hornet CrestWeapon Whip Cln_atlas0_33
+  - first:
+      213: -2238020129227567841
+    second: Hornet CrestWeapon Whip Cln_atlas0_34
+  - first:
+      213: 7242790522745873711
+    second: Hornet CrestWeapon Whip Cln_atlas0_35
+  - first:
+      213: -555261747960409928
+    second: Hornet CrestWeapon Whip Cln_atlas0_36
+  - first:
+      213: 7856536153645346057
+    second: Hornet CrestWeapon Whip Cln_atlas0_37
+  - first:
+      213: 1423852320388647691
+    second: Hornet CrestWeapon Whip Cln_atlas0_38
+  - first:
+      213: -4821099502465241606
+    second: Hornet CrestWeapon Whip Cln_atlas0_39
+  - first:
+      213: 5941445630344685540
+    second: Hornet CrestWeapon Whip Cln_atlas0_40
+  - first:
+      213: -4208739000426744303
+    second: Hornet CrestWeapon Whip Cln_atlas0_41
+  - first:
+      213: -358151833843380418
+    second: Hornet CrestWeapon Whip Cln_atlas0_42
+  - first:
+      213: 579255363433045479
+    second: Hornet CrestWeapon Whip Cln_atlas0_43
+  - first:
+      213: 4586948580230435456
+    second: Hornet CrestWeapon Whip Cln_atlas0_44
+  - first:
+      213: 480545221301095721
+    second: Hornet CrestWeapon Whip Cln_atlas0_45
+  - first:
+      213: 4536631219406955039
+    second: Hornet CrestWeapon Whip Cln_atlas0_46
+  - first:
+      213: -1981710365721737164
+    second: Hornet CrestWeapon Whip Cln_atlas0_47
+  - first:
+      213: -5476863859835000452
+    second: Hornet CrestWeapon Whip Cln_atlas0_48
+  - first:
+      213: 6108677302701285965
+    second: Hornet CrestWeapon Whip Cln_atlas0_49
+  - first:
+      213: -9213761379583130438
+    second: Hornet CrestWeapon Whip Cln_atlas0_50
+  - first:
+      213: 7079527665128011989
+    second: Hornet CrestWeapon Whip Cln_atlas0_51
+  - first:
+      213: -8031150598975298218
+    second: Hornet CrestWeapon Whip Cln_atlas0_52
+  - first:
+      213: -3039111983627644703
+    second: Hornet CrestWeapon Whip Cln_atlas0_53
+  - first:
+      213: 7670587101520133723
+    second: Hornet CrestWeapon Whip Cln_atlas0_54
+  - first:
+      213: 2728099123139547709
+    second: Hornet CrestWeapon Whip Cln_atlas0_55
+  - first:
+      213: -4332742419293151452
+    second: Hornet CrestWeapon Whip Cln_atlas0_56
+  - first:
+      213: -7827335246208540109
+    second: Hornet CrestWeapon Whip Cln_atlas0_57
+  - first:
+      213: 3321377176389010751
+    second: Hornet CrestWeapon Whip Cln_atlas0_58
+  - first:
+      213: -6487361017513164481
+    second: Hornet CrestWeapon Whip Cln_atlas0_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1952
+        width: 308
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28cfc77b48bee740800000000000000
+      internalID: 5183282855422183466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1638
+        width: 151
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf28575f8bdc7e40800000000000000
+      internalID: 5655636640762703788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1794
+        width: 158
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca49aceb636375b0800000000000000
+      internalID: -5371840615339701565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1903
+        width: 180
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d3984dd0a8e2140800000000000000
+      internalID: 4696843253398977858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1631
+        width: 69
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfeeab291a384e970800000000000000
+      internalID: 8783289903254007547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1614
+        width: 157
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908884e1020cb1f70800000000000000
+      internalID: 9159125511367591945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1610
+        width: 161
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59a6264a0385ef60800000000000000
+      internalID: 8062994788026591578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1721
+        width: 162
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9eb3bb9ec8cb8bc0800000000000000
+      internalID: -3779706672546333028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1548
+        width: 147
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d87224e6dd5bd3a0800000000000000
+      internalID: -6639610048095815465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1527
+        width: 161
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad29956fa17b9b10800000000000000
+      internalID: 1989308658551958952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1343
+        width: 174
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdad3c1d3a2ffd80800000000000000
+      internalID: -8214800753345319473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1257
+        width: 220
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a9e94edac7c29d0800000000000000
+      internalID: -2797724182197134743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1425
+        width: 185
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3f9d973ea7cb520800000000000000
+      internalID: 2719183392445428719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1342
+        width: 127
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8897118184e9f91c0800000000000000
+      internalID: -4494699870613833336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1346
+        width: 110
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3eee2a049b71620800000000000000
+      internalID: 2744866185168217042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1303
+        width: 122
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487bcb461073c6170800000000000000
+      internalID: 8172967902895191940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1267
+        width: 92
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209822546c5a4cb00800000000000000
+      internalID: 847984900834494722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1107
+        width: 212
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bcb2ce33afc9970800000000000000
+      internalID: 8763154075868711839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1088
+        width: 83
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cab99fa30de7bc0800000000000000
+      internalID: -3783357685230228435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 938
+        width: 66
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67148562048a40920800000000000000
+      internalID: 2955672248936579446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 993
+        width: 146
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78e2f5b697f94ea0800000000000000
+      internalID: -5887902811140462465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1107
+        width: 145
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799285556bcf89b50800000000000000
+      internalID: 6600303113957550487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 672
+        width: 163
+        height: 437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dd323cc93652470800000000000000
+      internalID: 8369205007477890433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 998
+        width: 166
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f36e17a4c3b35fc0800000000000000
+      internalID: -3507262027592735760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 998
+        width: 118
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7905bba7e516b9bc0800000000000000
+      internalID: -3775316804206112617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 739
+        width: 102
+        height: 530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c64f6fdb6ce3940800000000000000
+      internalID: 5277874332519132305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 901
+        width: 283
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae75eeb2269d6b50800000000000000
+      internalID: 6588086905888669346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 718
+        width: 183
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a67d2fb79e1c6b0800000000000000
+      internalID: -5277680569737057717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 723
+        width: 140
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfbe9194d41121f0800000000000000
+      internalID: -1071552333128745004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 810
+        width: 171
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c69d8ab213b8a50800000000000000
+      internalID: 6524362548762471514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 710
+        width: 196
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa945ba7928f5670800000000000000
+      internalID: 8529679807189129900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 887
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6f2a6b5a7337aa0800000000000000
+      internalID: -6164522280066812215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 891
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647fb06614f3f2a30800000000000000
+      internalID: 4192639328222705478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 884
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bcb8e7f441db7620800000000000000
+      internalID: 2773040089723878576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 859
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d873dcc84f0f0e0800000000000000
+      internalID: -2238020129227567841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 780
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2565d24b9f838460800000000000000
+      internalID: 7242790522745873711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 801
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b01573d1605b48f0800000000000000
+      internalID: -555261747960409928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 710
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d6b0b8106080d60800000000000000
+      internalID: 7856536153645346057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 710
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b8169342a82c310800000000000000
+      internalID: 1423852320388647691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 710
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd2fb8bb83081db0800000000000000
+      internalID: -4821099502465241606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 718
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7edf85251447250800000000000000
+      internalID: 5941445630344685540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 567
+        width: 255
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1163b3f8d2e8795c0800000000000000
+      internalID: -4208739000426744303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 523
+        width: 34
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f4c100ec6970bf0800000000000000
+      internalID: -358151833843380418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 596
+        width: 204
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed9aab1fade90800800000000000000
+      internalID: 579255363433045479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 471
+        width: 55
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0821e975e6d18af30800000000000000
+      internalID: 4586948580230435456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 317
+        width: 67
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92dc92e255d3ba600800000000000000
+      internalID: 480545221301095721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 287
+        width: 211
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12e2b5de0a55fe30800000000000000
+      internalID: 4536631219406955039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 287
+        width: 150
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43842730cec8f74e0800000000000000
+      internalID: -1981710365721737164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 469
+        width: 196
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c792c5f46554ef3b0800000000000000
+      internalID: -5476863859835000452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 346
+        width: 287
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42600344a166c450800000000000000
+      internalID: 6108677302701285965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 554
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab40cb487d4222080800000000000000
+      internalID: -9213761379583130438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 325
+        width: 267
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8718907e88f3260800000000000000
+      internalID: 7079527665128011989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 437
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6556962c41f9b8090800000000000000
+      internalID: -8031150598975298218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 329
+        width: 41
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0dd37b0c7e2d5d0800000000000000
+      internalID: -3039111983627644703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 333
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5efccc0456637a60800000000000000
+      internalID: 7670587101520133723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 317
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3299cac2b72cd520800000000000000
+      internalID: 2728099123139547709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 0
+        width: 314
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fd3cab9b10fd3c0800000000000000
+      internalID: -4332742419293151452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 0
+        width: 336
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33268d78018bf5390800000000000000
+      internalID: -7827335246208540109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 202
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35c1cbc1f6e71e20800000000000000
+      internalID: 3321377176389010751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Whip Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 0
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31496da68348f5a0800000000000000
+      internalID: -6487361017513164481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hornet CrestWeapon Whip Cln_atlas0_0: 5183282855422183466
+      Hornet CrestWeapon Whip Cln_atlas0_1: 5655636640762703788
+      Hornet CrestWeapon Whip Cln_atlas0_10: -8214800753345319473
+      Hornet CrestWeapon Whip Cln_atlas0_11: -2797724182197134743
+      Hornet CrestWeapon Whip Cln_atlas0_12: 2719183392445428719
+      Hornet CrestWeapon Whip Cln_atlas0_13: -4494699870613833336
+      Hornet CrestWeapon Whip Cln_atlas0_14: 2744866185168217042
+      Hornet CrestWeapon Whip Cln_atlas0_15: 8172967902895191940
+      Hornet CrestWeapon Whip Cln_atlas0_16: 847984900834494722
+      Hornet CrestWeapon Whip Cln_atlas0_17: 8763154075868711839
+      Hornet CrestWeapon Whip Cln_atlas0_18: -3783357685230228435
+      Hornet CrestWeapon Whip Cln_atlas0_19: 2955672248936579446
+      Hornet CrestWeapon Whip Cln_atlas0_2: -5371840615339701565
+      Hornet CrestWeapon Whip Cln_atlas0_20: -5887902811140462465
+      Hornet CrestWeapon Whip Cln_atlas0_21: 6600303113957550487
+      Hornet CrestWeapon Whip Cln_atlas0_22: 8369205007477890433
+      Hornet CrestWeapon Whip Cln_atlas0_23: -3507262027592735760
+      Hornet CrestWeapon Whip Cln_atlas0_24: -3775316804206112617
+      Hornet CrestWeapon Whip Cln_atlas0_25: 5277874332519132305
+      Hornet CrestWeapon Whip Cln_atlas0_26: 6588086905888669346
+      Hornet CrestWeapon Whip Cln_atlas0_27: -5277680569737057717
+      Hornet CrestWeapon Whip Cln_atlas0_28: -1071552333128745004
+      Hornet CrestWeapon Whip Cln_atlas0_29: 6524362548762471514
+      Hornet CrestWeapon Whip Cln_atlas0_3: 4696843253398977858
+      Hornet CrestWeapon Whip Cln_atlas0_30: 8529679807189129900
+      Hornet CrestWeapon Whip Cln_atlas0_31: -6164522280066812215
+      Hornet CrestWeapon Whip Cln_atlas0_32: 4192639328222705478
+      Hornet CrestWeapon Whip Cln_atlas0_33: 2773040089723878576
+      Hornet CrestWeapon Whip Cln_atlas0_34: -2238020129227567841
+      Hornet CrestWeapon Whip Cln_atlas0_35: 7242790522745873711
+      Hornet CrestWeapon Whip Cln_atlas0_36: -555261747960409928
+      Hornet CrestWeapon Whip Cln_atlas0_37: 7856536153645346057
+      Hornet CrestWeapon Whip Cln_atlas0_38: 1423852320388647691
+      Hornet CrestWeapon Whip Cln_atlas0_39: -4821099502465241606
+      Hornet CrestWeapon Whip Cln_atlas0_4: 8783289903254007547
+      Hornet CrestWeapon Whip Cln_atlas0_40: 5941445630344685540
+      Hornet CrestWeapon Whip Cln_atlas0_41: -4208739000426744303
+      Hornet CrestWeapon Whip Cln_atlas0_42: -358151833843380418
+      Hornet CrestWeapon Whip Cln_atlas0_43: 579255363433045479
+      Hornet CrestWeapon Whip Cln_atlas0_44: 4586948580230435456
+      Hornet CrestWeapon Whip Cln_atlas0_45: 480545221301095721
+      Hornet CrestWeapon Whip Cln_atlas0_46: 4536631219406955039
+      Hornet CrestWeapon Whip Cln_atlas0_47: -1981710365721737164
+      Hornet CrestWeapon Whip Cln_atlas0_48: -5476863859835000452
+      Hornet CrestWeapon Whip Cln_atlas0_49: 6108677302701285965
+      Hornet CrestWeapon Whip Cln_atlas0_5: 9159125511367591945
+      Hornet CrestWeapon Whip Cln_atlas0_50: -9213761379583130438
+      Hornet CrestWeapon Whip Cln_atlas0_51: 7079527665128011989
+      Hornet CrestWeapon Whip Cln_atlas0_52: -8031150598975298218
+      Hornet CrestWeapon Whip Cln_atlas0_53: -3039111983627644703
+      Hornet CrestWeapon Whip Cln_atlas0_54: 7670587101520133723
+      Hornet CrestWeapon Whip Cln_atlas0_55: 2728099123139547709
+      Hornet CrestWeapon Whip Cln_atlas0_56: -4332742419293151452
+      Hornet CrestWeapon Whip Cln_atlas0_57: -7827335246208540109
+      Hornet CrestWeapon Whip Cln_atlas0_58: 3321377176389010751
+      Hornet CrestWeapon Whip Cln_atlas0_59: -6487361017513164481
+      Hornet CrestWeapon Whip Cln_atlas0_6: 8062994788026591578
+      Hornet CrestWeapon Whip Cln_atlas0_7: -3779706672546333028
+      Hornet CrestWeapon Whip Cln_atlas0_8: -6639610048095815465
+      Hornet CrestWeapon Whip Cln_atlas0_9: 1989308658551958952
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

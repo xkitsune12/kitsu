@@ -1,0 +1,1677 @@
+fileFormatVersion: 2
+guid: 9721e6362027dfc419d0f9170c9c20d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2262085753144477219
+    second: Crest Get Cln_atlas0_0
+  - first:
+      213: 7408518624913451244
+    second: Crest Get Cln_atlas0_1
+  - first:
+      213: 1973086958096903248
+    second: Crest Get Cln_atlas0_2
+  - first:
+      213: -4474159824960729985
+    second: Crest Get Cln_atlas0_3
+  - first:
+      213: -2462416678753565817
+    second: Crest Get Cln_atlas0_4
+  - first:
+      213: -4401207729302703476
+    second: Crest Get Cln_atlas0_5
+  - first:
+      213: -6194267368411993014
+    second: Crest Get Cln_atlas0_6
+  - first:
+      213: 7192213484706622785
+    second: Crest Get Cln_atlas0_7
+  - first:
+      213: -4902629648759109928
+    second: Crest Get Cln_atlas0_8
+  - first:
+      213: 7026923514954538636
+    second: Crest Get Cln_atlas0_9
+  - first:
+      213: -4522435243001743292
+    second: Crest Get Cln_atlas0_10
+  - first:
+      213: -2434571493871165843
+    second: Crest Get Cln_atlas0_11
+  - first:
+      213: 126829133206681665
+    second: Crest Get Cln_atlas0_12
+  - first:
+      213: -2760629929709224456
+    second: Crest Get Cln_atlas0_13
+  - first:
+      213: 1687657576666647499
+    second: Crest Get Cln_atlas0_14
+  - first:
+      213: 782251722415873506
+    second: Crest Get Cln_atlas0_15
+  - first:
+      213: -5909430200638591165
+    second: Crest Get Cln_atlas0_16
+  - first:
+      213: 6947312147429187863
+    second: Crest Get Cln_atlas0_17
+  - first:
+      213: 6346548417631978188
+    second: Crest Get Cln_atlas0_18
+  - first:
+      213: 2231941150815867177
+    second: Crest Get Cln_atlas0_19
+  - first:
+      213: -6048848381112691316
+    second: Crest Get Cln_atlas0_20
+  - first:
+      213: 8947057730619727428
+    second: Crest Get Cln_atlas0_21
+  - first:
+      213: 3906021818235454911
+    second: Crest Get Cln_atlas0_22
+  - first:
+      213: -452277306192939795
+    second: Crest Get Cln_atlas0_23
+  - first:
+      213: -1259930721116526678
+    second: Crest Get Cln_atlas0_24
+  - first:
+      213: 6729339858651573620
+    second: Crest Get Cln_atlas0_25
+  - first:
+      213: -1585937274074092637
+    second: Crest Get Cln_atlas0_26
+  - first:
+      213: -4429681033042602792
+    second: Crest Get Cln_atlas0_27
+  - first:
+      213: 7425826532965391576
+    second: Crest Get Cln_atlas0_28
+  - first:
+      213: 5739887900010195393
+    second: Crest Get Cln_atlas0_29
+  - first:
+      213: 4018548155065390956
+    second: Crest Get Cln_atlas0_30
+  - first:
+      213: -692428268911279150
+    second: Crest Get Cln_atlas0_31
+  - first:
+      213: -2378301344193489510
+    second: Crest Get Cln_atlas0_32
+  - first:
+      213: 1041779373423137174
+    second: Crest Get Cln_atlas0_33
+  - first:
+      213: -273988327806507578
+    second: Crest Get Cln_atlas0_34
+  - first:
+      213: -2951157948975790374
+    second: Crest Get Cln_atlas0_35
+  - first:
+      213: -6310112176542228392
+    second: Crest Get Cln_atlas0_36
+  - first:
+      213: -4554517252966753032
+    second: Crest Get Cln_atlas0_37
+  - first:
+      213: -8486230531775471361
+    second: Crest Get Cln_atlas0_38
+  - first:
+      213: 7410489668330955988
+    second: Crest Get Cln_atlas0_39
+  - first:
+      213: -8262545565896487411
+    second: Crest Get Cln_atlas0_40
+  - first:
+      213: -5189109808823085054
+    second: Crest Get Cln_atlas0_41
+  - first:
+      213: -5988086076924743641
+    second: Crest Get Cln_atlas0_42
+  - first:
+      213: 2907666618822134018
+    second: Crest Get Cln_atlas0_43
+  - first:
+      213: -3245814408967585175
+    second: Crest Get Cln_atlas0_44
+  - first:
+      213: 7480320136375046005
+    second: Crest Get Cln_atlas0_45
+  - first:
+      213: 1537085737950801665
+    second: Crest Get Cln_atlas0_46
+  - first:
+      213: 8090345753386883617
+    second: Crest Get Cln_atlas0_47
+  - first:
+      213: -578805965381313777
+    second: Crest Get Cln_atlas0_48
+  - first:
+      213: 8056410281708118649
+    second: Crest Get Cln_atlas0_49
+  - first:
+      213: 1750181511421659539
+    second: Crest Get Cln_atlas0_50
+  - first:
+      213: -230450217237701062
+    second: Crest Get Cln_atlas0_51
+  - first:
+      213: 1704852355273075050
+    second: Crest Get Cln_atlas0_52
+  - first:
+      213: 462616908399017383
+    second: Crest Get Cln_atlas0_53
+  - first:
+      213: -6876087475151109763
+    second: Crest Get Cln_atlas0_54
+  - first:
+      213: -7561763407193669497
+    second: Crest Get Cln_atlas0_55
+  - first:
+      213: 874529482311728383
+    second: Crest Get Cln_atlas0_56
+  - first:
+      213: 8352833573789783504
+    second: Crest Get Cln_atlas0_57
+  - first:
+      213: 5157062251105928828
+    second: Crest Get Cln_atlas0_58
+  - first:
+      213: 6573873580495418541
+    second: Crest Get Cln_atlas0_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 943
+        width: 84
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32606a7e10b846f10800000000000000
+      internalID: 2262085753144477219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1076
+        width: 85
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8e4d5ff6850d660800000000000000
+      internalID: 7408518624913451244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 877
+        width: 119
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c62507220d16b10800000000000000
+      internalID: 1973086958096903248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1077
+        width: 103
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c44e4285798e1c0800000000000000
+      internalID: -4474159824960729985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1031
+        width: 103
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78385edb31db3ddd0800000000000000
+      internalID: -2462416678753565817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 934
+        width: 85
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82753883e4cbe2c0800000000000000
+      internalID: -4401207729302703476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 921
+        width: 98
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c6206a5aa890aa0800000000000000
+      internalID: -6194267368411993014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 940
+        width: 86
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d66b0fe00efc360800000000000000
+      internalID: 7192213484706622785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 905
+        width: 115
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d64a684f4c56fbb0800000000000000
+      internalID: -4902629648759109928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1036
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e54b4e4b5a48160800000000000000
+      internalID: 7026923514954538636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 698
+        width: 97
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4487c2d7b151d31c0800000000000000
+      internalID: -4522435243001743292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 691
+        width: 115
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e548f002aa63ed0800000000000000
+      internalID: -2434571493871165843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 846
+        width: 115
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14874f7bc6692c100800000000000000
+      internalID: 126829133206681665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 715
+        width: 108
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdbe5394b540b9d0800000000000000
+      internalID: -2760629929709224456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 723
+        width: 111
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb46b7df93cb6710800000000000000
+      internalID: 1687657576666647499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 821
+        width: 116
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed19870ccd1bda00800000000000000
+      internalID: 782251722415873506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 798
+        width: 28
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fa8f1ca8c7dfda0800000000000000
+      internalID: -5909430200638591165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 839
+        width: 26
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711e543f69fc96060800000000000000
+      internalID: 6947312147429187863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 819
+        width: 26
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc285ce0928731850800000000000000
+      internalID: 6346548417631978188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 831
+        width: 26
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921d4fdb6a279fe10800000000000000
+      internalID: 2231941150815867177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 883
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85d49f027c2e0ca0800000000000000
+      internalID: -6048848381112691316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 839
+        width: 19
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e508a3a955a2c70800000000000000
+      internalID: 8947057730619727428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 654
+        width: 120
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb589d0162af43630800000000000000
+      internalID: 3906021818235454911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 638
+        width: 132
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de43660bf2039b9f0800000000000000
+      internalID: -452277306192939795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 827
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa76f3e3fa3d38ee0800000000000000
+      internalID: -1259930721116526678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 801
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dedc7a2fa636d50800000000000000
+      internalID: 6729339858651573620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 607
+        width: 129
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab23cea37e9df9e0800000000000000
+      internalID: -1585937274074092637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 807
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4d535e19c9682c0800000000000000
+      internalID: -4429681033042602792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 584
+        width: 210
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc921553e5dd0760800000000000000
+      internalID: 7425826532965391576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 715
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9aba242ad28af40800000000000000
+      internalID: 5739887900010195393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 511
+        width: 123
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67597f7140c4c730800000000000000
+      internalID: 4018548155065390956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3ca1778200466f0800000000000000
+      internalID: -692428268911279150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 383
+        width: 222
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95538a37839efed0800000000000000
+      internalID: -2378301344193489510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 411
+        width: 253
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691173f02d4257e00800000000000000
+      internalID: 1041779373423137174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 451
+        width: 211
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c56d784119923cf0800000000000000
+      internalID: -273988327806507578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 380
+        width: 121
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad64a373b716b07d0800000000000000
+      internalID: -2951157948975790374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 526
+        width: 48
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8506558686afd68a0800000000000000
+      internalID: -6310112176542228392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 298
+        width: 128
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc578570ba1bc0c0800000000000000
+      internalID: -4554517252966753032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 507
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0e2771b4ada3a80800000000000000
+      internalID: -8486230531775471361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 219
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4a194471957d660800000000000000
+      internalID: 7410489668330955988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 220
+        width: 219
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ec24ca59a855d80800000000000000
+      internalID: -8262545565896487411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 319
+        width: 272
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208da983f149cf7b0800000000000000
+      internalID: -5189109808823085054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 151
+        width: 110
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7203074707b06eca0800000000000000
+      internalID: -5988086076924743641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 379
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2098724626b1a5820800000000000000
+      internalID: 2907666618822134018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 283
+        width: 148
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96284aafdfc84f2d0800000000000000
+      internalID: -3245814408967585175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 15
+        width: 93
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f06d6188f6fc760800000000000000
+      internalID: 7480320136375046005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 0
+        width: 71
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f60e7b553d45510800000000000000
+      internalID: 1537085737950801665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 195
+        width: 133
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a17b4299ea64070800000000000000
+      internalID: 8090345753386883617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 228
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bd1978a0ba7f7f0800000000000000
+      internalID: -578805965381313777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 224
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972640e677e1ecf60800000000000000
+      internalID: 8056410281708118649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 257
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3998eb0dfc4e94810800000000000000
+      internalID: 1750181511421659539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 0
+        width: 232
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e92279fb64dccf0800000000000000
+      internalID: -230450217237701062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 179
+        width: 244
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a692a863f2ad8a710800000000000000
+      internalID: 1704852355273075050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 155
+        width: 179
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad763c80ab8b6600800000000000000
+      internalID: 462616908399017383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 0
+        width: 339
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d710b175fda3390a0800000000000000
+      internalID: -6876087475151109763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 155
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7808caebe383f0790800000000000000
+      internalID: -7561763407193669497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 155
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcfbc24ee3f22c00800000000000000
+      internalID: 874529482311728383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 141
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d552b151e93be370800000000000000
+      internalID: 8352833573789783504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 72
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76ceb94bc0919740800000000000000
+      internalID: 5157062251105928828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crest Get Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 0
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da431cb01371b3b50800000000000000
+      internalID: 6573873580495418541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crest Get Cln_atlas0_0: 2262085753144477219
+      Crest Get Cln_atlas0_1: 7408518624913451244
+      Crest Get Cln_atlas0_10: -4522435243001743292
+      Crest Get Cln_atlas0_11: -2434571493871165843
+      Crest Get Cln_atlas0_12: 126829133206681665
+      Crest Get Cln_atlas0_13: -2760629929709224456
+      Crest Get Cln_atlas0_14: 1687657576666647499
+      Crest Get Cln_atlas0_15: 782251722415873506
+      Crest Get Cln_atlas0_16: -5909430200638591165
+      Crest Get Cln_atlas0_17: 6947312147429187863
+      Crest Get Cln_atlas0_18: 6346548417631978188
+      Crest Get Cln_atlas0_19: 2231941150815867177
+      Crest Get Cln_atlas0_2: 1973086958096903248
+      Crest Get Cln_atlas0_20: -6048848381112691316
+      Crest Get Cln_atlas0_21: 8947057730619727428
+      Crest Get Cln_atlas0_22: 3906021818235454911
+      Crest Get Cln_atlas0_23: -452277306192939795
+      Crest Get Cln_atlas0_24: -1259930721116526678
+      Crest Get Cln_atlas0_25: 6729339858651573620
+      Crest Get Cln_atlas0_26: -1585937274074092637
+      Crest Get Cln_atlas0_27: -4429681033042602792
+      Crest Get Cln_atlas0_28: 7425826532965391576
+      Crest Get Cln_atlas0_29: 5739887900010195393
+      Crest Get Cln_atlas0_3: -4474159824960729985
+      Crest Get Cln_atlas0_30: 4018548155065390956
+      Crest Get Cln_atlas0_31: -692428268911279150
+      Crest Get Cln_atlas0_32: -2378301344193489510
+      Crest Get Cln_atlas0_33: 1041779373423137174
+      Crest Get Cln_atlas0_34: -273988327806507578
+      Crest Get Cln_atlas0_35: -2951157948975790374
+      Crest Get Cln_atlas0_36: -6310112176542228392
+      Crest Get Cln_atlas0_37: -4554517252966753032
+      Crest Get Cln_atlas0_38: -8486230531775471361
+      Crest Get Cln_atlas0_39: 7410489668330955988
+      Crest Get Cln_atlas0_4: -2462416678753565817
+      Crest Get Cln_atlas0_40: -8262545565896487411
+      Crest Get Cln_atlas0_41: -5189109808823085054
+      Crest Get Cln_atlas0_42: -5988086076924743641
+      Crest Get Cln_atlas0_43: 2907666618822134018
+      Crest Get Cln_atlas0_44: -3245814408967585175
+      Crest Get Cln_atlas0_45: 7480320136375046005
+      Crest Get Cln_atlas0_46: 1537085737950801665
+      Crest Get Cln_atlas0_47: 8090345753386883617
+      Crest Get Cln_atlas0_48: -578805965381313777
+      Crest Get Cln_atlas0_49: 8056410281708118649
+      Crest Get Cln_atlas0_5: -4401207729302703476
+      Crest Get Cln_atlas0_50: 1750181511421659539
+      Crest Get Cln_atlas0_51: -230450217237701062
+      Crest Get Cln_atlas0_52: 1704852355273075050
+      Crest Get Cln_atlas0_53: 462616908399017383
+      Crest Get Cln_atlas0_54: -6876087475151109763
+      Crest Get Cln_atlas0_55: -7561763407193669497
+      Crest Get Cln_atlas0_56: 874529482311728383
+      Crest Get Cln_atlas0_57: 8352833573789783504
+      Crest Get Cln_atlas0_58: 5157062251105928828
+      Crest Get Cln_atlas0_59: 6573873580495418541
+      Crest Get Cln_atlas0_6: -6194267368411993014
+      Crest Get Cln_atlas0_7: 7192213484706622785
+      Crest Get Cln_atlas0_8: -4902629648759109928
+      Crest Get Cln_atlas0_9: 7026923514954538636
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

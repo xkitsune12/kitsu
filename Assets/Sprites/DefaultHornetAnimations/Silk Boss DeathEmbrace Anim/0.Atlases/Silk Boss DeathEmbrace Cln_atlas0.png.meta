@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: 20f189fe2b315a441bb2a8ab40c5aa08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -485822504647888254
+    second: Silk Boss DeathEmbrace Cln_atlas0_0
+  - first:
+      213: 4562405445005214734
+    second: Silk Boss DeathEmbrace Cln_atlas0_1
+  - first:
+      213: 8595810567731458551
+    second: Silk Boss DeathEmbrace Cln_atlas0_2
+  - first:
+      213: 4577893325580619228
+    second: Silk Boss DeathEmbrace Cln_atlas0_3
+  - first:
+      213: 5395815338250964194
+    second: Silk Boss DeathEmbrace Cln_atlas0_4
+  - first:
+      213: -3608941471251864869
+    second: Silk Boss DeathEmbrace Cln_atlas0_5
+  - first:
+      213: -2167955799185225820
+    second: Silk Boss DeathEmbrace Cln_atlas0_6
+  - first:
+      213: -402446686588226004
+    second: Silk Boss DeathEmbrace Cln_atlas0_7
+  - first:
+      213: 2134721632455712452
+    second: Silk Boss DeathEmbrace Cln_atlas0_8
+  - first:
+      213: -3099168672277318727
+    second: Silk Boss DeathEmbrace Cln_atlas0_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1239
+        width: 601
+        height: 681
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282729a81030249f0800000000000000
+      internalID: -485822504647888254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1254
+        width: 651
+        height: 567
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0408de549be05f30800000000000000
+      internalID: 4562405445005214734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 1227
+        width: 663
+        height: 607
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1be263b247a4770800000000000000
+      internalID: 8595810567731458551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 614
+        width: 655
+        height: 626
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd4dd299b1f78f30800000000000000
+      internalID: 4577893325580619228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 623
+        width: 658
+        height: 630
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec8d0e3679c1ea40800000000000000
+      internalID: 5395815338250964194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 677
+        height: 625
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd26bd65ad67aedc0800000000000000
+      internalID: -3608941471251864869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 624
+        width: 666
+        height: 605
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a701dcdfafd9e1e0800000000000000
+      internalID: -2167955799185225820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 0
+        width: 662
+        height: 626
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2630eceed83a6af0800000000000000
+      internalID: -402446686588226004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 705
+        height: 613
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce5dd4b30e00ad10800000000000000
+      internalID: 2134721632455712452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss DeathEmbrace Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 611
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b334ed338a8df4d0800000000000000
+      internalID: -3099168672277318727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Silk Boss DeathEmbrace Cln_atlas0_0: -485822504647888254
+      Silk Boss DeathEmbrace Cln_atlas0_1: 4562405445005214734
+      Silk Boss DeathEmbrace Cln_atlas0_2: 8595810567731458551
+      Silk Boss DeathEmbrace Cln_atlas0_3: 4577893325580619228
+      Silk Boss DeathEmbrace Cln_atlas0_4: 5395815338250964194
+      Silk Boss DeathEmbrace Cln_atlas0_5: -3608941471251864869
+      Silk Boss DeathEmbrace Cln_atlas0_6: -2167955799185225820
+      Silk Boss DeathEmbrace Cln_atlas0_7: -402446686588226004
+      Silk Boss DeathEmbrace Cln_atlas0_8: 2134721632455712452
+      Silk Boss DeathEmbrace Cln_atlas0_9: -3099168672277318727
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

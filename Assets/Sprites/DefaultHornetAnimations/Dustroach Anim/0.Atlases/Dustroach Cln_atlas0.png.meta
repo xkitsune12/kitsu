@@ -1,0 +1,1781 @@
+fileFormatVersion: 2
+guid: a29474b896df8464e92780131abca32a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7654857872975787341
+    second: Dustroach Cln_atlas0_0
+  - first:
+      213: 2228257253824739140
+    second: Dustroach Cln_atlas0_1
+  - first:
+      213: -931751451947227307
+    second: Dustroach Cln_atlas0_2
+  - first:
+      213: 5306457816155905118
+    second: Dustroach Cln_atlas0_3
+  - first:
+      213: -874783059949384839
+    second: Dustroach Cln_atlas0_4
+  - first:
+      213: 5543458571478971573
+    second: Dustroach Cln_atlas0_5
+  - first:
+      213: 4116630884823979345
+    second: Dustroach Cln_atlas0_6
+  - first:
+      213: 4272080113140487035
+    second: Dustroach Cln_atlas0_7
+  - first:
+      213: -2278586239208730473
+    second: Dustroach Cln_atlas0_8
+  - first:
+      213: -7216559242715811756
+    second: Dustroach Cln_atlas0_9
+  - first:
+      213: -5321975301321160706
+    second: Dustroach Cln_atlas0_10
+  - first:
+      213: 2015825733267388349
+    second: Dustroach Cln_atlas0_11
+  - first:
+      213: -181412101002439410
+    second: Dustroach Cln_atlas0_12
+  - first:
+      213: 6049412866523013017
+    second: Dustroach Cln_atlas0_13
+  - first:
+      213: 7012138892729915711
+    second: Dustroach Cln_atlas0_14
+  - first:
+      213: -3732311016948212493
+    second: Dustroach Cln_atlas0_15
+  - first:
+      213: 2851864825104793686
+    second: Dustroach Cln_atlas0_16
+  - first:
+      213: -36485736985372622
+    second: Dustroach Cln_atlas0_17
+  - first:
+      213: 5441754714575285406
+    second: Dustroach Cln_atlas0_18
+  - first:
+      213: 595704946384934234
+    second: Dustroach Cln_atlas0_19
+  - first:
+      213: -8173831026914304905
+    second: Dustroach Cln_atlas0_20
+  - first:
+      213: 4171842039149771044
+    second: Dustroach Cln_atlas0_21
+  - first:
+      213: 963445393084149088
+    second: Dustroach Cln_atlas0_22
+  - first:
+      213: -6892253748463735245
+    second: Dustroach Cln_atlas0_23
+  - first:
+      213: 3744234136562527658
+    second: Dustroach Cln_atlas0_24
+  - first:
+      213: 211770178196470372
+    second: Dustroach Cln_atlas0_25
+  - first:
+      213: -5610018927967409481
+    second: Dustroach Cln_atlas0_26
+  - first:
+      213: -915084532600928810
+    second: Dustroach Cln_atlas0_27
+  - first:
+      213: 8152724009125007509
+    second: Dustroach Cln_atlas0_28
+  - first:
+      213: -6463858995177393007
+    second: Dustroach Cln_atlas0_29
+  - first:
+      213: 7800405001104905485
+    second: Dustroach Cln_atlas0_30
+  - first:
+      213: 4684935671771827734
+    second: Dustroach Cln_atlas0_31
+  - first:
+      213: -3304316713931649502
+    second: Dustroach Cln_atlas0_32
+  - first:
+      213: 8937605653617396957
+    second: Dustroach Cln_atlas0_33
+  - first:
+      213: -6586230595639279407
+    second: Dustroach Cln_atlas0_34
+  - first:
+      213: -3639530659015091031
+    second: Dustroach Cln_atlas0_35
+  - first:
+      213: 7037261128094463647
+    second: Dustroach Cln_atlas0_36
+  - first:
+      213: 6911948636502162441
+    second: Dustroach Cln_atlas0_37
+  - first:
+      213: -7977626132129231466
+    second: Dustroach Cln_atlas0_38
+  - first:
+      213: -6063862971878394534
+    second: Dustroach Cln_atlas0_39
+  - first:
+      213: -7941467635636756168
+    second: Dustroach Cln_atlas0_40
+  - first:
+      213: 660891981790806654
+    second: Dustroach Cln_atlas0_41
+  - first:
+      213: 7063117019828993515
+    second: Dustroach Cln_atlas0_42
+  - first:
+      213: 5712878359675003067
+    second: Dustroach Cln_atlas0_43
+  - first:
+      213: 8122282872093471555
+    second: Dustroach Cln_atlas0_44
+  - first:
+      213: -2431054747187759074
+    second: Dustroach Cln_atlas0_45
+  - first:
+      213: 4869991275277996440
+    second: Dustroach Cln_atlas0_46
+  - first:
+      213: 8916777419384587063
+    second: Dustroach Cln_atlas0_47
+  - first:
+      213: 229720882533077205
+    second: Dustroach Cln_atlas0_48
+  - first:
+      213: 4234621871069163617
+    second: Dustroach Cln_atlas0_49
+  - first:
+      213: 9178515801713473867
+    second: Dustroach Cln_atlas0_50
+  - first:
+      213: 8959809668432652768
+    second: Dustroach Cln_atlas0_51
+  - first:
+      213: -3753779068753350501
+    second: Dustroach Cln_atlas0_52
+  - first:
+      213: -5709248584404816337
+    second: Dustroach Cln_atlas0_53
+  - first:
+      213: 8700091592555713175
+    second: Dustroach Cln_atlas0_54
+  - first:
+      213: 8110445191595833261
+    second: Dustroach Cln_atlas0_55
+  - first:
+      213: 1486793045204011707
+    second: Dustroach Cln_atlas0_56
+  - first:
+      213: 7103185877378435697
+    second: Dustroach Cln_atlas0_57
+  - first:
+      213: -178292511544425154
+    second: Dustroach Cln_atlas0_58
+  - first:
+      213: 1692092862045719706
+    second: Dustroach Cln_atlas0_59
+  - first:
+      213: -7943593401767883400
+    second: Dustroach Cln_atlas0_60
+  - first:
+      213: 6896628216058292193
+    second: Dustroach Cln_atlas0_61
+  - first:
+      213: -7069380779848326222
+    second: Dustroach Cln_atlas0_62
+  - first:
+      213: -7043237137821901115
+    second: Dustroach Cln_atlas0_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1927
+        width: 217
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45f2d4ada48b3a60800000000000000
+      internalID: 7654857872975787341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1736
+        width: 339
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4473962aa2c5cee10800000000000000
+      internalID: 2228257253824739140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1915
+        width: 555
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5572bb7bdf0c113f0800000000000000
+      internalID: -931751451947227307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1866
+        width: 296
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c519bd44354a940800000000000000
+      internalID: 5306457816155905118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1842
+        width: 327
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b003811752cd3f0800000000000000
+      internalID: -874783059949384839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 1820
+        width: 311
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4391443325eec40800000000000000
+      internalID: 5543458571478971573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 1810
+        width: 184
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155d5599af5312930800000000000000
+      internalID: 4116630884823979345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 1754
+        width: 133
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73dfbb7a3a794b30800000000000000
+      internalID: 4272080113140487035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1678
+        width: 304
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790dedd43e5d060e0800000000000000
+      internalID: -2278586239208730473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 1880
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450bc5d8a91a9db90800000000000000
+      internalID: -7216559242715811756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 1675
+        width: 274
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7895519ab8426b0800000000000000
+      internalID: -5321975301321160706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1674
+        width: 309
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db77e78f2d6a9fb10800000000000000
+      internalID: 2015825733267388349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 1838
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05dac1c7ae7b7df0800000000000000
+      internalID: -181412101002439410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1377
+        width: 183
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f18c073f4d3f350800000000000000
+      internalID: 6049412866523013017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1381
+        width: 524
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f391ed8cb2f105160800000000000000
+      internalID: 7012138892729915711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1545
+        width: 280
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc568b97ea243cc0800000000000000
+      internalID: -3732311016948212493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1503
+        width: 309
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6508dc7d2fbd39720800000000000000
+      internalID: 2851864825104793686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1656
+        width: 286
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2385e9f5a606e7ff0800000000000000
+      internalID: -36485736985372622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 1636
+        width: 229
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c211dc41ff48b40800000000000000
+      internalID: 5441754714575285406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 1619
+        width: 251
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5597381e7e544800800000000000000
+      internalID: 595704946384934234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1345
+        width: 307
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cd4b2ecf7b09e80800000000000000
+      internalID: -8173831026914304905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1332
+        width: 243
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42930923b3c55e930800000000000000
+      internalID: 4171842039149771044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 1499
+        width: 280
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d644ffa78de5d00800000000000000
+      internalID: 963445393084149088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 1273
+        width: 278
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ee6f48bbbc950a0800000000000000
+      internalID: -6892253748463735245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 1399
+        width: 157
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad63b10c1136f330800000000000000
+      internalID: 3744234136562527658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1028
+        width: 203
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46afb65eadb50f200800000000000000
+      internalID: 211770178196470372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1028
+        width: 180
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bae84712853522b0800000000000000
+      internalID: -5610018927967409481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 954
+        width: 517
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d50ed64777fc43f0800000000000000
+      internalID: -915084532600928810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1178
+        width: 238
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590d1b39a4b442170800000000000000
+      internalID: 8152724009125007509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1164
+        width: 230
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194fc3aad72cb46a0800000000000000
+      internalID: -6463858995177393007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 1329
+        width: 229
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05d90b250b904c60800000000000000
+      internalID: 7800405001104905485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 875
+        width: 159
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e048feb2c340140800000000000000
+      internalID: 4684935671771827734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 564
+        width: 658
+        height: 616
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ec7b8a475b422d0800000000000000
+      internalID: -3304316713931649502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 1001
+        width: 276
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc436e0df0c80c70800000000000000
+      internalID: 8937605653617396957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1131
+        width: 247
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d08c1a2b220994a0800000000000000
+      internalID: -6586230595639279407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 293
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac1340162acd7dc0800000000000000
+      internalID: -3639530659015091031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 331
+        width: 206
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f963cb306bf59a160800000000000000
+      internalID: 7037261128094463647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 632
+        width: 178
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cf470f9ac2cef50800000000000000
+      internalID: 6911948636502162441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 632
+        width: 214
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d4093dc47c94190800000000000000
+      internalID: -7977626132129231466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 399
+        width: 299
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a553b8a31c4d8dba0800000000000000
+      internalID: -6063862971878394534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 546
+        width: 174
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8312c96d24d3ac190800000000000000
+      internalID: -7941467635636756168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 661
+        width: 143
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e728b8181c5fb2900800000000000000
+      internalID: 660891981790806654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 335
+        width: 241
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed3cede18b350260800000000000000
+      internalID: 7063117019828993515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 332
+        width: 224
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0e1799998384f40800000000000000
+      internalID: 5712878359675003067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 399
+        width: 271
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343fe5c0d3528b070800000000000000
+      internalID: 8122282872093471555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 535
+        width: 253
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18b8547698234ed0800000000000000
+      internalID: -2431054747187759074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 520
+        width: 213
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8915236334fa59340800000000000000
+      internalID: 4869991275277996440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 38
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73384afd1d1cebb70800000000000000
+      internalID: 8916777419384587063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 450
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d09fd0fce1203300800000000000000
+      internalID: 229720882533077205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 385
+        width: 234
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1607d2fd72664ca30800000000000000
+      internalID: 4234621871069163617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 356
+        width: 192
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49f076ed73a06f70800000000000000
+      internalID: 9178515801713473867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 359
+        width: 45
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9e90e1c63a75c70800000000000000
+      internalID: 8959809668432652768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 257
+        width: 313
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90f8a943d5e7ebc0800000000000000
+      internalID: -3753779068753350501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 241
+        width: 235
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e262059aca4c0b0800000000000000
+      internalID: -5709248584404816337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 226
+        width: 229
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79255a7553fecb870800000000000000
+      internalID: 8700091592555713175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 300
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da738574ee61e8070800000000000000
+      internalID: 8110445191595833261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 219
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba08e1b56622a410800000000000000
+      internalID: 1486793045204011707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 154
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a86b2dbe5939260800000000000000
+      internalID: 7103185877378435697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 162
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e354847c7e3968df0800000000000000
+      internalID: -178292511544425154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 0
+        width: 190
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c85313e758b7710800000000000000
+      internalID: 1692092862045719706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 139
+        width: 239
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d0d7753efa2c190800000000000000
+      internalID: -7943593401767883400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 0
+        width: 597
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7271692deb5bf50800000000000000
+      internalID: 6896628216058292193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 130
+        width: 140
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3aa2bc2a384ed90800000000000000
+      internalID: -7069380779848326222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dustroach Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 2
+        width: 305
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce594bc325614e90800000000000000
+      internalID: -7043237137821901115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dustroach Cln_atlas0_0: 7654857872975787341
+      Dustroach Cln_atlas0_1: 2228257253824739140
+      Dustroach Cln_atlas0_10: -5321975301321160706
+      Dustroach Cln_atlas0_11: 2015825733267388349
+      Dustroach Cln_atlas0_12: -181412101002439410
+      Dustroach Cln_atlas0_13: 6049412866523013017
+      Dustroach Cln_atlas0_14: 7012138892729915711
+      Dustroach Cln_atlas0_15: -3732311016948212493
+      Dustroach Cln_atlas0_16: 2851864825104793686
+      Dustroach Cln_atlas0_17: -36485736985372622
+      Dustroach Cln_atlas0_18: 5441754714575285406
+      Dustroach Cln_atlas0_19: 595704946384934234
+      Dustroach Cln_atlas0_2: -931751451947227307
+      Dustroach Cln_atlas0_20: -8173831026914304905
+      Dustroach Cln_atlas0_21: 4171842039149771044
+      Dustroach Cln_atlas0_22: 963445393084149088
+      Dustroach Cln_atlas0_23: -6892253748463735245
+      Dustroach Cln_atlas0_24: 3744234136562527658
+      Dustroach Cln_atlas0_25: 211770178196470372
+      Dustroach Cln_atlas0_26: -5610018927967409481
+      Dustroach Cln_atlas0_27: -915084532600928810
+      Dustroach Cln_atlas0_28: 8152724009125007509
+      Dustroach Cln_atlas0_29: -6463858995177393007
+      Dustroach Cln_atlas0_3: 5306457816155905118
+      Dustroach Cln_atlas0_30: 7800405001104905485
+      Dustroach Cln_atlas0_31: 4684935671771827734
+      Dustroach Cln_atlas0_32: -3304316713931649502
+      Dustroach Cln_atlas0_33: 8937605653617396957
+      Dustroach Cln_atlas0_34: -6586230595639279407
+      Dustroach Cln_atlas0_35: -3639530659015091031
+      Dustroach Cln_atlas0_36: 7037261128094463647
+      Dustroach Cln_atlas0_37: 6911948636502162441
+      Dustroach Cln_atlas0_38: -7977626132129231466
+      Dustroach Cln_atlas0_39: -6063862971878394534
+      Dustroach Cln_atlas0_4: -874783059949384839
+      Dustroach Cln_atlas0_40: -7941467635636756168
+      Dustroach Cln_atlas0_41: 660891981790806654
+      Dustroach Cln_atlas0_42: 7063117019828993515
+      Dustroach Cln_atlas0_43: 5712878359675003067
+      Dustroach Cln_atlas0_44: 8122282872093471555
+      Dustroach Cln_atlas0_45: -2431054747187759074
+      Dustroach Cln_atlas0_46: 4869991275277996440
+      Dustroach Cln_atlas0_47: 8916777419384587063
+      Dustroach Cln_atlas0_48: 229720882533077205
+      Dustroach Cln_atlas0_49: 4234621871069163617
+      Dustroach Cln_atlas0_5: 5543458571478971573
+      Dustroach Cln_atlas0_50: 9178515801713473867
+      Dustroach Cln_atlas0_51: 8959809668432652768
+      Dustroach Cln_atlas0_52: -3753779068753350501
+      Dustroach Cln_atlas0_53: -5709248584404816337
+      Dustroach Cln_atlas0_54: 8700091592555713175
+      Dustroach Cln_atlas0_55: 8110445191595833261
+      Dustroach Cln_atlas0_56: 1486793045204011707
+      Dustroach Cln_atlas0_57: 7103185877378435697
+      Dustroach Cln_atlas0_58: -178292511544425154
+      Dustroach Cln_atlas0_59: 1692092862045719706
+      Dustroach Cln_atlas0_6: 4116630884823979345
+      Dustroach Cln_atlas0_60: -7943593401767883400
+      Dustroach Cln_atlas0_61: 6896628216058292193
+      Dustroach Cln_atlas0_62: -7069380779848326222
+      Dustroach Cln_atlas0_63: -7043237137821901115
+      Dustroach Cln_atlas0_7: 4272080113140487035
+      Dustroach Cln_atlas0_8: -2278586239208730473
+      Dustroach Cln_atlas0_9: -7216559242715811756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

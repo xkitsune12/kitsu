@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: bd9f3e35f03668f4ba8d9ebd2cbe7f6c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5670873899680787715
+    second: Mite Trap Cln_atlas0_0
+  - first:
+      213: -6883219518824727944
+    second: Mite Trap Cln_atlas0_1
+  - first:
+      213: 6842437865364840504
+    second: Mite Trap Cln_atlas0_2
+  - first:
+      213: -6324241703822855653
+    second: Mite Trap Cln_atlas0_3
+  - first:
+      213: 5557905460027583109
+    second: Mite Trap Cln_atlas0_4
+  - first:
+      213: -3620315644073583715
+    second: Mite Trap Cln_atlas0_5
+  - first:
+      213: 6594219054728481373
+    second: Mite Trap Cln_atlas0_6
+  - first:
+      213: -7543766750287492646
+    second: Mite Trap Cln_atlas0_7
+  - first:
+      213: -8259483422818587282
+    second: Mite Trap Cln_atlas0_8
+  - first:
+      213: -7066931606224506628
+    second: Mite Trap Cln_atlas0_9
+  - first:
+      213: -6561654514505455294
+    second: Mite Trap Cln_atlas0_10
+  - first:
+      213: 2519553533140348116
+    second: Mite Trap Cln_atlas0_11
+  - first:
+      213: 7301838442672636281
+    second: Mite Trap Cln_atlas0_12
+  - first:
+      213: -922530549304009334
+    second: Mite Trap Cln_atlas0_13
+  - first:
+      213: -4463413336911703677
+    second: Mite Trap Cln_atlas0_14
+  - first:
+      213: -159093609529151921
+    second: Mite Trap Cln_atlas0_15
+  - first:
+      213: 1257137161555841172
+    second: Mite Trap Cln_atlas0_16
+  - first:
+      213: -6016225509426536648
+    second: Mite Trap Cln_atlas0_17
+  - first:
+      213: -5885631893203995573
+    second: Mite Trap Cln_atlas0_18
+  - first:
+      213: 5750277352362937076
+    second: Mite Trap Cln_atlas0_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 828
+        width: 216
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30de18424cdf2be40800000000000000
+      internalID: 5670873899680787715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 674
+        width: 314
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87aba650154e970a0800000000000000
+      internalID: -6883219518824727944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 782
+        width: 232
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830e0ca5cf835fe50800000000000000
+      internalID: 6842437865364840504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 881
+        width: 187
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b127de97da7cb38a0800000000000000
+      internalID: -6324241703822855653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 558
+        width: 112
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ae520a195a12d40800000000000000
+      internalID: 5557905460027583109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 555
+        width: 113
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b543c5a1e02cdc0800000000000000
+      internalID: -3620315644073583715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 543
+        width: 275
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a0438ea4f538b50800000000000000
+      internalID: 6594219054728481373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 503
+        width: 197
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad906b4fb182f4790800000000000000
+      internalID: -7543766750287492646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 503
+        width: 186
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dabaa669b606d80800000000000000
+      internalID: -8259483422818587282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 667
+        width: 132
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0f10775273ded90800000000000000
+      internalID: -7066931606224506628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 275
+        width: 149
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2496014fbf150f4a0800000000000000
+      internalID: -6561654514505455294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 257
+        width: 132
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc2967d69047f220800000000000000
+      internalID: 2519553533140348116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 286
+        width: 261
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9714bc67067555560800000000000000
+      internalID: 7301838442672636281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 392
+        width: 275
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8dd94a6a538233f0800000000000000
+      internalID: -922530549304009334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 173
+        width: 274
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38113afd735ce02c0800000000000000
+      internalID: -4463413336911703677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 274
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4eeafd7439cacdf0800000000000000
+      internalID: -159093609529151921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 140
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4909a7c769f327110800000000000000
+      internalID: 1257137161555841172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 0
+        width: 284
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fdcf546c2128ca0800000000000000
+      internalID: -6016225509426536648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 0
+        width: 232
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44bddef9f8025ea0800000000000000
+      internalID: -5885631893203995573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mite Trap Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 133
+        width: 210
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa019329c61dcf40800000000000000
+      internalID: 5750277352362937076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mite Trap Cln_atlas0_0: 5670873899680787715
+      Mite Trap Cln_atlas0_1: -6883219518824727944
+      Mite Trap Cln_atlas0_10: -6561654514505455294
+      Mite Trap Cln_atlas0_11: 2519553533140348116
+      Mite Trap Cln_atlas0_12: 7301838442672636281
+      Mite Trap Cln_atlas0_13: -922530549304009334
+      Mite Trap Cln_atlas0_14: -4463413336911703677
+      Mite Trap Cln_atlas0_15: -159093609529151921
+      Mite Trap Cln_atlas0_16: 1257137161555841172
+      Mite Trap Cln_atlas0_17: -6016225509426536648
+      Mite Trap Cln_atlas0_18: -5885631893203995573
+      Mite Trap Cln_atlas0_19: 5750277352362937076
+      Mite Trap Cln_atlas0_2: 6842437865364840504
+      Mite Trap Cln_atlas0_3: -6324241703822855653
+      Mite Trap Cln_atlas0_4: 5557905460027583109
+      Mite Trap Cln_atlas0_5: -3620315644073583715
+      Mite Trap Cln_atlas0_6: 6594219054728481373
+      Mite Trap Cln_atlas0_7: -7543766750287492646
+      Mite Trap Cln_atlas0_8: -8259483422818587282
+      Mite Trap Cln_atlas0_9: -7066931606224506628
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

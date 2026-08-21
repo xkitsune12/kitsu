@@ -1,0 +1,4719 @@
+fileFormatVersion: 2
+guid: ebbb9ee7367e9464b92f482b4ac1fdf8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2790434690927899746
+    second: First Weaver Cln_atlas0_0
+  - first:
+      213: -8398912327140454470
+    second: First Weaver Cln_atlas0_1
+  - first:
+      213: 2260089532085598020
+    second: First Weaver Cln_atlas0_2
+  - first:
+      213: -1379465681653244060
+    second: First Weaver Cln_atlas0_3
+  - first:
+      213: 5036025061769429290
+    second: First Weaver Cln_atlas0_4
+  - first:
+      213: -8587083185472480805
+    second: First Weaver Cln_atlas0_5
+  - first:
+      213: 8573374667661331858
+    second: First Weaver Cln_atlas0_6
+  - first:
+      213: 7250799635837223647
+    second: First Weaver Cln_atlas0_7
+  - first:
+      213: 5266786258571385341
+    second: First Weaver Cln_atlas0_8
+  - first:
+      213: 2719273603283993548
+    second: First Weaver Cln_atlas0_9
+  - first:
+      213: -5006797164906103738
+    second: First Weaver Cln_atlas0_10
+  - first:
+      213: 130153083559901565
+    second: First Weaver Cln_atlas0_11
+  - first:
+      213: 5079519584271505655
+    second: First Weaver Cln_atlas0_12
+  - first:
+      213: 2208674733588781714
+    second: First Weaver Cln_atlas0_13
+  - first:
+      213: 2348918931245320426
+    second: First Weaver Cln_atlas0_14
+  - first:
+      213: 9121755381622312310
+    second: First Weaver Cln_atlas0_15
+  - first:
+      213: 8405845408835565409
+    second: First Weaver Cln_atlas0_16
+  - first:
+      213: -6861307429800627203
+    second: First Weaver Cln_atlas0_17
+  - first:
+      213: -4010794664189693073
+    second: First Weaver Cln_atlas0_18
+  - first:
+      213: 1354819281881701057
+    second: First Weaver Cln_atlas0_19
+  - first:
+      213: 5248520527346428098
+    second: First Weaver Cln_atlas0_20
+  - first:
+      213: -7374818592837767187
+    second: First Weaver Cln_atlas0_21
+  - first:
+      213: 2011371652335367414
+    second: First Weaver Cln_atlas0_22
+  - first:
+      213: 132430172534217276
+    second: First Weaver Cln_atlas0_23
+  - first:
+      213: 4645102226028068029
+    second: First Weaver Cln_atlas0_24
+  - first:
+      213: 880131470053450763
+    second: First Weaver Cln_atlas0_25
+  - first:
+      213: 1429755325912714228
+    second: First Weaver Cln_atlas0_26
+  - first:
+      213: 1064985635135587291
+    second: First Weaver Cln_atlas0_27
+  - first:
+      213: 5859353524337923924
+    second: First Weaver Cln_atlas0_28
+  - first:
+      213: 9158407433106750733
+    second: First Weaver Cln_atlas0_29
+  - first:
+      213: -6308188594072120501
+    second: First Weaver Cln_atlas0_30
+  - first:
+      213: 411113936768892841
+    second: First Weaver Cln_atlas0_31
+  - first:
+      213: 590623187905655358
+    second: First Weaver Cln_atlas0_32
+  - first:
+      213: -9196695929821639925
+    second: First Weaver Cln_atlas0_33
+  - first:
+      213: 6934483728235009785
+    second: First Weaver Cln_atlas0_34
+  - first:
+      213: 702031936679162927
+    second: First Weaver Cln_atlas0_35
+  - first:
+      213: 4241037807130317698
+    second: First Weaver Cln_atlas0_36
+  - first:
+      213: 307192750787554071
+    second: First Weaver Cln_atlas0_37
+  - first:
+      213: 7744536059113368921
+    second: First Weaver Cln_atlas0_38
+  - first:
+      213: -1311687657162813942
+    second: First Weaver Cln_atlas0_39
+  - first:
+      213: 1599471131454417955
+    second: First Weaver Cln_atlas0_40
+  - first:
+      213: -117899145128381608
+    second: First Weaver Cln_atlas0_41
+  - first:
+      213: -5497381294770780281
+    second: First Weaver Cln_atlas0_42
+  - first:
+      213: -393276101536773746
+    second: First Weaver Cln_atlas0_43
+  - first:
+      213: 6213529997761975878
+    second: First Weaver Cln_atlas0_44
+  - first:
+      213: 380432352108408365
+    second: First Weaver Cln_atlas0_45
+  - first:
+      213: -5196208276208273727
+    second: First Weaver Cln_atlas0_46
+  - first:
+      213: -65080030238757887
+    second: First Weaver Cln_atlas0_47
+  - first:
+      213: -967167502194534078
+    second: First Weaver Cln_atlas0_48
+  - first:
+      213: 5793135855340813297
+    second: First Weaver Cln_atlas0_49
+  - first:
+      213: -5863558928650956500
+    second: First Weaver Cln_atlas0_50
+  - first:
+      213: 9169031361955313982
+    second: First Weaver Cln_atlas0_51
+  - first:
+      213: -6727217202627378002
+    second: First Weaver Cln_atlas0_52
+  - first:
+      213: 2464473992066798348
+    second: First Weaver Cln_atlas0_53
+  - first:
+      213: -9080546264468817385
+    second: First Weaver Cln_atlas0_54
+  - first:
+      213: 112939662216527378
+    second: First Weaver Cln_atlas0_55
+  - first:
+      213: 5946221961398897693
+    second: First Weaver Cln_atlas0_56
+  - first:
+      213: 4327230988085501208
+    second: First Weaver Cln_atlas0_57
+  - first:
+      213: -11245780853401680
+    second: First Weaver Cln_atlas0_58
+  - first:
+      213: 3890583068032212994
+    second: First Weaver Cln_atlas0_59
+  - first:
+      213: -4022287273600767277
+    second: First Weaver Cln_atlas0_60
+  - first:
+      213: -5040443821390404845
+    second: First Weaver Cln_atlas0_61
+  - first:
+      213: -4384982134413035400
+    second: First Weaver Cln_atlas0_62
+  - first:
+      213: 4437548193010402125
+    second: First Weaver Cln_atlas0_63
+  - first:
+      213: 5294167134079979457
+    second: First Weaver Cln_atlas0_64
+  - first:
+      213: -8621283006024009418
+    second: First Weaver Cln_atlas0_65
+  - first:
+      213: -4559896525753902069
+    second: First Weaver Cln_atlas0_66
+  - first:
+      213: -7973301856191963361
+    second: First Weaver Cln_atlas0_67
+  - first:
+      213: 5806957411874163121
+    second: First Weaver Cln_atlas0_68
+  - first:
+      213: 9086263890825162578
+    second: First Weaver Cln_atlas0_69
+  - first:
+      213: -9045982515555033478
+    second: First Weaver Cln_atlas0_70
+  - first:
+      213: -6680291009310485814
+    second: First Weaver Cln_atlas0_71
+  - first:
+      213: 5539728035835703566
+    second: First Weaver Cln_atlas0_72
+  - first:
+      213: -7086523254058404684
+    second: First Weaver Cln_atlas0_73
+  - first:
+      213: -7084614791382621317
+    second: First Weaver Cln_atlas0_74
+  - first:
+      213: 7110120202025641665
+    second: First Weaver Cln_atlas0_75
+  - first:
+      213: 8750266757355351745
+    second: First Weaver Cln_atlas0_76
+  - first:
+      213: -1950487256999531651
+    second: First Weaver Cln_atlas0_77
+  - first:
+      213: 6395667964323083416
+    second: First Weaver Cln_atlas0_78
+  - first:
+      213: 6048254932419905326
+    second: First Weaver Cln_atlas0_79
+  - first:
+      213: 3394166779702269604
+    second: First Weaver Cln_atlas0_80
+  - first:
+      213: 5732321853719857644
+    second: First Weaver Cln_atlas0_81
+  - first:
+      213: -1158121825714600589
+    second: First Weaver Cln_atlas0_82
+  - first:
+      213: -6340233418977877844
+    second: First Weaver Cln_atlas0_83
+  - first:
+      213: -6006447490622670774
+    second: First Weaver Cln_atlas0_84
+  - first:
+      213: 7341904535695283730
+    second: First Weaver Cln_atlas0_85
+  - first:
+      213: -6860954521483158730
+    second: First Weaver Cln_atlas0_86
+  - first:
+      213: 6485052462274236407
+    second: First Weaver Cln_atlas0_87
+  - first:
+      213: 2453743637732040448
+    second: First Weaver Cln_atlas0_88
+  - first:
+      213: 1384857439622021084
+    second: First Weaver Cln_atlas0_89
+  - first:
+      213: -8045999662326360481
+    second: First Weaver Cln_atlas0_90
+  - first:
+      213: 4985155597351475146
+    second: First Weaver Cln_atlas0_91
+  - first:
+      213: -5235633839891708170
+    second: First Weaver Cln_atlas0_92
+  - first:
+      213: -8904427728769692260
+    second: First Weaver Cln_atlas0_93
+  - first:
+      213: -6211347637230982512
+    second: First Weaver Cln_atlas0_94
+  - first:
+      213: 4198972249765952724
+    second: First Weaver Cln_atlas0_95
+  - first:
+      213: 4845042268034414951
+    second: First Weaver Cln_atlas0_96
+  - first:
+      213: 5738701990630486214
+    second: First Weaver Cln_atlas0_97
+  - first:
+      213: 3594333582178200476
+    second: First Weaver Cln_atlas0_98
+  - first:
+      213: -139191039275643666
+    second: First Weaver Cln_atlas0_99
+  - first:
+      213: -8752843932031589646
+    second: First Weaver Cln_atlas0_100
+  - first:
+      213: -4523734939572899319
+    second: First Weaver Cln_atlas0_101
+  - first:
+      213: 8753230319247924925
+    second: First Weaver Cln_atlas0_102
+  - first:
+      213: -4935700472221596776
+    second: First Weaver Cln_atlas0_103
+  - first:
+      213: -3860930608444673388
+    second: First Weaver Cln_atlas0_104
+  - first:
+      213: -6991031149584752598
+    second: First Weaver Cln_atlas0_105
+  - first:
+      213: -4827443392258932335
+    second: First Weaver Cln_atlas0_106
+  - first:
+      213: 7796986380421049331
+    second: First Weaver Cln_atlas0_107
+  - first:
+      213: 3249734329705496171
+    second: First Weaver Cln_atlas0_108
+  - first:
+      213: -2336357398295159260
+    second: First Weaver Cln_atlas0_109
+  - first:
+      213: 240700713571054907
+    second: First Weaver Cln_atlas0_110
+  - first:
+      213: -2238243876623501087
+    second: First Weaver Cln_atlas0_111
+  - first:
+      213: -8280457999259584290
+    second: First Weaver Cln_atlas0_112
+  - first:
+      213: -3159742389269391183
+    second: First Weaver Cln_atlas0_113
+  - first:
+      213: 3988173889139174428
+    second: First Weaver Cln_atlas0_114
+  - first:
+      213: 6887956688344002254
+    second: First Weaver Cln_atlas0_115
+  - first:
+      213: -8224839724796428245
+    second: First Weaver Cln_atlas0_116
+  - first:
+      213: -8001955304820841172
+    second: First Weaver Cln_atlas0_117
+  - first:
+      213: 7544718412532734496
+    second: First Weaver Cln_atlas0_118
+  - first:
+      213: 3901759821883202391
+    second: First Weaver Cln_atlas0_119
+  - first:
+      213: 2402620029943658953
+    second: First Weaver Cln_atlas0_120
+  - first:
+      213: -5612366567495641643
+    second: First Weaver Cln_atlas0_121
+  - first:
+      213: 1566282725860139231
+    second: First Weaver Cln_atlas0_122
+  - first:
+      213: 3478871161299048688
+    second: First Weaver Cln_atlas0_123
+  - first:
+      213: -7014256548791438310
+    second: First Weaver Cln_atlas0_124
+  - first:
+      213: -575787977081352014
+    second: First Weaver Cln_atlas0_125
+  - first:
+      213: -6594336561661376456
+    second: First Weaver Cln_atlas0_126
+  - first:
+      213: -186259803600288498
+    second: First Weaver Cln_atlas0_127
+  - first:
+      213: 4031792084235240149
+    second: First Weaver Cln_atlas0_128
+  - first:
+      213: -7090419584139131305
+    second: First Weaver Cln_atlas0_129
+  - first:
+      213: -7170113620358722605
+    second: First Weaver Cln_atlas0_130
+  - first:
+      213: -146984235341285710
+    second: First Weaver Cln_atlas0_131
+  - first:
+      213: -808989775021430453
+    second: First Weaver Cln_atlas0_132
+  - first:
+      213: -6097167127292773801
+    second: First Weaver Cln_atlas0_133
+  - first:
+      213: -1067575163237467301
+    second: First Weaver Cln_atlas0_134
+  - first:
+      213: -1648582246185810223
+    second: First Weaver Cln_atlas0_135
+  - first:
+      213: 104889654167471434
+    second: First Weaver Cln_atlas0_136
+  - first:
+      213: -5805953266096306920
+    second: First Weaver Cln_atlas0_137
+  - first:
+      213: 7539527871961561494
+    second: First Weaver Cln_atlas0_138
+  - first:
+      213: -6571561258203085262
+    second: First Weaver Cln_atlas0_139
+  - first:
+      213: -4080249914828349263
+    second: First Weaver Cln_atlas0_140
+  - first:
+      213: 8794801412434607946
+    second: First Weaver Cln_atlas0_141
+  - first:
+      213: -5088155619649707451
+    second: First Weaver Cln_atlas0_142
+  - first:
+      213: 7414794476281252270
+    second: First Weaver Cln_atlas0_143
+  - first:
+      213: -7768610030148175448
+    second: First Weaver Cln_atlas0_144
+  - first:
+      213: 1942597935431866066
+    second: First Weaver Cln_atlas0_145
+  - first:
+      213: 8215839791068410201
+    second: First Weaver Cln_atlas0_146
+  - first:
+      213: -5270948013024691511
+    second: First Weaver Cln_atlas0_147
+  - first:
+      213: 4088233865891109253
+    second: First Weaver Cln_atlas0_148
+  - first:
+      213: 4526866449396175915
+    second: First Weaver Cln_atlas0_149
+  - first:
+      213: -8207245921646307355
+    second: First Weaver Cln_atlas0_150
+  - first:
+      213: -4997979716658463321
+    second: First Weaver Cln_atlas0_151
+  - first:
+      213: -2794823786848692858
+    second: First Weaver Cln_atlas0_152
+  - first:
+      213: -7049198155293990341
+    second: First Weaver Cln_atlas0_153
+  - first:
+      213: -6620923966695960644
+    second: First Weaver Cln_atlas0_154
+  - first:
+      213: -3538788161187455502
+    second: First Weaver Cln_atlas0_155
+  - first:
+      213: 337039437222076901
+    second: First Weaver Cln_atlas0_156
+  - first:
+      213: 410631559627314968
+    second: First Weaver Cln_atlas0_157
+  - first:
+      213: -4590555515686175413
+    second: First Weaver Cln_atlas0_158
+  - first:
+      213: 7325260131820803593
+    second: First Weaver Cln_atlas0_159
+  - first:
+      213: -6730427075705588053
+    second: First Weaver Cln_atlas0_160
+  - first:
+      213: 6721835130220040355
+    second: First Weaver Cln_atlas0_161
+  - first:
+      213: 5253008055964441163
+    second: First Weaver Cln_atlas0_162
+  - first:
+      213: 179882117531228088
+    second: First Weaver Cln_atlas0_163
+  - first:
+      213: -714066056555266643
+    second: First Weaver Cln_atlas0_164
+  - first:
+      213: -1140618545087103296
+    second: First Weaver Cln_atlas0_165
+  - first:
+      213: 1198278988808171059
+    second: First Weaver Cln_atlas0_166
+  - first:
+      213: 4772677249895024670
+    second: First Weaver Cln_atlas0_167
+  - first:
+      213: -509980444249073561
+    second: First Weaver Cln_atlas0_168
+  - first:
+      213: 1518100589983053092
+    second: First Weaver Cln_atlas0_169
+  - first:
+      213: 4499006482203722929
+    second: First Weaver Cln_atlas0_170
+  - first:
+      213: 7529939690337622447
+    second: First Weaver Cln_atlas0_171
+  - first:
+      213: 7373202851069855618
+    second: First Weaver Cln_atlas0_172
+  - first:
+      213: 17733721231560318
+    second: First Weaver Cln_atlas0_173
+  - first:
+      213: -5887489162141870040
+    second: First Weaver Cln_atlas0_174
+  - first:
+      213: -3183250804050664942
+    second: First Weaver Cln_atlas0_175
+  - first:
+      213: 9119031918288736306
+    second: First Weaver Cln_atlas0_176
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4043
+        width: 296
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2643fa9219d99b620800000000000000
+      internalID: 2790434690927899746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3327
+        width: 165
+        height: 718
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abfc421ecb1117b80800000000000000
+      internalID: -8398912327140454470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 3325
+        width: 384
+        height: 719
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4477a8874737d5f10800000000000000
+      internalID: 2260089532085598020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 4042
+        width: 299
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f573175472bdce0800000000000000
+      internalID: -1379465681653244060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 3874
+        width: 886
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a214bb69c1e83e540800000000000000
+      internalID: 5036025061769429290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 3855
+        width: 763
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9de21d65d84d880800000000000000
+      internalID: -8587083185472480805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 3824
+        width: 287
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d494826debaf670800000000000000
+      internalID: 8573374667661331858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 2525
+        y: 3816
+        width: 323
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd20c973ad300a460800000000000000
+      internalID: 7250799635837223647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 2846
+        y: 3771
+        width: 355
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df95e029232671940800000000000000
+      internalID: 5266786258571385341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 3864
+        width: 438
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3c6d25fecccb520800000000000000
+      internalID: 2719273603283993548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 3636
+        y: 3864
+        width: 425
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cb6537188448ab0800000000000000
+      internalID: -5006797164906103738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 2521
+        y: 4010
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7972083a856ec100800000000000000
+      internalID: 130153083559901565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 3839
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8942246241e7640800000000000000
+      internalID: 5079519584271505655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 3328
+        width: 100
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a90f7d7f9c6ae10800000000000000
+      internalID: 2208674733588781714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 3328
+        width: 355
+        height: 561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae84117a259099020800000000000000
+      internalID: 2348918931245320426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 3231
+        width: 477
+        height: 645
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d0b91c03cf69e70800000000000000
+      internalID: 9121755381622312310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 3303
+        width: 228
+        height: 568
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167fd7efcdf87a470800000000000000
+      internalID: 8405845408835565409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 1935
+        y: 3490
+        width: 254
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df33cffce3db7c0a0800000000000000
+      internalID: -6861307429800627203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 3461
+        width: 115
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63f0f5c08bc658c0800000000000000
+      internalID: -4010794664189693073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 3312
+        y: 3736
+        width: 398
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca986f65f84dc210800000000000000
+      internalID: 1354819281881701057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 3734
+        y: 3460
+        width: 361
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c864dc9c9d76d840800000000000000
+      internalID: 5248520527346428098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 3739
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def65f2309167a990800000000000000
+      internalID: -7374818592837767187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 3358
+        width: 264
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f47db07cd3d9eb10800000000000000
+      internalID: 2011371652335367414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 2187
+        y: 3308
+        width: 190
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a127f4a8c76d100800000000000000
+      internalID: 132430172534217276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 2188
+        y: 3551
+        width: 126
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc77cf1dd7b67040800000000000000
+      internalID: 4645102226028068029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 3308
+        width: 331
+        height: 510
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04ad2ca8ead63c00800000000000000
+      internalID: 880131470053450763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 3338
+        width: 436
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb00ccc4e287d310800000000000000
+      internalID: 1429755325912714228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 3551
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd38629eac697ce00800000000000000
+      internalID: 1064985635135587291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 3308
+        width: 244
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45758977cfa905150800000000000000
+      internalID: 5859353524337923924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 3312
+        y: 3475
+        width: 422
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dff9e7903391f70800000000000000
+      internalID: 9158407433106750733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 2185
+        y: 3538
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43192a55efc478a0800000000000000
+      internalID: -6308188594072120501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 2185
+        y: 3532
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af725382f194b500800000000000000
+      internalID: 411113936768892841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2606
+        width: 457
+        height: 718
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32b93ff8a0523800800000000000000
+      internalID: 590623187905655358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3320
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b43bb27c5ce5080800000000000000
+      internalID: -9196695929821639925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 3246
+        width: 378
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f69c2ad53c3c3060800000000000000
+      internalID: 6934483728235009785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 3224
+        width: 428
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24bdbea35e1eb900800000000000000
+      internalID: 702031936679162927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 2932
+        y: 2575
+        width: 1164
+        height: 893
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28311056a613bda30800000000000000
+      internalID: 4241037807130317698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 3296
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b6444ed2e534400800000000000000
+      internalID: 307192750787554071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 3055
+        width: 443
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95de7a1738e1a7b60800000000000000
+      internalID: 7744536059113368921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 2386
+        y: 2974
+        width: 193
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ecb828603fbcde0800000000000000
+      internalID: -1311687657162813942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 2577
+        y: 2964
+        width: 357
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c25da0586723610800000000000000
+      internalID: 1599471131454417955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 3272
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853fc472a532d5ef0800000000000000
+      internalID: -117899145128381608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 2601
+        width: 35
+        height: 647
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7878f4ab6d065b3b0800000000000000
+      internalID: -5497381294770780281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 2601
+        width: 34
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e890045287dca8af0800000000000000
+      internalID: -393276101536773746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 2598
+        width: 37
+        height: 648
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64616ddbc94ea3650800000000000000
+      internalID: 6213529997761975878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 2868
+        width: 130
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2eec786531974500800000000000000
+      internalID: 380432352108408365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 3188
+        width: 593
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c639ad7a1c53e7b0800000000000000
+      internalID: -5196208276208273727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 2565
+        width: 336
+        height: 624
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ca5abae0ac81ff0800000000000000
+      internalID: -65080030238757887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 3103
+        width: 489
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2499461f74ee392f0800000000000000
+      internalID: -967167502194534078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 3167
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbfa29fd5a556050800000000000000
+      internalID: 5793135855340813297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 3075
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21903a883470aea0800000000000000
+      internalID: -5863558928650956500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 2620
+        width: 146
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3933cfa171fe3f70800000000000000
+      internalID: 9169031361955313982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 2576
+        width: 336
+        height: 532
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea48f76b89f14a2a0800000000000000
+      internalID: -6727217202627378002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1334
+        width: 153
+        height: 1274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c039457d902933220800000000000000
+      internalID: 2464473992066798348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2051
+        width: 192
+        height: 557
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71af5d3884b6bf180800000000000000
+      internalID: -9080546264468817385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 2601
+        width: 93
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ef77f360e319100800000000000000
+      internalID: 112939662216527378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 2533
+        width: 463
+        height: 524
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ccec49e59358250800000000000000
+      internalID: 5946221961398897693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 2500
+        width: 249
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d16e138a96d0c30800000000000000
+      internalID: 4327230988085501208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 2493
+        width: 365
+        height: 498
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7d20b950c08dff0800000000000000
+      internalID: -11245780853401680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 2571
+        y: 2491
+        width: 193
+        height: 470
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200a53befa02ef530800000000000000
+      internalID: 3890583068032212994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 2575
+        width: 101
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3daa3702907fd28c0800000000000000
+      internalID: -4022287273600767277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 2861
+        y: 2575
+        width: 200
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31366b3cc0fbc0ab0800000000000000
+      internalID: -5040443821390404845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 3244
+        y: 2494
+        width: 499
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87870eb3bf96523c0800000000000000
+      internalID: -4384982134413035400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 3743
+        y: 2161
+        width: 353
+        height: 759
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43cf060296559d30800000000000000
+      internalID: 4437548193010402125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2001
+        width: 363
+        height: 599
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf826075f8a87940800000000000000
+      internalID: 5294167134079979457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 2547
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639b3d598cc0b5880800000000000000
+      internalID: -8621283006024009418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 2178
+        width: 267
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c96e9e44ef7b0c0800000000000000
+      internalID: -4559896525753902069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 2555
+        width: 40
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f17b6c434295190800000000000000
+      internalID: -7973301856191963361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 2009
+        width: 181
+        height: 569
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9c490eff4769050800000000000000
+      internalID: 5806957411874163121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 2013
+        width: 88
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fa71c1ed4e81e70800000000000000
+      internalID: 9086263890825162578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 2527
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e92fb64d6367280800000000000000
+      internalID: -9045982515555033478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 1999
+        width: 227
+        height: 536
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac210d188b6da43a0800000000000000
+      internalID: -6680291009310485814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_72
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 2009
+        width: 189
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0172404c4111ec40800000000000000
+      internalID: 5539728035835703566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_73
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 2515
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4bd4d75ac97ad90800000000000000
+      internalID: -7086523254058404684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_74
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 2013
+        width: 185
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73292512646ead90800000000000000
+      internalID: -7084614791382621317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_75
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2009
+        width: 108
+        height: 497
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6211817a83ca260800000000000000
+      internalID: 7110120202025641665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_76
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 2009
+        width: 377
+        height: 493
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce231241413f6970800000000000000
+      internalID: 8750266757355351745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_77
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 2008
+        width: 460
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bed938c2a7ee4e0800000000000000
+      internalID: -1950487256999531651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_78
+      rect:
+        serializedVersion: 2
+        x: 2586
+        y: 2311
+        width: 443
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 894b2dab02af1c850800000000000000
+      internalID: 6395667964323083416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_79
+      rect:
+        serializedVersion: 2
+        x: 3026
+        y: 2311
+        width: 383
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2784e5e0d7bfe350800000000000000
+      internalID: 6048254932419905326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_80
+      rect:
+        serializedVersion: 2
+        x: 3417
+        y: 2314
+        width: 327
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6d59cf3b08a1f20800000000000000
+      internalID: 3394166779702269604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_81
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1518
+        width: 184
+        height: 526
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce94e25da5c4d8f40800000000000000
+      internalID: 5732321853719857644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_82
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 2042
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37587a3e5568defe0800000000000000
+      internalID: -1158121825714600589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_83
+      rect:
+        serializedVersion: 2
+        x: 2589
+        y: 2003
+        width: 288
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca063c42c47f208a0800000000000000
+      internalID: -6340233418977877844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_84
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 1892
+        width: 428
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48366fa4dfc4aca0800000000000000
+      internalID: -6006447490622670774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_85
+      rect:
+        serializedVersion: 2
+        x: 3447
+        y: 1882
+        width: 301
+        height: 431
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21652f0b64fa3e560800000000000000
+      internalID: 7341904535695283730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_86
+      rect:
+        serializedVersion: 2
+        x: 3748
+        y: 1733
+        width: 347
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bd2eea63ef8c0a0800000000000000
+      internalID: -6860954521483158730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_87
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1343
+        width: 203
+        height: 662
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffc0abead88ff950800000000000000
+      internalID: 6485052462274236407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_88
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1719
+        width: 44
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f94e886d27d0220800000000000000
+      internalID: 2453743637732040448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_89
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1969
+        width: 29
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf3a390180083310800000000000000
+      internalID: 1384857439622021084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_90
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1928
+        width: 513
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56df18cfedd65090800000000000000
+      internalID: -8045999662326360481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_91
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1975
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac75f227a94de2540800000000000000
+      internalID: 4985155597351475146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_92
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1834
+        width: 471
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f68d3f13ca4757b0800000000000000
+      internalID: -5235633839891708170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_93
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 1832
+        width: 429
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d4b8a882e1d6480800000000000000
+      internalID: -8904427728769692260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_94
+      rect:
+        serializedVersion: 2
+        x: 2458
+        y: 1781
+        width: 431
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09aa26aab3cdcc9a0800000000000000
+      internalID: -6211347637230982512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_95
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1775
+        width: 87
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcb509930fb54a30800000000000000
+      internalID: 4198972249765952724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_96
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1400
+        width: 163
+        height: 510
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769b1fbc54c0d3340800000000000000
+      internalID: 4845042268034414951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_97
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1333
+        width: 407
+        height: 601
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c07b573e07f3af40800000000000000
+      internalID: 5738701990630486214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_98
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1333
+        width: 363
+        height: 591
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b2df17953a1e130800000000000000
+      internalID: 3594333582178200476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_99
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1332
+        width: 393
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecce0cbc7e711ef0800000000000000
+      internalID: -139191039275643666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_100
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 1404
+        width: 289
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2e2d081d6a78680800000000000000
+      internalID: -8752843932031589646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_101
+      rect:
+        serializedVersion: 2
+        x: 2270
+        y: 1327
+        width: 434
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902fbbc4a077831c0800000000000000
+      internalID: -4523734939572899319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_102
+      rect:
+        serializedVersion: 2
+        x: 2702
+        y: 1327
+        width: 348
+        height: 450
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe93f74998b97970800000000000000
+      internalID: 8753230319247924925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_103
+      rect:
+        serializedVersion: 2
+        x: 3199
+        y: 1506
+        width: 250
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893018b229ed08bb0800000000000000
+      internalID: -4935700472221596776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_104
+      rect:
+        serializedVersion: 2
+        x: 3447
+        y: 1601
+        width: 303
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492f83551183b6ac0800000000000000
+      internalID: -3860930608444673388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_105
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1077
+        width: 705
+        height: 630
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a206f43a53edafe90800000000000000
+      internalID: -6991031149584752598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_106
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1334
+        width: 160
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1918917cfc9710db0800000000000000
+      internalID: -4827443392258932335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_107
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1707
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb2e838dc5743c60800000000000000
+      internalID: 7796986380421049331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_108
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1707
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6efc70b720691d20800000000000000
+      internalID: 3249734329705496171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_109
+      rect:
+        serializedVersion: 2
+        x: 3758
+        y: 1310
+        width: 338
+        height: 425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ed2462357939fd0800000000000000
+      internalID: -2336357398295159260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_110
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 1330
+        width: 198
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35f5911604275300800000000000000
+      internalID: 240700713571054907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_111
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 1635
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8b92d8d0920f0e0800000000000000
+      internalID: -2238243876623501087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_112
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 851
+        width: 72
+        height: 486
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed837984257e51d80800000000000000
+      internalID: -8280457999259584290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_113
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 1077
+        width: 390
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b89ad9b9075624d0800000000000000
+      internalID: -3159742389269391183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_114
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 1075
+        width: 464
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ce0ac9507d85730800000000000000
+      internalID: 3988173889139174428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_115
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 1076
+        width: 456
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece25053d10f69f50800000000000000
+      internalID: 6887956688344002254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_116
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 1074
+        width: 441
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20ccfce8df7bdd80800000000000000
+      internalID: -8224839724796428245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_117
+      rect:
+        serializedVersion: 2
+        x: 2579
+        y: 1074
+        width: 428
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25e993eb0853f090800000000000000
+      internalID: -8001955304820841172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_118
+      rect:
+        serializedVersion: 2
+        x: 3005
+        y: 1073
+        width: 447
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02adc5d2c6934b860800000000000000
+      internalID: 7544718412532734496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_119
+      rect:
+        serializedVersion: 2
+        x: 3048
+        y: 1325
+        width: 403
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b5d36b2e5d52630800000000000000
+      internalID: 3901759821883202391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_120
+      rect:
+        serializedVersion: 2
+        x: 3450
+        y: 1319
+        width: 303
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9b7070032d75120800000000000000
+      internalID: 2402620029943658953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_121
+      rect:
+        serializedVersion: 2
+        x: 3450
+        y: 1252
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5d42ba75edc12b0800000000000000
+      internalID: -5612366567495641643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_122
+      rect:
+        serializedVersion: 2
+        x: 3455
+        y: 1068
+        width: 305
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd069b437dd8cb510800000000000000
+      internalID: 1566282725860139231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_123
+      rect:
+        serializedVersion: 2
+        x: 3758
+        y: 1099
+        width: 338
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8949ca3ee674030800000000000000
+      internalID: 3478871161299048688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_124
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 366
+        height: 1079
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1434ddf4da58ae90800000000000000
+      internalID: -7014256548791438310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_125
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 903
+        width: 442
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b01020b2e36208f0800000000000000
+      internalID: -575787977081352014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_126
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 970
+        width: 344
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8388dc0e5d53c74a0800000000000000
+      internalID: -6594336561661376456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_127
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 962
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05887a02b54a6df0800000000000000
+      internalID: -186259803600288498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_128
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 805
+        width: 351
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2c21d0a8dc3f730800000000000000
+      internalID: 4031792084235240149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_129
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 784
+        width: 292
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7560ae274f4c99d90800000000000000
+      internalID: -7090419584139131305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_130
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 781
+        width: 314
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db0453b6a3ae7c90800000000000000
+      internalID: -7170113620358722605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_131
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 771
+        width: 236
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b676e0ed9ec5fdf0800000000000000
+      internalID: -146984235341285710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_132
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 769
+        width: 390
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49ace8f514e5c4f0800000000000000
+      internalID: -808989775021430453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_133
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 768
+        width: 234
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a76894dc2826ba0800000000000000
+      internalID: -6097167127292773801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_134
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 771
+        width: 351
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b73389b063f21f0800000000000000
+      internalID: -1067575163237467301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_135
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 767
+        width: 409
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d644118e2f0f19e0800000000000000
+      internalID: -1648582246185810223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_136
+      rect:
+        serializedVersion: 2
+        x: 3767
+        y: 767
+        width: 329
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a450441b594a47100800000000000000
+      internalID: 104889654167471434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_137
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 893
+        width: 344
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8158fc7044c1d6fa0800000000000000
+      internalID: -5805953266096306920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_138
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 955
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699fc6647a8c1a860800000000000000
+      internalID: 7539527871961561494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_139
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 0
+        width: 166
+        height: 900
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23606117adf1dc4a0800000000000000
+      internalID: -6571561258203085262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_140
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 894
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0a6df025a0067c0800000000000000
+      internalID: -4080249914828349263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_141
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 827
+        width: 134
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fb44aa9496d0a70800000000000000
+      internalID: 8794801412434607946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_142
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 888
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5422fd01c6d3369b0800000000000000
+      internalID: -5088155619649707451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_143
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 785
+        width: 9
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9c5497a44a6e660800000000000000
+      internalID: 7414794476281252270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_144
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 0
+        width: 255
+        height: 841
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a93b72665a503490800000000000000
+      internalID: -7768610030148175448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_145
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 827
+        width: 561
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6d2daa78e75fa10800000000000000
+      internalID: 1942597935431866066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_146
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 753
+        width: 514
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951f626b2c6840270800000000000000
+      internalID: 8215839791068410201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_147
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 743
+        width: 298
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cabc1675b4d9d6b0800000000000000
+      internalID: -5270948013024691511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_148
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 458
+        width: 299
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58959276a035cb830800000000000000
+      internalID: 4088233865891109253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_149
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 458
+        width: 304
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2494e52d09a2de30800000000000000
+      internalID: 4526866449396175915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_150
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 455
+        width: 149
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e79fff61510a1e80800000000000000
+      internalID: -8207245921646307355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_151
+      rect:
+        serializedVersion: 2
+        x: 2341
+        y: 455
+        width: 438
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adf6f99deb93aab0800000000000000
+      internalID: -4997979716658463321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_152
+      rect:
+        serializedVersion: 2
+        x: 2780
+        y: 449
+        width: 428
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685521fc29ac639d0800000000000000
+      internalID: -2794823786848692858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_153
+      rect:
+        serializedVersion: 2
+        x: 3206
+        y: 454
+        width: 266
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32ec5240a73c2e90800000000000000
+      internalID: -7049198155293990341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_154
+      rect:
+        serializedVersion: 2
+        x: 3262
+        y: 768
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf87304bb0cd14a0800000000000000
+      internalID: -6620923966695960644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_155
+      rect:
+        serializedVersion: 2
+        x: 3471
+        y: 437
+        width: 421
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd501daae2b3eec0800000000000000
+      internalID: -3538788161187455502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_156
+      rect:
+        serializedVersion: 2
+        x: 3890
+        y: 437
+        width: 194
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e16bea15976da400800000000000000
+      internalID: 337039437222076901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_157
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 0
+        width: 72
+        height: 564
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81796255a3bd2b500800000000000000
+      internalID: 410631559627314968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_158
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 0
+        width: 123
+        height: 753
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4db0dd84121b40c0800000000000000
+      internalID: -4590555515686175413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_159
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 0
+        width: 434
+        height: 745
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906928c674d88a560800000000000000
+      internalID: 7325260131820803593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_160
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 495
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6b5e5eb38b892a0800000000000000
+      internalID: -6730427075705588053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_161
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 458
+        width: 283
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0d187ef61c84d50800000000000000
+      internalID: 6721835130220040355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_162
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a960acefe66e840800000000000000
+      internalID: 5253008055964441163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_163
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 0
+        width: 321
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7d4e435d11f7200800000000000000
+      internalID: 179882117531228088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_164
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 0
+        width: 317
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadfbd074b02716f0800000000000000
+      internalID: -714066056555266643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_165
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 0
+        width: 196
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce3cdbf975bb20f0800000000000000
+      internalID: -1140618545087103296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_166
+      rect:
+        serializedVersion: 2
+        x: 2372
+        y: 265
+        width: 114
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ea9bd346421a010800000000000000
+      internalID: 1198278988808171059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_167
+      rect:
+        serializedVersion: 2
+        x: 2484
+        y: 0
+        width: 403
+        height: 437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18c49b0ca4fb3240800000000000000
+      internalID: 4772677249895024670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_168
+      rect:
+        serializedVersion: 2
+        x: 2887
+        y: 0
+        width: 265
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768532aec7f2ce8f0800000000000000
+      internalID: -509980444249073561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_169
+      rect:
+        serializedVersion: 2
+        x: 3150
+        y: 0
+        width: 111
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425304f7170611510800000000000000
+      internalID: 1518100589983053092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_170
+      rect:
+        serializedVersion: 2
+        x: 3259
+        y: 0
+        width: 351
+        height: 437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4ceed0f8eaf6e30800000000000000
+      internalID: 4499006482203722929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_171
+      rect:
+        serializedVersion: 2
+        x: 3767
+        y: 0
+        width: 329
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa950b6c048bf7860800000000000000
+      internalID: 7529939690337622447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_172
+      rect:
+        serializedVersion: 2
+        x: 2420
+        y: 222
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2878aea9de0e25660800000000000000
+      internalID: 7373202851069855618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_173
+      rect:
+        serializedVersion: 2
+        x: 2458
+        y: 200
+        width: 19
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e8d8ab9b00f3000800000000000000
+      internalID: 17733721231560318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_174
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 0
+        width: 84
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828529fdccf6b4ea0800000000000000
+      internalID: -5887489162141870040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_175
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 42
+        width: 126
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21265916242d2d3d0800000000000000
+      internalID: -3183250804050664942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: First Weaver Cln_atlas0_176
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 4
+        width: 156
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2309c09073f4d8e70800000000000000
+      internalID: 9119031918288736306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      First Weaver Cln_atlas0_0: 2790434690927899746
+      First Weaver Cln_atlas0_1: -8398912327140454470
+      First Weaver Cln_atlas0_10: -5006797164906103738
+      First Weaver Cln_atlas0_100: -8752843932031589646
+      First Weaver Cln_atlas0_101: -4523734939572899319
+      First Weaver Cln_atlas0_102: 8753230319247924925
+      First Weaver Cln_atlas0_103: -4935700472221596776
+      First Weaver Cln_atlas0_104: -3860930608444673388
+      First Weaver Cln_atlas0_105: -6991031149584752598
+      First Weaver Cln_atlas0_106: -4827443392258932335
+      First Weaver Cln_atlas0_107: 7796986380421049331
+      First Weaver Cln_atlas0_108: 3249734329705496171
+      First Weaver Cln_atlas0_109: -2336357398295159260
+      First Weaver Cln_atlas0_11: 130153083559901565
+      First Weaver Cln_atlas0_110: 240700713571054907
+      First Weaver Cln_atlas0_111: -2238243876623501087
+      First Weaver Cln_atlas0_112: -8280457999259584290
+      First Weaver Cln_atlas0_113: -3159742389269391183
+      First Weaver Cln_atlas0_114: 3988173889139174428
+      First Weaver Cln_atlas0_115: 6887956688344002254
+      First Weaver Cln_atlas0_116: -8224839724796428245
+      First Weaver Cln_atlas0_117: -8001955304820841172
+      First Weaver Cln_atlas0_118: 7544718412532734496
+      First Weaver Cln_atlas0_119: 3901759821883202391
+      First Weaver Cln_atlas0_12: 5079519584271505655
+      First Weaver Cln_atlas0_120: 2402620029943658953
+      First Weaver Cln_atlas0_121: -5612366567495641643
+      First Weaver Cln_atlas0_122: 1566282725860139231
+      First Weaver Cln_atlas0_123: 3478871161299048688
+      First Weaver Cln_atlas0_124: -7014256548791438310
+      First Weaver Cln_atlas0_125: -575787977081352014
+      First Weaver Cln_atlas0_126: -6594336561661376456
+      First Weaver Cln_atlas0_127: -186259803600288498
+      First Weaver Cln_atlas0_128: 4031792084235240149
+      First Weaver Cln_atlas0_129: -7090419584139131305
+      First Weaver Cln_atlas0_13: 2208674733588781714
+      First Weaver Cln_atlas0_130: -7170113620358722605
+      First Weaver Cln_atlas0_131: -146984235341285710
+      First Weaver Cln_atlas0_132: -808989775021430453
+      First Weaver Cln_atlas0_133: -6097167127292773801
+      First Weaver Cln_atlas0_134: -1067575163237467301
+      First Weaver Cln_atlas0_135: -1648582246185810223
+      First Weaver Cln_atlas0_136: 104889654167471434
+      First Weaver Cln_atlas0_137: -5805953266096306920
+      First Weaver Cln_atlas0_138: 7539527871961561494
+      First Weaver Cln_atlas0_139: -6571561258203085262
+      First Weaver Cln_atlas0_14: 2348918931245320426
+      First Weaver Cln_atlas0_140: -4080249914828349263
+      First Weaver Cln_atlas0_141: 8794801412434607946
+      First Weaver Cln_atlas0_142: -5088155619649707451
+      First Weaver Cln_atlas0_143: 7414794476281252270
+      First Weaver Cln_atlas0_144: -7768610030148175448
+      First Weaver Cln_atlas0_145: 1942597935431866066
+      First Weaver Cln_atlas0_146: 8215839791068410201
+      First Weaver Cln_atlas0_147: -5270948013024691511
+      First Weaver Cln_atlas0_148: 4088233865891109253
+      First Weaver Cln_atlas0_149: 4526866449396175915
+      First Weaver Cln_atlas0_15: 9121755381622312310
+      First Weaver Cln_atlas0_150: -8207245921646307355
+      First Weaver Cln_atlas0_151: -4997979716658463321
+      First Weaver Cln_atlas0_152: -2794823786848692858
+      First Weaver Cln_atlas0_153: -7049198155293990341
+      First Weaver Cln_atlas0_154: -6620923966695960644
+      First Weaver Cln_atlas0_155: -3538788161187455502
+      First Weaver Cln_atlas0_156: 337039437222076901
+      First Weaver Cln_atlas0_157: 410631559627314968
+      First Weaver Cln_atlas0_158: -4590555515686175413
+      First Weaver Cln_atlas0_159: 7325260131820803593
+      First Weaver Cln_atlas0_16: 8405845408835565409
+      First Weaver Cln_atlas0_160: -6730427075705588053
+      First Weaver Cln_atlas0_161: 6721835130220040355
+      First Weaver Cln_atlas0_162: 5253008055964441163
+      First Weaver Cln_atlas0_163: 179882117531228088
+      First Weaver Cln_atlas0_164: -714066056555266643
+      First Weaver Cln_atlas0_165: -1140618545087103296
+      First Weaver Cln_atlas0_166: 1198278988808171059
+      First Weaver Cln_atlas0_167: 4772677249895024670
+      First Weaver Cln_atlas0_168: -509980444249073561
+      First Weaver Cln_atlas0_169: 1518100589983053092
+      First Weaver Cln_atlas0_17: -6861307429800627203
+      First Weaver Cln_atlas0_170: 4499006482203722929
+      First Weaver Cln_atlas0_171: 7529939690337622447
+      First Weaver Cln_atlas0_172: 7373202851069855618
+      First Weaver Cln_atlas0_173: 17733721231560318
+      First Weaver Cln_atlas0_174: -5887489162141870040
+      First Weaver Cln_atlas0_175: -3183250804050664942
+      First Weaver Cln_atlas0_176: 9119031918288736306
+      First Weaver Cln_atlas0_18: -4010794664189693073
+      First Weaver Cln_atlas0_19: 1354819281881701057
+      First Weaver Cln_atlas0_2: 2260089532085598020
+      First Weaver Cln_atlas0_20: 5248520527346428098
+      First Weaver Cln_atlas0_21: -7374818592837767187
+      First Weaver Cln_atlas0_22: 2011371652335367414
+      First Weaver Cln_atlas0_23: 132430172534217276
+      First Weaver Cln_atlas0_24: 4645102226028068029
+      First Weaver Cln_atlas0_25: 880131470053450763
+      First Weaver Cln_atlas0_26: 1429755325912714228
+      First Weaver Cln_atlas0_27: 1064985635135587291
+      First Weaver Cln_atlas0_28: 5859353524337923924
+      First Weaver Cln_atlas0_29: 9158407433106750733
+      First Weaver Cln_atlas0_3: -1379465681653244060
+      First Weaver Cln_atlas0_30: -6308188594072120501
+      First Weaver Cln_atlas0_31: 411113936768892841
+      First Weaver Cln_atlas0_32: 590623187905655358
+      First Weaver Cln_atlas0_33: -9196695929821639925
+      First Weaver Cln_atlas0_34: 6934483728235009785
+      First Weaver Cln_atlas0_35: 702031936679162927
+      First Weaver Cln_atlas0_36: 4241037807130317698
+      First Weaver Cln_atlas0_37: 307192750787554071
+      First Weaver Cln_atlas0_38: 7744536059113368921
+      First Weaver Cln_atlas0_39: -1311687657162813942
+      First Weaver Cln_atlas0_4: 5036025061769429290
+      First Weaver Cln_atlas0_40: 1599471131454417955
+      First Weaver Cln_atlas0_41: -117899145128381608
+      First Weaver Cln_atlas0_42: -5497381294770780281
+      First Weaver Cln_atlas0_43: -393276101536773746
+      First Weaver Cln_atlas0_44: 6213529997761975878
+      First Weaver Cln_atlas0_45: 380432352108408365
+      First Weaver Cln_atlas0_46: -5196208276208273727
+      First Weaver Cln_atlas0_47: -65080030238757887
+      First Weaver Cln_atlas0_48: -967167502194534078
+      First Weaver Cln_atlas0_49: 5793135855340813297
+      First Weaver Cln_atlas0_5: -8587083185472480805
+      First Weaver Cln_atlas0_50: -5863558928650956500
+      First Weaver Cln_atlas0_51: 9169031361955313982
+      First Weaver Cln_atlas0_52: -6727217202627378002
+      First Weaver Cln_atlas0_53: 2464473992066798348
+      First Weaver Cln_atlas0_54: -9080546264468817385
+      First Weaver Cln_atlas0_55: 112939662216527378
+      First Weaver Cln_atlas0_56: 5946221961398897693
+      First Weaver Cln_atlas0_57: 4327230988085501208
+      First Weaver Cln_atlas0_58: -11245780853401680
+      First Weaver Cln_atlas0_59: 3890583068032212994
+      First Weaver Cln_atlas0_6: 8573374667661331858
+      First Weaver Cln_atlas0_60: -4022287273600767277
+      First Weaver Cln_atlas0_61: -5040443821390404845
+      First Weaver Cln_atlas0_62: -4384982134413035400
+      First Weaver Cln_atlas0_63: 4437548193010402125
+      First Weaver Cln_atlas0_64: 5294167134079979457
+      First Weaver Cln_atlas0_65: -8621283006024009418
+      First Weaver Cln_atlas0_66: -4559896525753902069
+      First Weaver Cln_atlas0_67: -7973301856191963361
+      First Weaver Cln_atlas0_68: 5806957411874163121
+      First Weaver Cln_atlas0_69: 9086263890825162578
+      First Weaver Cln_atlas0_7: 7250799635837223647
+      First Weaver Cln_atlas0_70: -9045982515555033478
+      First Weaver Cln_atlas0_71: -6680291009310485814
+      First Weaver Cln_atlas0_72: 5539728035835703566
+      First Weaver Cln_atlas0_73: -7086523254058404684
+      First Weaver Cln_atlas0_74: -7084614791382621317
+      First Weaver Cln_atlas0_75: 7110120202025641665
+      First Weaver Cln_atlas0_76: 8750266757355351745
+      First Weaver Cln_atlas0_77: -1950487256999531651
+      First Weaver Cln_atlas0_78: 6395667964323083416
+      First Weaver Cln_atlas0_79: 6048254932419905326
+      First Weaver Cln_atlas0_8: 5266786258571385341
+      First Weaver Cln_atlas0_80: 3394166779702269604
+      First Weaver Cln_atlas0_81: 5732321853719857644
+      First Weaver Cln_atlas0_82: -1158121825714600589
+      First Weaver Cln_atlas0_83: -6340233418977877844
+      First Weaver Cln_atlas0_84: -6006447490622670774
+      First Weaver Cln_atlas0_85: 7341904535695283730
+      First Weaver Cln_atlas0_86: -6860954521483158730
+      First Weaver Cln_atlas0_87: 6485052462274236407
+      First Weaver Cln_atlas0_88: 2453743637732040448
+      First Weaver Cln_atlas0_89: 1384857439622021084
+      First Weaver Cln_atlas0_9: 2719273603283993548
+      First Weaver Cln_atlas0_90: -8045999662326360481
+      First Weaver Cln_atlas0_91: 4985155597351475146
+      First Weaver Cln_atlas0_92: -5235633839891708170
+      First Weaver Cln_atlas0_93: -8904427728769692260
+      First Weaver Cln_atlas0_94: -6211347637230982512
+      First Weaver Cln_atlas0_95: 4198972249765952724
+      First Weaver Cln_atlas0_96: 4845042268034414951
+      First Weaver Cln_atlas0_97: 5738701990630486214
+      First Weaver Cln_atlas0_98: 3594333582178200476
+      First Weaver Cln_atlas0_99: -139191039275643666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

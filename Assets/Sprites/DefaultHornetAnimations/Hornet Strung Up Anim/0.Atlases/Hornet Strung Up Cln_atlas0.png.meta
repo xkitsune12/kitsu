@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: d37ee63266a99484bb09a1725b04ad09
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5590484845964568118
+    second: Hornet Strung Up Cln_atlas0_0
+  - first:
+      213: -2056459070663706729
+    second: Hornet Strung Up Cln_atlas0_1
+  - first:
+      213: -1841238949806982782
+    second: Hornet Strung Up Cln_atlas0_2
+  - first:
+      213: -7828108123953362392
+    second: Hornet Strung Up Cln_atlas0_3
+  - first:
+      213: 6779921938857123234
+    second: Hornet Strung Up Cln_atlas0_4
+  - first:
+      213: 4341831313248752856
+    second: Hornet Strung Up Cln_atlas0_5
+  - first:
+      213: -4751870794461164026
+    second: Hornet Strung Up Cln_atlas0_6
+  - first:
+      213: 5365307190222286296
+    second: Hornet Strung Up Cln_atlas0_7
+  - first:
+      213: 2840161264006245254
+    second: Hornet Strung Up Cln_atlas0_8
+  - first:
+      213: -8522737193000762061
+    second: Hornet Strung Up Cln_atlas0_9
+  - first:
+      213: -5875017906283925817
+    second: Hornet Strung Up Cln_atlas0_10
+  - first:
+      213: 7289050033195548199
+    second: Hornet Strung Up Cln_atlas0_11
+  - first:
+      213: -9070213775261509712
+    second: Hornet Strung Up Cln_atlas0_12
+  - first:
+      213: -152946665452275191
+    second: Hornet Strung Up Cln_atlas0_13
+  - first:
+      213: 956781487606186294
+    second: Hornet Strung Up Cln_atlas0_14
+  - first:
+      213: -1357409165132243187
+    second: Hornet Strung Up Cln_atlas0_15
+  - first:
+      213: -8264379907518134712
+    second: Hornet Strung Up Cln_atlas0_16
+  - first:
+      213: -5251822278165803909
+    second: Hornet Strung Up Cln_atlas0_17
+  - first:
+      213: -8719005057602832598
+    second: Hornet Strung Up Cln_atlas0_18
+  - first:
+      213: -5769234441088018482
+    second: Hornet Strung Up Cln_atlas0_19
+  - first:
+      213: 2340228537975842923
+    second: Hornet Strung Up Cln_atlas0_20
+  - first:
+      213: -3561940767404756645
+    second: Hornet Strung Up Cln_atlas0_21
+  - first:
+      213: 4370593091954541814
+    second: Hornet Strung Up Cln_atlas0_22
+  - first:
+      213: -195319429881330582
+    second: Hornet Strung Up Cln_atlas0_23
+  - first:
+      213: -1027618449169110926
+    second: Hornet Strung Up Cln_atlas0_24
+  - first:
+      213: 7563257608768263836
+    second: Hornet Strung Up Cln_atlas0_25
+  - first:
+      213: -5096991340819872009
+    second: Hornet Strung Up Cln_atlas0_26
+  - first:
+      213: -126351997687145608
+    second: Hornet Strung Up Cln_atlas0_27
+  - first:
+      213: 9064587924100841166
+    second: Hornet Strung Up Cln_atlas0_28
+  - first:
+      213: -2732764031567988141
+    second: Hornet Strung Up Cln_atlas0_29
+  - first:
+      213: -3863130132602489972
+    second: Hornet Strung Up Cln_atlas0_30
+  - first:
+      213: -4066526913685913249
+    second: Hornet Strung Up Cln_atlas0_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 713
+        width: 98
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6362ce50954659d40800000000000000
+      internalID: 5590484845964568118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 713
+        width: 77
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797b5fdee5df573e0800000000000000
+      internalID: -2056459070663706729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 873
+        width: 225
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28934223eea9276e0800000000000000
+      internalID: -1841238949806982782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 934
+        width: 227
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a0968e229fc5390800000000000000
+      internalID: -7828108123953362392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 924
+        width: 231
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2add472f41f171e50800000000000000
+      internalID: 6779921938857123234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 696
+        width: 137
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d41cdc4398414c30800000000000000
+      internalID: 4341831313248752856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 613
+        width: 99
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ec69d50b6fd0eb0800000000000000
+      internalID: -4751870794461164026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 671
+        width: 100
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd6c008676657a40800000000000000
+      internalID: 5365307190222286296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 847
+        width: 230
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68baaed2f974a6720800000000000000
+      internalID: 2840161264006245254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 771
+        width: 230
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3350e29ada729b980800000000000000
+      internalID: -8522737193000762061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 537
+        width: 180
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce23e6675eb77ea0800000000000000
+      internalID: -5875017906283925817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 699
+        width: 216
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e7baad268e72560800000000000000
+      internalID: 7289050033195548199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 528
+        width: 180
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7dea0a0a0202280800000000000000
+      internalID: -9070213775261509712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 609
+        width: 207
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90af22071df90edf0800000000000000
+      internalID: -152946665452275191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 180
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631cf6891bb274d00800000000000000
+      internalID: 956781487606186294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 520
+        width: 182
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fde616e83892de0800000000000000
+      internalID: -1357409165132243187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 349
+        width: 193
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846818bb2460f4d80800000000000000
+      internalID: -8264379907518134712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 348
+        width: 197
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cc17e9677cd17b0800000000000000
+      internalID: -5251822278165803909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 348
+        width: 82
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27bfba681fdff680800000000000000
+      internalID: -8719005057602832598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 399
+        width: 83
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7dff0b7df8fefa0800000000000000
+      internalID: -5769234441088018482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 427
+        width: 199
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68284bc4792a7020800000000000000
+      internalID: 2340228537975842923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 205
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b517bd77eb1719ec0800000000000000
+      internalID: -3561940767404756645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 179
+        width: 210
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f40abfb24777ac30800000000000000
+      internalID: 4370593091954541814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 293
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64013c63061a4df0800000000000000
+      internalID: -195319429881330582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 174
+        width: 210
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27823ac077a2db1f0800000000000000
+      internalID: -1027618449169110926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 171
+        width: 87
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96176b29b616f860800000000000000
+      internalID: 7563257608768263836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 223
+        width: 189
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6803b6169d349b0800000000000000
+      internalID: -5096991340819872009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 283
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b523d078b1f3ef0800000000000000
+      internalID: -126351997687145608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 208
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece7353d0b2ebcd70800000000000000
+      internalID: 9064587924100841166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 183
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35afc639795431ad0800000000000000
+      internalID: -2732764031567988141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 463
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83fe15bc97636ac0800000000000000
+      internalID: -3863130132602489972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet Strung Up Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 0
+        width: 378
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f518f20415bc097c0800000000000000
+      internalID: -4066526913685913249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hornet Strung Up Cln_atlas0_0: 5590484845964568118
+      Hornet Strung Up Cln_atlas0_1: -2056459070663706729
+      Hornet Strung Up Cln_atlas0_10: -5875017906283925817
+      Hornet Strung Up Cln_atlas0_11: 7289050033195548199
+      Hornet Strung Up Cln_atlas0_12: -9070213775261509712
+      Hornet Strung Up Cln_atlas0_13: -152946665452275191
+      Hornet Strung Up Cln_atlas0_14: 956781487606186294
+      Hornet Strung Up Cln_atlas0_15: -1357409165132243187
+      Hornet Strung Up Cln_atlas0_16: -8264379907518134712
+      Hornet Strung Up Cln_atlas0_17: -5251822278165803909
+      Hornet Strung Up Cln_atlas0_18: -8719005057602832598
+      Hornet Strung Up Cln_atlas0_19: -5769234441088018482
+      Hornet Strung Up Cln_atlas0_2: -1841238949806982782
+      Hornet Strung Up Cln_atlas0_20: 2340228537975842923
+      Hornet Strung Up Cln_atlas0_21: -3561940767404756645
+      Hornet Strung Up Cln_atlas0_22: 4370593091954541814
+      Hornet Strung Up Cln_atlas0_23: -195319429881330582
+      Hornet Strung Up Cln_atlas0_24: -1027618449169110926
+      Hornet Strung Up Cln_atlas0_25: 7563257608768263836
+      Hornet Strung Up Cln_atlas0_26: -5096991340819872009
+      Hornet Strung Up Cln_atlas0_27: -126351997687145608
+      Hornet Strung Up Cln_atlas0_28: 9064587924100841166
+      Hornet Strung Up Cln_atlas0_29: -2732764031567988141
+      Hornet Strung Up Cln_atlas0_3: -7828108123953362392
+      Hornet Strung Up Cln_atlas0_30: -3863130132602489972
+      Hornet Strung Up Cln_atlas0_31: -4066526913685913249
+      Hornet Strung Up Cln_atlas0_4: 6779921938857123234
+      Hornet Strung Up Cln_atlas0_5: 4341831313248752856
+      Hornet Strung Up Cln_atlas0_6: -4751870794461164026
+      Hornet Strung Up Cln_atlas0_7: 5365307190222286296
+      Hornet Strung Up Cln_atlas0_8: 2840161264006245254
+      Hornet Strung Up Cln_atlas0_9: -8522737193000762061
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

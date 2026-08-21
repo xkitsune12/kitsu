@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: d1e8772aa16c8ea499f10e188748f3c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8362561089051410542
+    second: Belltown House Cln_atlas0_0
+  - first:
+      213: -5052211567218956278
+    second: Belltown House Cln_atlas0_1
+  - first:
+      213: 2053684958608615727
+    second: Belltown House Cln_atlas0_2
+  - first:
+      213: 8879811667226163807
+    second: Belltown House Cln_atlas0_3
+  - first:
+      213: -8760593681652582258
+    second: Belltown House Cln_atlas0_4
+  - first:
+      213: 283996136166457718
+    second: Belltown House Cln_atlas0_5
+  - first:
+      213: -206251593605201006
+    second: Belltown House Cln_atlas0_6
+  - first:
+      213: -659195601503395849
+    second: Belltown House Cln_atlas0_7
+  - first:
+      213: 1993607973849258947
+    second: Belltown House Cln_atlas0_8
+  - first:
+      213: -88526582568521644
+    second: Belltown House Cln_atlas0_9
+  - first:
+      213: -7186125094306189813
+    second: Belltown House Cln_atlas0_10
+  - first:
+      213: 738556757123496846
+    second: Belltown House Cln_atlas0_11
+  - first:
+      213: 698567505668378122
+    second: Belltown House Cln_atlas0_12
+  - first:
+      213: 3883445897988977849
+    second: Belltown House Cln_atlas0_13
+  - first:
+      213: 8403529986891237341
+    second: Belltown House Cln_atlas0_14
+  - first:
+      213: 8524664699111225765
+    second: Belltown House Cln_atlas0_15
+  - first:
+      213: 8963825304696773315
+    second: Belltown House Cln_atlas0_16
+  - first:
+      213: -3375664209866580230
+    second: Belltown House Cln_atlas0_17
+  - first:
+      213: 1055016146660487822
+    second: Belltown House Cln_atlas0_18
+  - first:
+      213: 1671328295311917874
+    second: Belltown House Cln_atlas0_19
+  - first:
+      213: 6898469391539650901
+    second: Belltown House Cln_atlas0_20
+  - first:
+      213: -1003458991556816778
+    second: Belltown House Cln_atlas0_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 556
+        width: 87
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f369a0ff632fb80800000000000000
+      internalID: -8362561089051410542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 556
+        width: 82
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a086bcde850f2e9b0800000000000000
+      internalID: -5052211567218956278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 646
+        width: 79
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29ed66c697208c10800000000000000
+      internalID: 2053684958608615727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 441
+        width: 113
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a72610aad6b3b70800000000000000
+      internalID: 8879811667226163807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 452
+        width: 79
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88f09f467e1c6680800000000000000
+      internalID: -8760593681652582258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 447
+        width: 81
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67109cd2bf4f0f300800000000000000
+      internalID: 283996136166457718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 445
+        width: 198
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293cdc4b44f332df0800000000000000
+      internalID: -206251593605201006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 334
+        width: 206
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffd3eec7111ad6f0800000000000000
+      internalID: -659195601503395849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 226
+        width: 89
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbdbaeb3e7baab10800000000000000
+      internalID: 1993607973849258947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 408
+        width: 214
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450f2dcca8d75cef0800000000000000
+      internalID: -88526582568521644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 188
+        width: 301
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0eeb5aec41c54c90800000000000000
+      internalID: -7186125094306189813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 232
+        width: 81
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b7fc22571ef3a00800000000000000
+      internalID: 738556757123496846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 204
+        width: 213
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e8efaf17fc1b900800000000000000
+      internalID: 698567505668378122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 210
+        width: 109
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4b4160875c4e530800000000000000
+      internalID: 3883445897988977849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 19
+        width: 216
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7ceffcff55f9470800000000000000
+      internalID: 8403529986891237341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 191
+        width: 142
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a936d3d061bd4670800000000000000
+      internalID: 8524664699111225765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 0
+        width: 167
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cadb1b4f97e56c70800000000000000
+      internalID: 8963825304696773315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 218
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe17e1494b3721d0800000000000000
+      internalID: -3375664209866580230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82fffd789b24ae00800000000000000
+      internalID: 1055016146660487822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 0
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2334021ca30c13710800000000000000
+      internalID: 1671328295311917874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 0
+        width: 213
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55140a8ac594cbf50800000000000000
+      internalID: 6898469391539650901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Belltown House Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 0
+        width: 212
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670959d1d5ff212f0800000000000000
+      internalID: -1003458991556816778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Belltown House Cln_atlas0_0: -8362561089051410542
+      Belltown House Cln_atlas0_1: -5052211567218956278
+      Belltown House Cln_atlas0_10: -7186125094306189813
+      Belltown House Cln_atlas0_11: 738556757123496846
+      Belltown House Cln_atlas0_12: 698567505668378122
+      Belltown House Cln_atlas0_13: 3883445897988977849
+      Belltown House Cln_atlas0_14: 8403529986891237341
+      Belltown House Cln_atlas0_15: 8524664699111225765
+      Belltown House Cln_atlas0_16: 8963825304696773315
+      Belltown House Cln_atlas0_17: -3375664209866580230
+      Belltown House Cln_atlas0_18: 1055016146660487822
+      Belltown House Cln_atlas0_19: 1671328295311917874
+      Belltown House Cln_atlas0_2: 2053684958608615727
+      Belltown House Cln_atlas0_20: 6898469391539650901
+      Belltown House Cln_atlas0_21: -1003458991556816778
+      Belltown House Cln_atlas0_3: 8879811667226163807
+      Belltown House Cln_atlas0_4: -8760593681652582258
+      Belltown House Cln_atlas0_5: 283996136166457718
+      Belltown House Cln_atlas0_6: -206251593605201006
+      Belltown House Cln_atlas0_7: -659195601503395849
+      Belltown House Cln_atlas0_8: 1993607973849258947
+      Belltown House Cln_atlas0_9: -88526582568521644
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

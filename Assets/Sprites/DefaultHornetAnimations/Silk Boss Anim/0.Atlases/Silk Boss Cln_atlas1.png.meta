@@ -1,0 +1,3679 @@
+fileFormatVersion: 2
+guid: e611713c91daa2d45b2e229eccfa64b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3086624754233223406
+    second: Silk Boss Cln_atlas1_0
+  - first:
+      213: 3643649243156195858
+    second: Silk Boss Cln_atlas1_1
+  - first:
+      213: -8449419077919998730
+    second: Silk Boss Cln_atlas1_2
+  - first:
+      213: 7142738141839744077
+    second: Silk Boss Cln_atlas1_3
+  - first:
+      213: 661203624483273621
+    second: Silk Boss Cln_atlas1_4
+  - first:
+      213: -4202564437205162056
+    second: Silk Boss Cln_atlas1_5
+  - first:
+      213: 8041329704465670208
+    second: Silk Boss Cln_atlas1_6
+  - first:
+      213: 6491363085139309678
+    second: Silk Boss Cln_atlas1_7
+  - first:
+      213: -5393369752655854502
+    second: Silk Boss Cln_atlas1_8
+  - first:
+      213: -5853555838076745039
+    second: Silk Boss Cln_atlas1_9
+  - first:
+      213: -8997431267672229724
+    second: Silk Boss Cln_atlas1_10
+  - first:
+      213: 1065303878451727489
+    second: Silk Boss Cln_atlas1_11
+  - first:
+      213: 8597221496697430298
+    second: Silk Boss Cln_atlas1_12
+  - first:
+      213: 3430829946536914721
+    second: Silk Boss Cln_atlas1_13
+  - first:
+      213: -2795083453946797876
+    second: Silk Boss Cln_atlas1_14
+  - first:
+      213: 2115562657847192668
+    second: Silk Boss Cln_atlas1_15
+  - first:
+      213: -7901180646068536925
+    second: Silk Boss Cln_atlas1_16
+  - first:
+      213: 2301750268147688955
+    second: Silk Boss Cln_atlas1_17
+  - first:
+      213: 3100445058466086971
+    second: Silk Boss Cln_atlas1_18
+  - first:
+      213: -4365166532182078829
+    second: Silk Boss Cln_atlas1_19
+  - first:
+      213: 2844037897047314026
+    second: Silk Boss Cln_atlas1_20
+  - first:
+      213: -3667218592855521551
+    second: Silk Boss Cln_atlas1_21
+  - first:
+      213: 8596630166174203076
+    second: Silk Boss Cln_atlas1_22
+  - first:
+      213: -5254879712542451428
+    second: Silk Boss Cln_atlas1_23
+  - first:
+      213: -316119941132300279
+    second: Silk Boss Cln_atlas1_24
+  - first:
+      213: -5335459718526148620
+    second: Silk Boss Cln_atlas1_25
+  - first:
+      213: 1771645425807111877
+    second: Silk Boss Cln_atlas1_26
+  - first:
+      213: 4390955014038775576
+    second: Silk Boss Cln_atlas1_27
+  - first:
+      213: -3755797235393670023
+    second: Silk Boss Cln_atlas1_28
+  - first:
+      213: 6793340042661337162
+    second: Silk Boss Cln_atlas1_29
+  - first:
+      213: -7852861577775334619
+    second: Silk Boss Cln_atlas1_30
+  - first:
+      213: -652949923028900815
+    second: Silk Boss Cln_atlas1_31
+  - first:
+      213: 3158683539171369277
+    second: Silk Boss Cln_atlas1_32
+  - first:
+      213: 5276361864147540414
+    second: Silk Boss Cln_atlas1_33
+  - first:
+      213: 3268735810451335338
+    second: Silk Boss Cln_atlas1_34
+  - first:
+      213: 3176005123534808956
+    second: Silk Boss Cln_atlas1_35
+  - first:
+      213: -1698948655915546054
+    second: Silk Boss Cln_atlas1_36
+  - first:
+      213: -2358022924756338314
+    second: Silk Boss Cln_atlas1_37
+  - first:
+      213: -5208934804387944980
+    second: Silk Boss Cln_atlas1_38
+  - first:
+      213: -1476473407480376247
+    second: Silk Boss Cln_atlas1_39
+  - first:
+      213: -7257524374740563927
+    second: Silk Boss Cln_atlas1_40
+  - first:
+      213: 2738922317109966789
+    second: Silk Boss Cln_atlas1_41
+  - first:
+      213: -2115458812542651111
+    second: Silk Boss Cln_atlas1_42
+  - first:
+      213: -8066541958616591445
+    second: Silk Boss Cln_atlas1_43
+  - first:
+      213: -7754239277126379956
+    second: Silk Boss Cln_atlas1_44
+  - first:
+      213: 658303362980315098
+    second: Silk Boss Cln_atlas1_45
+  - first:
+      213: 457026108802531579
+    second: Silk Boss Cln_atlas1_46
+  - first:
+      213: 665118499799473017
+    second: Silk Boss Cln_atlas1_47
+  - first:
+      213: 8018842098140562126
+    second: Silk Boss Cln_atlas1_48
+  - first:
+      213: 9143272186267028279
+    second: Silk Boss Cln_atlas1_49
+  - first:
+      213: 7396060082047963361
+    second: Silk Boss Cln_atlas1_50
+  - first:
+      213: 5234368214295705692
+    second: Silk Boss Cln_atlas1_51
+  - first:
+      213: -4409479549197648818
+    second: Silk Boss Cln_atlas1_52
+  - first:
+      213: -2640895333253106136
+    second: Silk Boss Cln_atlas1_53
+  - first:
+      213: -5433708968908380573
+    second: Silk Boss Cln_atlas1_54
+  - first:
+      213: -1963419597927642612
+    second: Silk Boss Cln_atlas1_55
+  - first:
+      213: 4572040547184865479
+    second: Silk Boss Cln_atlas1_56
+  - first:
+      213: 6878075996326064051
+    second: Silk Boss Cln_atlas1_57
+  - first:
+      213: -2031521980730926599
+    second: Silk Boss Cln_atlas1_58
+  - first:
+      213: 5674556820810121062
+    second: Silk Boss Cln_atlas1_59
+  - first:
+      213: -4125315476881017495
+    second: Silk Boss Cln_atlas1_60
+  - first:
+      213: 2347131876211620979
+    second: Silk Boss Cln_atlas1_61
+  - first:
+      213: -2961206132646421625
+    second: Silk Boss Cln_atlas1_62
+  - first:
+      213: 2722825923231308555
+    second: Silk Boss Cln_atlas1_63
+  - first:
+      213: 7744359904869286191
+    second: Silk Boss Cln_atlas1_64
+  - first:
+      213: 455149838982492160
+    second: Silk Boss Cln_atlas1_65
+  - first:
+      213: -83089435234677520
+    second: Silk Boss Cln_atlas1_66
+  - first:
+      213: 3334755660157717126
+    second: Silk Boss Cln_atlas1_67
+  - first:
+      213: 1195456101584401066
+    second: Silk Boss Cln_atlas1_68
+  - first:
+      213: 9221521223526333956
+    second: Silk Boss Cln_atlas1_69
+  - first:
+      213: -2654230863965930355
+    second: Silk Boss Cln_atlas1_70
+  - first:
+      213: 1940044594355178309
+    second: Silk Boss Cln_atlas1_71
+  - first:
+      213: -4272015504184325055
+    second: Silk Boss Cln_atlas1_72
+  - first:
+      213: 4294833169640012412
+    second: Silk Boss Cln_atlas1_73
+  - first:
+      213: -8267018075886500296
+    second: Silk Boss Cln_atlas1_74
+  - first:
+      213: 3067389992800521058
+    second: Silk Boss Cln_atlas1_75
+  - first:
+      213: 6696154157632354910
+    second: Silk Boss Cln_atlas1_76
+  - first:
+      213: -849070608287278062
+    second: Silk Boss Cln_atlas1_77
+  - first:
+      213: -6893446628253535159
+    second: Silk Boss Cln_atlas1_78
+  - first:
+      213: 2185846465702894299
+    second: Silk Boss Cln_atlas1_79
+  - first:
+      213: -4279935747155545144
+    second: Silk Boss Cln_atlas1_80
+  - first:
+      213: -4447287196782268120
+    second: Silk Boss Cln_atlas1_81
+  - first:
+      213: -5579606372302053009
+    second: Silk Boss Cln_atlas1_82
+  - first:
+      213: -8987698798420903094
+    second: Silk Boss Cln_atlas1_83
+  - first:
+      213: -6191508143249286456
+    second: Silk Boss Cln_atlas1_84
+  - first:
+      213: 2755586198381730680
+    second: Silk Boss Cln_atlas1_85
+  - first:
+      213: 7595805125159653618
+    second: Silk Boss Cln_atlas1_86
+  - first:
+      213: 77973508228494604
+    second: Silk Boss Cln_atlas1_87
+  - first:
+      213: -5056094547530984384
+    second: Silk Boss Cln_atlas1_88
+  - first:
+      213: -7699216896393522397
+    second: Silk Boss Cln_atlas1_89
+  - first:
+      213: 3041542966327157915
+    second: Silk Boss Cln_atlas1_90
+  - first:
+      213: -1294897245646910722
+    second: Silk Boss Cln_atlas1_91
+  - first:
+      213: -7006050814865831306
+    second: Silk Boss Cln_atlas1_92
+  - first:
+      213: -8662950357135067034
+    second: Silk Boss Cln_atlas1_93
+  - first:
+      213: -6688367166028726653
+    second: Silk Boss Cln_atlas1_94
+  - first:
+      213: -748678974579146839
+    second: Silk Boss Cln_atlas1_95
+  - first:
+      213: 5826080810770135924
+    second: Silk Boss Cln_atlas1_96
+  - first:
+      213: -8005178029732264141
+    second: Silk Boss Cln_atlas1_97
+  - first:
+      213: -3568365623270380524
+    second: Silk Boss Cln_atlas1_98
+  - first:
+      213: -2156964310413786828
+    second: Silk Boss Cln_atlas1_99
+  - first:
+      213: 1513355182651047813
+    second: Silk Boss Cln_atlas1_100
+  - first:
+      213: -4468360686931206223
+    second: Silk Boss Cln_atlas1_101
+  - first:
+      213: -4277931886141918233
+    second: Silk Boss Cln_atlas1_102
+  - first:
+      213: 12481181498003590
+    second: Silk Boss Cln_atlas1_103
+  - first:
+      213: -3059656425508856483
+    second: Silk Boss Cln_atlas1_104
+  - first:
+      213: -3361833549024644143
+    second: Silk Boss Cln_atlas1_105
+  - first:
+      213: 2235047829440523155
+    second: Silk Boss Cln_atlas1_106
+  - first:
+      213: 7730755329688985195
+    second: Silk Boss Cln_atlas1_107
+  - first:
+      213: 1623889380458923362
+    second: Silk Boss Cln_atlas1_108
+  - first:
+      213: -1696254938849908538
+    second: Silk Boss Cln_atlas1_109
+  - first:
+      213: 3684278754920084425
+    second: Silk Boss Cln_atlas1_110
+  - first:
+      213: -5540156386896555345
+    second: Silk Boss Cln_atlas1_111
+  - first:
+      213: 7040361280904328937
+    second: Silk Boss Cln_atlas1_112
+  - first:
+      213: -1926332242376480516
+    second: Silk Boss Cln_atlas1_113
+  - first:
+      213: -7784185998090934637
+    second: Silk Boss Cln_atlas1_114
+  - first:
+      213: -6546350484049783047
+    second: Silk Boss Cln_atlas1_115
+  - first:
+      213: -62851967860006743
+    second: Silk Boss Cln_atlas1_116
+  - first:
+      213: 1352970271400050002
+    second: Silk Boss Cln_atlas1_117
+  - first:
+      213: 4243128625680725971
+    second: Silk Boss Cln_atlas1_118
+  - first:
+      213: 6008813221580805918
+    second: Silk Boss Cln_atlas1_119
+  - first:
+      213: -8518397341506641535
+    second: Silk Boss Cln_atlas1_120
+  - first:
+      213: -1113094479304607991
+    second: Silk Boss Cln_atlas1_121
+  - first:
+      213: -2619933644814593548
+    second: Silk Boss Cln_atlas1_122
+  - first:
+      213: -1543239427513645993
+    second: Silk Boss Cln_atlas1_123
+  - first:
+      213: -6790590313210406980
+    second: Silk Boss Cln_atlas1_124
+  - first:
+      213: 5865736515286563390
+    second: Silk Boss Cln_atlas1_125
+  - first:
+      213: -1803965654140684839
+    second: Silk Boss Cln_atlas1_126
+  - first:
+      213: -5499095987652930739
+    second: Silk Boss Cln_atlas1_127
+  - first:
+      213: 4122407608850289696
+    second: Silk Boss Cln_atlas1_128
+  - first:
+      213: 4353891172602588273
+    second: Silk Boss Cln_atlas1_129
+  - first:
+      213: 7375467828279715540
+    second: Silk Boss Cln_atlas1_130
+  - first:
+      213: -5133373340444552066
+    second: Silk Boss Cln_atlas1_131
+  - first:
+      213: 1877395968524886642
+    second: Silk Boss Cln_atlas1_132
+  - first:
+      213: 3262490444022634003
+    second: Silk Boss Cln_atlas1_133
+  - first:
+      213: 1813325684310700766
+    second: Silk Boss Cln_atlas1_134
+  - first:
+      213: 4572989577630488533
+    second: Silk Boss Cln_atlas1_135
+  - first:
+      213: 5890114205715336538
+    second: Silk Boss Cln_atlas1_136
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3638
+        width: 806
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2175001c32b1a25d0800000000000000
+      internalID: -3086624754233223406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_1
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 3637
+        width: 446
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a22788ea7d09230800000000000000
+      internalID: 3643649243156195858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_2
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 3638
+        width: 741
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc7b269d12adba80800000000000000
+      internalID: -8449419077919998730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_3
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 3639
+        width: 435
+        height: 457
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cddf30f7a102360800000000000000
+      internalID: 7142738141839744077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_4
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 3928
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59bb68971311d2900800000000000000
+      internalID: 661203624483273621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_5
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 3634
+        width: 725
+        height: 462
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b762b619ed7da5c0800000000000000
+      internalID: -4202564437205162056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_6
+      rect:
+        serializedVersion: 2
+        x: 3190
+        y: 3628
+        width: 550
+        height: 467
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040297ce2ca889f60800000000000000
+      internalID: 8041329704465670208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_7
+      rect:
+        serializedVersion: 2
+        x: 3730
+        y: 3878
+        width: 205
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64ffcd4554f51a50800000000000000
+      internalID: 6491363085139309678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_8
+      rect:
+        serializedVersion: 2
+        x: 3927
+        y: 3881
+        width: 163
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a548c9609c6e625b0800000000000000
+      internalID: -5393369752655854502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_9
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 3903
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba858e8afdf3cea0800000000000000
+      internalID: -5853555838076745039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_10
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 3875
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a87767bee3b22380800000000000000
+      internalID: -8997431267672229724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_11
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 3867
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c06f4bb38b8ce00800000000000000
+      internalID: 1065303878451727489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_12
+      rect:
+        serializedVersion: 2
+        x: 3741
+        y: 3869
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11a006b6677f4770800000000000000
+      internalID: 8597221496697430298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_13
+      rect:
+        serializedVersion: 2
+        x: 3750
+        y: 3779
+        width: 338
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fea18b8a1cc9f20800000000000000
+      internalID: 3430829946536914721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_14
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 3866
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0ede9586ed539d0800000000000000
+      internalID: -2795083453946797876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_15
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 3859
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c2011570dfb5d10800000000000000
+      internalID: 2115562657847192668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_16
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 3863
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9b4ec801e595290800000000000000
+      internalID: -7901180646068536925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_17
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 3842
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf56a967ca571ff10800000000000000
+      internalID: 2301750268147688955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_18
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 3802
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b308c739a5ef60b20800000000000000
+      internalID: 3100445058466086971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_19
+      rect:
+        serializedVersion: 2
+        x: 3741
+        y: 3820
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a0dd7aa20db63c0800000000000000
+      internalID: -4365166532182078829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_20
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 3771
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e0145266d087720800000000000000
+      internalID: 2844037897047314026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_21
+      rect:
+        serializedVersion: 2
+        x: 3730
+        y: 3775
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6832b9e1c6b1dc0800000000000000
+      internalID: -3667218592855521551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_22
+      rect:
+        serializedVersion: 2
+        x: 3741
+        y: 3774
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc7838d69d5d4770800000000000000
+      internalID: 8596630166174203076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_23
+      rect:
+        serializedVersion: 2
+        x: 3750
+        y: 3627
+        width: 340
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1910843ebae217b0800000000000000
+      internalID: -5254879712542451428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_24
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 3734
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9005462a69aec9bf0800000000000000
+      internalID: -316119941132300279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_25
+      rect:
+        serializedVersion: 2
+        x: 3740
+        y: 3711
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffd7db87a3a4f5b0800000000000000
+      internalID: -5335459718526148620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_26
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 3694
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6bd21d026269810800000000000000
+      internalID: 1771645425807111877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_27
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 3667
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817608c225ecfec30800000000000000
+      internalID: 4390955014038775576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_28
+      rect:
+        serializedVersion: 2
+        x: 3741
+        y: 3649
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97457ff305ab0ebc0800000000000000
+      internalID: -3755797235393670023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_29
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 3629
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a481441b6cac64e50800000000000000
+      internalID: 6793340042661337162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_30
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 3592
+        width: 342
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b33625008050390800000000000000
+      internalID: -7852861577775334619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_31
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 3183
+        width: 742
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1346eb5218140f6f0800000000000000
+      internalID: -652949923028900815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_32
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 3634
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31ee2681f5e5db20800000000000000
+      internalID: 3158683539171369277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_33
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 3203
+        width: 749
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb99eeaf827693940800000000000000
+      internalID: 5276361864147540414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_34
+      rect:
+        serializedVersion: 2
+        x: 2273
+        y: 3138
+        width: 579
+        height: 502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8ec8ea6e1ec5d20800000000000000
+      internalID: 3268735810451335338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_35
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2746
+        width: 388
+        height: 884
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77ec1925df631c20800000000000000
+      internalID: 3176005123534808956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_36
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 2721
+        width: 418
+        height: 873
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ac688e23f1c68e0800000000000000
+      internalID: -1698948655915546054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_37
+      rect:
+        serializedVersion: 2
+        x: 2850
+        y: 3134
+        width: 472
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679bbada4ae964fd0800000000000000
+      internalID: -2358022924756338314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_38
+      rect:
+        serializedVersion: 2
+        x: 3324
+        y: 3544
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5a94eb46526b7b0800000000000000
+      internalID: -5208934804387944980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_39
+      rect:
+        serializedVersion: 2
+        x: 3327
+        y: 3134
+        width: 671
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94452d23243828be0800000000000000
+      internalID: -1476473407480376247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_40
+      rect:
+        serializedVersion: 2
+        x: 2162
+        y: 3207
+        width: 113
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92889de7808184b90800000000000000
+      internalID: -7257524374740563927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_41
+      rect:
+        serializedVersion: 2
+        x: 3318
+        y: 3344
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7bab2065b920620800000000000000
+      internalID: 2738922317109966789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_42
+      rect:
+        serializedVersion: 2
+        x: 3319
+        y: 3354
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915fc6d0b6164a2e0800000000000000
+      internalID: -2115458812542651111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_43
+      rect:
+        serializedVersion: 2
+        x: 3313
+        y: 3325
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3dfd6b3d2ed0090800000000000000
+      internalID: -8066541958616591445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3271
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46108f0678636490800000000000000
+      internalID: -7754239277126379956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_45
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 2643
+        width: 583
+        height: 562
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adff2e8bb63c22900800000000000000
+      internalID: 658303362980315098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_46
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 2839
+        width: 174
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0014413dea75600800000000000000
+      internalID: 457026108802531579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_47
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 3027
+        width: 166
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b961a60c9fa3900800000000000000
+      internalID: 665118499799473017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_48
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 3017
+        width: 119
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2cd911766a84f60800000000000000
+      internalID: 8018842098140562126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_49
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 3202
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bc72b3c9d63ee70800000000000000
+      internalID: 9143272186267028279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_50
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 2893
+        width: 187
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e05ae7657514a660800000000000000
+      internalID: 7396060082047963361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_51
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 2897
+        width: 135
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58f0b4782634a840800000000000000
+      internalID: 5234368214295705692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_52
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 2818
+        width: 187
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c79b166b16ec2c0800000000000000
+      internalID: -4409479549197648818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_53
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 2822
+        width: 146
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826367cbfa7a95bd0800000000000000
+      internalID: -2640895333253106136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_54
+      rect:
+        serializedVersion: 2
+        x: 2159
+        y: 2818
+        width: 116
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366ac575b769794b0800000000000000
+      internalID: -5433708968908380573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_55
+      rect:
+        serializedVersion: 2
+        x: 2191
+        y: 3012
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a8b70474880c4e0800000000000000
+      internalID: -1963419597927642612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_56
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 2387
+        width: 472
+        height: 753
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0f2a967a6237f30800000000000000
+      internalID: 4572040547184865479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_57
+      rect:
+        serializedVersion: 2
+        x: 2737
+        y: 2655
+        width: 725
+        height: 481
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfe7235da5d37f50800000000000000
+      internalID: 6878075996326064051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_58
+      rect:
+        serializedVersion: 2
+        x: 3460
+        y: 2645
+        width: 547
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f99221a5859ec3e0800000000000000
+      internalID: -2031521980730926599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_59
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 2721
+        width: 264
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f382a0d5310ce40800000000000000
+      internalID: 5674556820810121062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_60
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 2829
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965f51e3e6fefb6c0800000000000000
+      internalID: -4125315476881017495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_61
+      rect:
+        serializedVersion: 2
+        x: 4005
+        y: 2664
+        width: 50
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cf69a7100b29020800000000000000
+      internalID: 2347131876211620979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1834
+        width: 329
+        height: 911
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bd6e426bea7e6d0800000000000000
+      internalID: -2961206132646421625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_63
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1832
+        width: 423
+        height: 891
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b5d6340cb69c520800000000000000
+      internalID: 2722825923231308555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_64
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 2699
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2103865d4e797b60800000000000000
+      internalID: 7744359904869286191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_65
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 2662
+        width: 354
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000b028fd54015600800000000000000
+      internalID: 455149838982492160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_66
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 2285
+        width: 605
+        height: 543
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fccf30599ec8def0800000000000000
+      internalID: -83089435234677520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_67
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1828
+        width: 672
+        height: 834
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a8c68ca9e674e20800000000000000
+      internalID: 3334755660157717126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_68
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 2506
+        width: 162
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2f2879dfc179010800000000000000
+      internalID: 1195456101584401066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_69
+      rect:
+        serializedVersion: 2
+        x: 2737
+        y: 2231
+        width: 580
+        height: 426
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e3301f1bc69ff70800000000000000
+      internalID: 9221521223526333956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_70
+      rect:
+        serializedVersion: 2
+        x: 4045
+        y: 2657
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8cbe6987174a2bd0800000000000000
+      internalID: -2654230863965930355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_71
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 2604
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b05fe974c6cea10800000000000000
+      internalID: 1940044594355178309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_72
+      rect:
+        serializedVersion: 2
+        x: 3315
+        y: 2237
+        width: 54
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cc1267880c6b4c0800000000000000
+      internalID: -4272015504184325055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_73
+      rect:
+        serializedVersion: 2
+        x: 3367
+        y: 2219
+        width: 728
+        height: 435
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a35f543005a9b30800000000000000
+      internalID: 4294833169640012412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_74
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 2458
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8364d0b4cd6a54d80800000000000000
+      internalID: -8267018075886500296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_75
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 2456
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b867c52fe819a20800000000000000
+      internalID: 3067389992800521058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_76
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 2463
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a7ee68ab48dec50800000000000000
+      internalID: 6696154157632354910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_77
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 1827
+        width: 262
+        height: 681
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cdfc3c7ce7734f0800000000000000
+      internalID: -849070608287278062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_78
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 1842
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94475dc80de8550a0800000000000000
+      internalID: -6893446628253535159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_79
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 1755
+        width: 583
+        height: 532
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda93c987cfa55e10800000000000000
+      internalID: 2185846465702894299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_80
+      rect:
+        serializedVersion: 2
+        x: 2261
+        y: 1658
+        width: 478
+        height: 731
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c33c413d1d9a94c0800000000000000
+      internalID: -4279935747155545144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_81
+      rect:
+        serializedVersion: 2
+        x: 2737
+        y: 1797
+        width: 580
+        height: 436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82176a57bdf0842c0800000000000000
+      internalID: -4447287196782268120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_82
+      rect:
+        serializedVersion: 2
+        x: 3320
+        y: 1777
+        width: 757
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f612e6001914192b0800000000000000
+      internalID: -5579606372302053009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 923
+        width: 325
+        height: 913
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bbaebcf87454380800000000000000
+      internalID: -8987698798420903094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_84
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 923
+        width: 339
+        height: 910
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca10b1d528531aa0800000000000000
+      internalID: -6191508143249286456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_85
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 1762
+        width: 701
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b13863c0fcd3620800000000000000
+      internalID: 2755586198381730680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_86
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 1822
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f09b3c5488b96960800000000000000
+      internalID: 7595805125159653618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_87
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1819
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05b9db1e74051100800000000000000
+      internalID: 77973508228494604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_88
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 1819
+        width: 38
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04450af1cc425d9b0800000000000000
+      internalID: -5056094547530984384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_89
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1821
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32357c16603e62590800000000000000
+      internalID: -7699216896393522397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_90
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1820
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94a40d863bb53a20800000000000000
+      internalID: 3041542966327157915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_91
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1761
+        width: 336
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa8594d0d9970ee0800000000000000
+      internalID: -1294897245646910722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_92
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 1384
+        width: 584
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a069d47e185ce90800000000000000
+      internalID: -7006050814865831306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_93
+      rect:
+        serializedVersion: 2
+        x: 3335
+        y: 1323
+        width: 761
+        height: 456
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668fe186c8407c780800000000000000
+      internalID: -8662950357135067034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_94
+      rect:
+        serializedVersion: 2
+        x: 3919
+        y: 1775
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38eb87dbf752e23a0800000000000000
+      internalID: -6688367166028726653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_95
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 903
+        width: 537
+        height: 862
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aff76570782c95f0800000000000000
+      internalID: -748678974579146839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_96
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 1724
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b7ca621a56ad050800000000000000
+      internalID: 5826080810770135924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_97
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1693
+        width: 339
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3370c06cef4e7e090800000000000000
+      internalID: -8005178029732264141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_98
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 1691
+        width: 739
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ce0442f5e9a7ec0800000000000000
+      internalID: -3568365623270380524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_99
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1683
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4314794436ce012e0800000000000000
+      internalID: -2156964310413786828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_100
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 898
+        width: 518
+        height: 807
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f79e04584800510800000000000000
+      internalID: 1513355182651047813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_101
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 1679
+        width: 6
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf152f21a13df1c0800000000000000
+      internalID: -4468360686931206223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_102
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 901
+        width: 512
+        height: 788
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3b1317d9bb1a4c0800000000000000
+      internalID: -4277931886141918233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_103
+      rect:
+        serializedVersion: 2
+        x: 2216
+        y: 1687
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680d09581975c2000800000000000000
+      internalID: 12481181498003590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_104
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 869
+        width: 509
+        height: 783
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d9dc611bae985d0800000000000000
+      internalID: -3059656425508856483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_105
+      rect:
+        serializedVersion: 2
+        x: 2727
+        y: 1651
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3356ce23e5851d0800000000000000
+      internalID: -3361833549024644143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_106
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1503
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b6fc9b82c740f10800000000000000
+      internalID: 2235047829440523155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_107
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 846
+        width: 596
+        height: 540
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ed1975309294b60800000000000000
+      internalID: 7730755329688985195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_108
+      rect:
+        serializedVersion: 2
+        x: 3107
+        y: 1383
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26588cca9c6398610800000000000000
+      internalID: 1623889380458923362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_109
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 1302
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c86959ce11b578e0800000000000000
+      internalID: -1696254938849908538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_110
+      rect:
+        serializedVersion: 2
+        x: 3332
+        y: 859
+        width: 764
+        height: 466
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3b788e100312330800000000000000
+      internalID: 3684278754920084425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_111
+      rect:
+        serializedVersion: 2
+        x: 3324
+        y: 1283
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa25bee7e196d13b0800000000000000
+      internalID: -5540156386896555345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_112
+      rect:
+        serializedVersion: 2
+        x: 3323
+        y: 1275
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e677b6984364b160800000000000000
+      internalID: 7040361280904328937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_113
+      rect:
+        serializedVersion: 2
+        x: 3316
+        y: 1237
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8a4cd180b4445e0800000000000000
+      internalID: -1926332242376480516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_114
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 365
+        height: 925
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396683eb31409f390800000000000000
+      internalID: -7784185998090934637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_115
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 0
+        width: 336
+        height: 905
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f691073be0b625a0800000000000000
+      internalID: -6546350484049783047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_116
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 807
+        width: 1243
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0254ed774b02ff0800000000000000
+      internalID: -62851967860006743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_117
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 853
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25db6722b47b6c210800000000000000
+      internalID: 1352970271400050002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_118
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 799
+        width: 345
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7bdf5010f92ea30800000000000000
+      internalID: 4243128625680725971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_119
+      rect:
+        serializedVersion: 2
+        x: 2306
+        y: 781
+        width: 338
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e179ef9f9c7936350800000000000000
+      internalID: 6008813221580805918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_120
+      rect:
+        serializedVersion: 2
+        x: 3195
+        y: 843
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1816dd310c298c980800000000000000
+      internalID: -8518397341506641535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_121
+      rect:
+        serializedVersion: 2
+        x: 3341
+        y: 435
+        width: 755
+        height: 426
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907b99fe77e7d80f0800000000000000
+      internalID: -1113094479304607991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_122
+      rect:
+        serializedVersion: 2
+        x: 2296
+        y: 844
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f15bb52b3024abd0800000000000000
+      internalID: -2619933644814593548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_123
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 779
+        width: 701
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7540ca7caef459ae0800000000000000
+      internalID: -1543239427513645993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_124
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 0
+        width: 411
+        height: 816
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb792e5961af2c1a0800000000000000
+      internalID: -6790590313210406980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_125
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 0
+        width: 442
+        height: 809
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a71bb5848476150800000000000000
+      internalID: 5865736515286563390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_126
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 0
+        width: 493
+        height: 801
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d570fd9bc607f6e0800000000000000
+      internalID: -1803965654140684839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_127
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 2
+        width: 513
+        height: 780
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43db2ea5594fa3b0800000000000000
+      internalID: -5499095987652930739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_128
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 0
+        width: 510
+        height: 782
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02493e8f0ebb53930800000000000000
+      internalID: 4122407608850289696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_129
+      rect:
+        serializedVersion: 2
+        x: 3092
+        y: 779
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17cafad14f02c6c30800000000000000
+      internalID: 4353891172602588273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_130
+      rect:
+        serializedVersion: 2
+        x: 3104
+        y: 429
+        width: 51
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d62fe4b9ecea5660800000000000000
+      internalID: 7375467828279715540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_131
+      rect:
+        serializedVersion: 2
+        x: 3104
+        y: 226
+        width: 238
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e749757052892c8b0800000000000000
+      internalID: -5133373340444552066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_132
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 616
+        width: 134
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2722daebfa9dd0a10800000000000000
+      internalID: 1877395968524886642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_133
+      rect:
+        serializedVersion: 2
+        x: 3104
+        y: 115
+        width: 209
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316531ff5c1b64d20800000000000000
+      internalID: 3262490444022634003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_134
+      rect:
+        serializedVersion: 2
+        x: 3119
+        y: 111
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed27e6b3a1a3a2910800000000000000
+      internalID: 1813325684310700766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_135
+      rect:
+        serializedVersion: 2
+        x: 3328
+        y: 0
+        width: 768
+        height: 436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d79a38cac5867f30800000000000000
+      internalID: 4572989577630488533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Silk Boss Cln_atlas1_136
+      rect:
+        serializedVersion: 2
+        x: 3104
+        y: 0
+        width: 219
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d0526b9a3edb150800000000000000
+      internalID: 5890114205715336538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Silk Boss Cln_atlas1_0: -3086624754233223406
+      Silk Boss Cln_atlas1_1: 3643649243156195858
+      Silk Boss Cln_atlas1_10: -8997431267672229724
+      Silk Boss Cln_atlas1_100: 1513355182651047813
+      Silk Boss Cln_atlas1_101: -4468360686931206223
+      Silk Boss Cln_atlas1_102: -4277931886141918233
+      Silk Boss Cln_atlas1_103: 12481181498003590
+      Silk Boss Cln_atlas1_104: -3059656425508856483
+      Silk Boss Cln_atlas1_105: -3361833549024644143
+      Silk Boss Cln_atlas1_106: 2235047829440523155
+      Silk Boss Cln_atlas1_107: 7730755329688985195
+      Silk Boss Cln_atlas1_108: 1623889380458923362
+      Silk Boss Cln_atlas1_109: -1696254938849908538
+      Silk Boss Cln_atlas1_11: 1065303878451727489
+      Silk Boss Cln_atlas1_110: 3684278754920084425
+      Silk Boss Cln_atlas1_111: -5540156386896555345
+      Silk Boss Cln_atlas1_112: 7040361280904328937
+      Silk Boss Cln_atlas1_113: -1926332242376480516
+      Silk Boss Cln_atlas1_114: -7784185998090934637
+      Silk Boss Cln_atlas1_115: -6546350484049783047
+      Silk Boss Cln_atlas1_116: -62851967860006743
+      Silk Boss Cln_atlas1_117: 1352970271400050002
+      Silk Boss Cln_atlas1_118: 4243128625680725971
+      Silk Boss Cln_atlas1_119: 6008813221580805918
+      Silk Boss Cln_atlas1_12: 8597221496697430298
+      Silk Boss Cln_atlas1_120: -8518397341506641535
+      Silk Boss Cln_atlas1_121: -1113094479304607991
+      Silk Boss Cln_atlas1_122: -2619933644814593548
+      Silk Boss Cln_atlas1_123: -1543239427513645993
+      Silk Boss Cln_atlas1_124: -6790590313210406980
+      Silk Boss Cln_atlas1_125: 5865736515286563390
+      Silk Boss Cln_atlas1_126: -1803965654140684839
+      Silk Boss Cln_atlas1_127: -5499095987652930739
+      Silk Boss Cln_atlas1_128: 4122407608850289696
+      Silk Boss Cln_atlas1_129: 4353891172602588273
+      Silk Boss Cln_atlas1_13: 3430829946536914721
+      Silk Boss Cln_atlas1_130: 7375467828279715540
+      Silk Boss Cln_atlas1_131: -5133373340444552066
+      Silk Boss Cln_atlas1_132: 1877395968524886642
+      Silk Boss Cln_atlas1_133: 3262490444022634003
+      Silk Boss Cln_atlas1_134: 1813325684310700766
+      Silk Boss Cln_atlas1_135: 4572989577630488533
+      Silk Boss Cln_atlas1_136: 5890114205715336538
+      Silk Boss Cln_atlas1_14: -2795083453946797876
+      Silk Boss Cln_atlas1_15: 2115562657847192668
+      Silk Boss Cln_atlas1_16: -7901180646068536925
+      Silk Boss Cln_atlas1_17: 2301750268147688955
+      Silk Boss Cln_atlas1_18: 3100445058466086971
+      Silk Boss Cln_atlas1_19: -4365166532182078829
+      Silk Boss Cln_atlas1_2: -8449419077919998730
+      Silk Boss Cln_atlas1_20: 2844037897047314026
+      Silk Boss Cln_atlas1_21: -3667218592855521551
+      Silk Boss Cln_atlas1_22: 8596630166174203076
+      Silk Boss Cln_atlas1_23: -5254879712542451428
+      Silk Boss Cln_atlas1_24: -316119941132300279
+      Silk Boss Cln_atlas1_25: -5335459718526148620
+      Silk Boss Cln_atlas1_26: 1771645425807111877
+      Silk Boss Cln_atlas1_27: 4390955014038775576
+      Silk Boss Cln_atlas1_28: -3755797235393670023
+      Silk Boss Cln_atlas1_29: 6793340042661337162
+      Silk Boss Cln_atlas1_3: 7142738141839744077
+      Silk Boss Cln_atlas1_30: -7852861577775334619
+      Silk Boss Cln_atlas1_31: -652949923028900815
+      Silk Boss Cln_atlas1_32: 3158683539171369277
+      Silk Boss Cln_atlas1_33: 5276361864147540414
+      Silk Boss Cln_atlas1_34: 3268735810451335338
+      Silk Boss Cln_atlas1_35: 3176005123534808956
+      Silk Boss Cln_atlas1_36: -1698948655915546054
+      Silk Boss Cln_atlas1_37: -2358022924756338314
+      Silk Boss Cln_atlas1_38: -5208934804387944980
+      Silk Boss Cln_atlas1_39: -1476473407480376247
+      Silk Boss Cln_atlas1_4: 661203624483273621
+      Silk Boss Cln_atlas1_40: -7257524374740563927
+      Silk Boss Cln_atlas1_41: 2738922317109966789
+      Silk Boss Cln_atlas1_42: -2115458812542651111
+      Silk Boss Cln_atlas1_43: -8066541958616591445
+      Silk Boss Cln_atlas1_44: -7754239277126379956
+      Silk Boss Cln_atlas1_45: 658303362980315098
+      Silk Boss Cln_atlas1_46: 457026108802531579
+      Silk Boss Cln_atlas1_47: 665118499799473017
+      Silk Boss Cln_atlas1_48: 8018842098140562126
+      Silk Boss Cln_atlas1_49: 9143272186267028279
+      Silk Boss Cln_atlas1_5: -4202564437205162056
+      Silk Boss Cln_atlas1_50: 7396060082047963361
+      Silk Boss Cln_atlas1_51: 5234368214295705692
+      Silk Boss Cln_atlas1_52: -4409479549197648818
+      Silk Boss Cln_atlas1_53: -2640895333253106136
+      Silk Boss Cln_atlas1_54: -5433708968908380573
+      Silk Boss Cln_atlas1_55: -1963419597927642612
+      Silk Boss Cln_atlas1_56: 4572040547184865479
+      Silk Boss Cln_atlas1_57: 6878075996326064051
+      Silk Boss Cln_atlas1_58: -2031521980730926599
+      Silk Boss Cln_atlas1_59: 5674556820810121062
+      Silk Boss Cln_atlas1_6: 8041329704465670208
+      Silk Boss Cln_atlas1_60: -4125315476881017495
+      Silk Boss Cln_atlas1_61: 2347131876211620979
+      Silk Boss Cln_atlas1_62: -2961206132646421625
+      Silk Boss Cln_atlas1_63: 2722825923231308555
+      Silk Boss Cln_atlas1_64: 7744359904869286191
+      Silk Boss Cln_atlas1_65: 455149838982492160
+      Silk Boss Cln_atlas1_66: -83089435234677520
+      Silk Boss Cln_atlas1_67: 3334755660157717126
+      Silk Boss Cln_atlas1_68: 1195456101584401066
+      Silk Boss Cln_atlas1_69: 9221521223526333956
+      Silk Boss Cln_atlas1_7: 6491363085139309678
+      Silk Boss Cln_atlas1_70: -2654230863965930355
+      Silk Boss Cln_atlas1_71: 1940044594355178309
+      Silk Boss Cln_atlas1_72: -4272015504184325055
+      Silk Boss Cln_atlas1_73: 4294833169640012412
+      Silk Boss Cln_atlas1_74: -8267018075886500296
+      Silk Boss Cln_atlas1_75: 3067389992800521058
+      Silk Boss Cln_atlas1_76: 6696154157632354910
+      Silk Boss Cln_atlas1_77: -849070608287278062
+      Silk Boss Cln_atlas1_78: -6893446628253535159
+      Silk Boss Cln_atlas1_79: 2185846465702894299
+      Silk Boss Cln_atlas1_8: -5393369752655854502
+      Silk Boss Cln_atlas1_80: -4279935747155545144
+      Silk Boss Cln_atlas1_81: -4447287196782268120
+      Silk Boss Cln_atlas1_82: -5579606372302053009
+      Silk Boss Cln_atlas1_83: -8987698798420903094
+      Silk Boss Cln_atlas1_84: -6191508143249286456
+      Silk Boss Cln_atlas1_85: 2755586198381730680
+      Silk Boss Cln_atlas1_86: 7595805125159653618
+      Silk Boss Cln_atlas1_87: 77973508228494604
+      Silk Boss Cln_atlas1_88: -5056094547530984384
+      Silk Boss Cln_atlas1_89: -7699216896393522397
+      Silk Boss Cln_atlas1_9: -5853555838076745039
+      Silk Boss Cln_atlas1_90: 3041542966327157915
+      Silk Boss Cln_atlas1_91: -1294897245646910722
+      Silk Boss Cln_atlas1_92: -7006050814865831306
+      Silk Boss Cln_atlas1_93: -8662950357135067034
+      Silk Boss Cln_atlas1_94: -6688367166028726653
+      Silk Boss Cln_atlas1_95: -748678974579146839
+      Silk Boss Cln_atlas1_96: 5826080810770135924
+      Silk Boss Cln_atlas1_97: -8005178029732264141
+      Silk Boss Cln_atlas1_98: -3568365623270380524
+      Silk Boss Cln_atlas1_99: -2156964310413786828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

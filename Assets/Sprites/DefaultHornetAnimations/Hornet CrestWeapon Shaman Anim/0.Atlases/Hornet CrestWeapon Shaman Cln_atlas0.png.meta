@@ -1,0 +1,2275 @@
+fileFormatVersion: 2
+guid: 43a2b7dbf5bf9994eb817b3b5cbaaff5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 737888578498278943
+    second: Hornet CrestWeapon Shaman Cln_atlas0_0
+  - first:
+      213: 9027672155484962401
+    second: Hornet CrestWeapon Shaman Cln_atlas0_1
+  - first:
+      213: -901885239276983329
+    second: Hornet CrestWeapon Shaman Cln_atlas0_2
+  - first:
+      213: 4803308874138508013
+    second: Hornet CrestWeapon Shaman Cln_atlas0_3
+  - first:
+      213: -4826517341517710431
+    second: Hornet CrestWeapon Shaman Cln_atlas0_4
+  - first:
+      213: -836778930900522653
+    second: Hornet CrestWeapon Shaman Cln_atlas0_5
+  - first:
+      213: 9033326048356085406
+    second: Hornet CrestWeapon Shaman Cln_atlas0_6
+  - first:
+      213: 3370571462644681624
+    second: Hornet CrestWeapon Shaman Cln_atlas0_7
+  - first:
+      213: 5227634527369808147
+    second: Hornet CrestWeapon Shaman Cln_atlas0_8
+  - first:
+      213: -8338426434511473805
+    second: Hornet CrestWeapon Shaman Cln_atlas0_9
+  - first:
+      213: -3251366149594821568
+    second: Hornet CrestWeapon Shaman Cln_atlas0_10
+  - first:
+      213: 3437699749840478970
+    second: Hornet CrestWeapon Shaman Cln_atlas0_11
+  - first:
+      213: -1118103480677811624
+    second: Hornet CrestWeapon Shaman Cln_atlas0_12
+  - first:
+      213: 7331827735089677166
+    second: Hornet CrestWeapon Shaman Cln_atlas0_13
+  - first:
+      213: 4680984621094308088
+    second: Hornet CrestWeapon Shaman Cln_atlas0_14
+  - first:
+      213: 4615871919349768966
+    second: Hornet CrestWeapon Shaman Cln_atlas0_15
+  - first:
+      213: -6017897119863880306
+    second: Hornet CrestWeapon Shaman Cln_atlas0_16
+  - first:
+      213: 2131360404395021886
+    second: Hornet CrestWeapon Shaman Cln_atlas0_17
+  - first:
+      213: 7417826715149304772
+    second: Hornet CrestWeapon Shaman Cln_atlas0_18
+  - first:
+      213: 1152990053157671941
+    second: Hornet CrestWeapon Shaman Cln_atlas0_19
+  - first:
+      213: -1322137050163989614
+    second: Hornet CrestWeapon Shaman Cln_atlas0_20
+  - first:
+      213: 6790517231524668845
+    second: Hornet CrestWeapon Shaman Cln_atlas0_21
+  - first:
+      213: -6679385373026044738
+    second: Hornet CrestWeapon Shaman Cln_atlas0_22
+  - first:
+      213: -8451633246559096325
+    second: Hornet CrestWeapon Shaman Cln_atlas0_23
+  - first:
+      213: 8137972826062264065
+    second: Hornet CrestWeapon Shaman Cln_atlas0_24
+  - first:
+      213: -6433774317574173247
+    second: Hornet CrestWeapon Shaman Cln_atlas0_25
+  - first:
+      213: 2521659869368732544
+    second: Hornet CrestWeapon Shaman Cln_atlas0_26
+  - first:
+      213: -3146307149260875779
+    second: Hornet CrestWeapon Shaman Cln_atlas0_27
+  - first:
+      213: -5816298245185644990
+    second: Hornet CrestWeapon Shaman Cln_atlas0_28
+  - first:
+      213: 7631002793709863406
+    second: Hornet CrestWeapon Shaman Cln_atlas0_29
+  - first:
+      213: -6660487921849493824
+    second: Hornet CrestWeapon Shaman Cln_atlas0_30
+  - first:
+      213: -4577032777787876311
+    second: Hornet CrestWeapon Shaman Cln_atlas0_31
+  - first:
+      213: -5168555955089818589
+    second: Hornet CrestWeapon Shaman Cln_atlas0_32
+  - first:
+      213: -5622458755736734774
+    second: Hornet CrestWeapon Shaman Cln_atlas0_33
+  - first:
+      213: 2749355953208489691
+    second: Hornet CrestWeapon Shaman Cln_atlas0_34
+  - first:
+      213: -8597799406282417495
+    second: Hornet CrestWeapon Shaman Cln_atlas0_35
+  - first:
+      213: -840630087910470434
+    second: Hornet CrestWeapon Shaman Cln_atlas0_36
+  - first:
+      213: 669920273129868848
+    second: Hornet CrestWeapon Shaman Cln_atlas0_37
+  - first:
+      213: -8175567844654295357
+    second: Hornet CrestWeapon Shaman Cln_atlas0_38
+  - first:
+      213: 3966582699632010047
+    second: Hornet CrestWeapon Shaman Cln_atlas0_39
+  - first:
+      213: -2000543642512713038
+    second: Hornet CrestWeapon Shaman Cln_atlas0_40
+  - first:
+      213: 1270108679817141489
+    second: Hornet CrestWeapon Shaman Cln_atlas0_41
+  - first:
+      213: 7309539265833736422
+    second: Hornet CrestWeapon Shaman Cln_atlas0_42
+  - first:
+      213: 3824432697474581028
+    second: Hornet CrestWeapon Shaman Cln_atlas0_43
+  - first:
+      213: 4968608103337377291
+    second: Hornet CrestWeapon Shaman Cln_atlas0_44
+  - first:
+      213: 7997118427036153533
+    second: Hornet CrestWeapon Shaman Cln_atlas0_45
+  - first:
+      213: 8296402845882345789
+    second: Hornet CrestWeapon Shaman Cln_atlas0_46
+  - first:
+      213: 2564797193536120170
+    second: Hornet CrestWeapon Shaman Cln_atlas0_47
+  - first:
+      213: 3292042024504107007
+    second: Hornet CrestWeapon Shaman Cln_atlas0_48
+  - first:
+      213: -203780185009617957
+    second: Hornet CrestWeapon Shaman Cln_atlas0_49
+  - first:
+      213: -2600692578494699754
+    second: Hornet CrestWeapon Shaman Cln_atlas0_50
+  - first:
+      213: 4911802255664662562
+    second: Hornet CrestWeapon Shaman Cln_atlas0_51
+  - first:
+      213: 6942874647627723583
+    second: Hornet CrestWeapon Shaman Cln_atlas0_52
+  - first:
+      213: -7408985234991030973
+    second: Hornet CrestWeapon Shaman Cln_atlas0_53
+  - first:
+      213: 60764224721444325
+    second: Hornet CrestWeapon Shaman Cln_atlas0_54
+  - first:
+      213: -2455674739507177329
+    second: Hornet CrestWeapon Shaman Cln_atlas0_55
+  - first:
+      213: 7874501056827077604
+    second: Hornet CrestWeapon Shaman Cln_atlas0_56
+  - first:
+      213: -4177697450421914826
+    second: Hornet CrestWeapon Shaman Cln_atlas0_57
+  - first:
+      213: 4730797061195805079
+    second: Hornet CrestWeapon Shaman Cln_atlas0_58
+  - first:
+      213: -5050143408957851554
+    second: Hornet CrestWeapon Shaman Cln_atlas0_59
+  - first:
+      213: 4479892694110005672
+    second: Hornet CrestWeapon Shaman Cln_atlas0_60
+  - first:
+      213: -5661110674531070762
+    second: Hornet CrestWeapon Shaman Cln_atlas0_61
+  - first:
+      213: -4139893273714825627
+    second: Hornet CrestWeapon Shaman Cln_atlas0_62
+  - first:
+      213: 3716024172326316223
+    second: Hornet CrestWeapon Shaman Cln_atlas0_63
+  - first:
+      213: 2697930683180220545
+    second: Hornet CrestWeapon Shaman Cln_atlas0_64
+  - first:
+      213: -1308384233992424717
+    second: Hornet CrestWeapon Shaman Cln_atlas0_65
+  - first:
+      213: 7328288508603900815
+    second: Hornet CrestWeapon Shaman Cln_atlas0_66
+  - first:
+      213: -996544934775409867
+    second: Hornet CrestWeapon Shaman Cln_atlas0_67
+  - first:
+      213: 5695801978806138514
+    second: Hornet CrestWeapon Shaman Cln_atlas0_68
+  - first:
+      213: -207523550015514080
+    second: Hornet CrestWeapon Shaman Cln_atlas0_69
+  - first:
+      213: 1320360180699116991
+    second: Hornet CrestWeapon Shaman Cln_atlas0_70
+  - first:
+      213: 8381625766379512520
+    second: Hornet CrestWeapon Shaman Cln_atlas0_71
+  - first:
+      213: -1023505104229649347
+    second: Hornet CrestWeapon Shaman Cln_atlas0_72
+  - first:
+      213: 180607848465018487
+    second: Hornet CrestWeapon Shaman Cln_atlas0_73
+  - first:
+      213: -3559173236510171361
+    second: Hornet CrestWeapon Shaman Cln_atlas0_74
+  - first:
+      213: 8486001117091445513
+    second: Hornet CrestWeapon Shaman Cln_atlas0_75
+  - first:
+      213: -3877424136039830924
+    second: Hornet CrestWeapon Shaman Cln_atlas0_76
+  - first:
+      213: 975586982396108983
+    second: Hornet CrestWeapon Shaman Cln_atlas0_77
+  - first:
+      213: 4192149559355505786
+    second: Hornet CrestWeapon Shaman Cln_atlas0_78
+  - first:
+      213: 3680980090451609125
+    second: Hornet CrestWeapon Shaman Cln_atlas0_79
+  - first:
+      213: -1658016208148077926
+    second: Hornet CrestWeapon Shaman Cln_atlas0_80
+  - first:
+      213: 1907396565129417381
+    second: Hornet CrestWeapon Shaman Cln_atlas0_81
+  - first:
+      213: 7193993611978293196
+    second: Hornet CrestWeapon Shaman Cln_atlas0_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1260
+        width: 185
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16353da0c18d3a00800000000000000
+      internalID: 737888578498278943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1103
+        width: 185
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ebd58aefbb84d70800000000000000
+      internalID: 9027672155484962401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1161
+        width: 126
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb2abc372cdb73f0800000000000000
+      internalID: -901885239276983329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1004
+        width: 92
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dead185d8f7c8a240800000000000000
+      internalID: 4803308874138508013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1171
+        width: 155
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1abf294cc04c40db0800000000000000
+      internalID: -4826517341517710431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 959
+        width: 92
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369a42ceef92364f0800000000000000
+      internalID: -836778930900522653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1030
+        width: 193
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e2c8c2e22dc5d70800000000000000
+      internalID: 9033326048356085406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1169
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b410123eca6ce20800000000000000
+      internalID: 3370571462644681624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 948
+        width: 124
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319c17bc7e94c8840800000000000000
+      internalID: 5227634527369808147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 959
+        width: 115
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37377313655f74c80800000000000000
+      internalID: -8338426434511473805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 1008
+        width: 128
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ccba2a6b3d0e2d0800000000000000
+      internalID: -3251366149594821568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 950
+        width: 185
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2e0b175b925bf20800000000000000
+      internalID: 3437699749840478970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1098
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a321ceec2bb70f0800000000000000
+      internalID: -1118103480677811624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 963
+        width: 146
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e638068ba72efb560800000000000000
+      internalID: 7331827735089677166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 951
+        width: 167
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8846346b236f040800000000000000
+      internalID: 4680984621094308088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 187
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6032b810e0fde0040800000000000000
+      internalID: 4615871919349768966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 944
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85caa324722c7ca0800000000000000
+      internalID: -6017897119863880306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 739
+        width: 138
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e365c40defc149d10800000000000000
+      internalID: 2131360404395021886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 739
+        width: 79
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c380e9981a61f660800000000000000
+      internalID: 7417826715149304772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 906
+        width: 224
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5049504385e300010800000000000000
+      internalID: 1152990053157671941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 702
+        width: 388
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293b79c9b53d6ade0800000000000000
+      internalID: -1322137050163989614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 765
+        width: 119
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da56232c173cc3e50800000000000000
+      internalID: 6790517231524668845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 727
+        width: 125
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4b7d2646e0e43a0800000000000000
+      internalID: -6679385373026044738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 727
+        width: 73
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1b6f64754c5ba80800000000000000
+      internalID: -8451633246559096325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 614
+        width: 190
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10719312b23efe070800000000000000
+      internalID: 8137972826062264065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 767
+        width: 210
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cdc5f38854a6b6a0800000000000000
+      internalID: -6433774317574173247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 678
+        width: 225
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08bc4167a4cbef220800000000000000
+      internalID: 2521659869368732544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 760
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7980e41521654d0800000000000000
+      internalID: -3146307149260875779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 621
+        width: 139
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2465bf3ef8b584fa0800000000000000
+      internalID: -5816298245185644990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 554
+        width: 219
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1071f2c94c6e960800000000000000
+      internalID: 7631002793709863406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 635
+        width: 218
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6916b16813193a0800000000000000
+      internalID: -6660487921849493824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 561
+        width: 149
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c52a250fc1b70c0800000000000000
+      internalID: -4577032777787876311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 575
+        width: 208
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c34273eb99548b0800000000000000
+      internalID: -5168555955089818589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 586
+        width: 199
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3f60cfc8309f1b0800000000000000
+      internalID: -5622458755736734774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 723
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6f8183caca72620800000000000000
+      internalID: 2749355953208489691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 536
+        width: 135
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aad87a3efa7ea880800000000000000
+      internalID: -8597799406282417495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 629
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc479e836b7554f0800000000000000
+      internalID: -840630087910470434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 540
+        width: 189
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e0db360f80c4900800000000000000
+      internalID: 669920273129868848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 515
+        width: 197
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6564e7c5c8a8e80800000000000000
+      internalID: -8175567844654295357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 564
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33a6cf03f12c0730800000000000000
+      internalID: 3966582699632010047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 551
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba1d5e0824ac34e0800000000000000
+      internalID: -2000543642512713038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 217
+        width: 314
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc14ae6d1550a110800000000000000
+      internalID: 1270108679817141489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 375
+        width: 176
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e81ac31c33b07560800000000000000
+      internalID: 7309539265833736422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 361
+        width: 156
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4228c50964d131530800000000000000
+      internalID: 3824432697474581028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 0
+        width: 96
+        height: 623
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e3d83ceba04f440800000000000000
+      internalID: 4968608103337377291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 247
+        width: 171
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6783eb6d87bfe60800000000000000
+      internalID: 7997118427036153533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 467
+        width: 314
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d396b5e9e6eb22370800000000000000
+      internalID: 8296402845882345789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 239
+        width: 223
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65a3a9657df79320800000000000000
+      internalID: 2564797193536120170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 358
+        width: 240
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff993087ceafad20800000000000000
+      internalID: 3292042024504107007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 328
+        width: 197
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd30d3c50070c2df0800000000000000
+      internalID: -203780185009617957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 383
+        width: 186
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61724d001eb78ebd0800000000000000
+      internalID: -2600692578494699754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 361
+        width: 63
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228cadfa02a3a2440800000000000000
+      internalID: 4911802255664662562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 363
+        width: 200
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f337ae305bb0a5060800000000000000
+      internalID: 6942874647627723583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 381
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dde3aee2ffd2990800000000000000
+      internalID: -7408985234991030973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 373
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edd29d8db0e7d000800000000000000
+      internalID: 60764224721444325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 181
+        width: 218
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8856cbc5d0bbedd0800000000000000
+      internalID: -2455674739507177329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 180
+        width: 184
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3bd938df8d74d60800000000000000
+      internalID: 7874501056827077604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 189
+        width: 197
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633fb80ad46d506c0800000000000000
+      internalID: -4177697450421914826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 178
+        width: 202
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791b901ccda27a140800000000000000
+      internalID: 4730797061195805079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 359
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58794c83594ae9b0800000000000000
+      internalID: -5050143408957851554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 177
+        width: 199
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a96b487ba6cb2e30800000000000000
+      internalID: 4479892694110005672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 280
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc476ad5d1bf61b0800000000000000
+      internalID: -5661110674531070762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 242
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566e23c60052c86c0800000000000000
+      internalID: -4139893273714825627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 292
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb86640eb48f19330800000000000000
+      internalID: 3716024172326316223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 181
+        width: 192
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180859f79a9f07520800000000000000
+      internalID: 2697930683180220545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 270
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2f827a87fa7dde0800000000000000
+      internalID: -1308384233992424717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 248
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83a9e6529f43b560800000000000000
+      internalID: 7328288508603900815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 243
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5333ff769af8b22f0800000000000000
+      internalID: -996544934775409867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 254
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296f4b9d8bd8b0f40800000000000000
+      internalID: 5695801978806138514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 248
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a1cc64e6abe1df0800000000000000
+      internalID: -207523550015514080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 50
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5342ab69cd25210800000000000000
+      internalID: 1320360180699116991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 236
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2ef4d0a34815470800000000000000
+      internalID: 8381625766379512520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_72
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 189
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34b79cc787cbc1f0800000000000000
+      internalID: -1023505104229649347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_73
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 0
+        width: 207
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ea76b91e5a18200800000000000000
+      internalID: 180607848465018487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_74
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 3
+        width: 208
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fdbb77cc64b9ec0800000000000000
+      internalID: -3559173236510171361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bbdc32e0554c570800000000000000
+      internalID: 8486001117091445513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_76
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 0
+        width: 237
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47ae1dfaa4f903ac0800000000000000
+      internalID: -3877424136039830924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_77
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 0
+        width: 242
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0273d013bf98d00800000000000000
+      internalID: 975586982396108983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_78
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 0
+        width: 216
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cf1b230d18d2a30800000000000000
+      internalID: 4192149559355505786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_79
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 0
+        width: 211
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52647acb3e7751330800000000000000
+      internalID: 3680980090451609125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_80
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 0
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a926e711b0b8df8e0800000000000000
+      internalID: -1658016208148077926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_81
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 0
+        width: 209
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2d656f11f687a10800000000000000
+      internalID: 1907396565129417381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hornet CrestWeapon Shaman Cln_atlas0_82
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 0
+        width: 210
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf356e131336d360800000000000000
+      internalID: 7193993611978293196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hornet CrestWeapon Shaman Cln_atlas0_0: 737888578498278943
+      Hornet CrestWeapon Shaman Cln_atlas0_1: 9027672155484962401
+      Hornet CrestWeapon Shaman Cln_atlas0_10: -3251366149594821568
+      Hornet CrestWeapon Shaman Cln_atlas0_11: 3437699749840478970
+      Hornet CrestWeapon Shaman Cln_atlas0_12: -1118103480677811624
+      Hornet CrestWeapon Shaman Cln_atlas0_13: 7331827735089677166
+      Hornet CrestWeapon Shaman Cln_atlas0_14: 4680984621094308088
+      Hornet CrestWeapon Shaman Cln_atlas0_15: 4615871919349768966
+      Hornet CrestWeapon Shaman Cln_atlas0_16: -6017897119863880306
+      Hornet CrestWeapon Shaman Cln_atlas0_17: 2131360404395021886
+      Hornet CrestWeapon Shaman Cln_atlas0_18: 7417826715149304772
+      Hornet CrestWeapon Shaman Cln_atlas0_19: 1152990053157671941
+      Hornet CrestWeapon Shaman Cln_atlas0_2: -901885239276983329
+      Hornet CrestWeapon Shaman Cln_atlas0_20: -1322137050163989614
+      Hornet CrestWeapon Shaman Cln_atlas0_21: 6790517231524668845
+      Hornet CrestWeapon Shaman Cln_atlas0_22: -6679385373026044738
+      Hornet CrestWeapon Shaman Cln_atlas0_23: -8451633246559096325
+      Hornet CrestWeapon Shaman Cln_atlas0_24: 8137972826062264065
+      Hornet CrestWeapon Shaman Cln_atlas0_25: -6433774317574173247
+      Hornet CrestWeapon Shaman Cln_atlas0_26: 2521659869368732544
+      Hornet CrestWeapon Shaman Cln_atlas0_27: -3146307149260875779
+      Hornet CrestWeapon Shaman Cln_atlas0_28: -5816298245185644990
+      Hornet CrestWeapon Shaman Cln_atlas0_29: 7631002793709863406
+      Hornet CrestWeapon Shaman Cln_atlas0_3: 4803308874138508013
+      Hornet CrestWeapon Shaman Cln_atlas0_30: -6660487921849493824
+      Hornet CrestWeapon Shaman Cln_atlas0_31: -4577032777787876311
+      Hornet CrestWeapon Shaman Cln_atlas0_32: -5168555955089818589
+      Hornet CrestWeapon Shaman Cln_atlas0_33: -5622458755736734774
+      Hornet CrestWeapon Shaman Cln_atlas0_34: 2749355953208489691
+      Hornet CrestWeapon Shaman Cln_atlas0_35: -8597799406282417495
+      Hornet CrestWeapon Shaman Cln_atlas0_36: -840630087910470434
+      Hornet CrestWeapon Shaman Cln_atlas0_37: 669920273129868848
+      Hornet CrestWeapon Shaman Cln_atlas0_38: -8175567844654295357
+      Hornet CrestWeapon Shaman Cln_atlas0_39: 3966582699632010047
+      Hornet CrestWeapon Shaman Cln_atlas0_4: -4826517341517710431
+      Hornet CrestWeapon Shaman Cln_atlas0_40: -2000543642512713038
+      Hornet CrestWeapon Shaman Cln_atlas0_41: 1270108679817141489
+      Hornet CrestWeapon Shaman Cln_atlas0_42: 7309539265833736422
+      Hornet CrestWeapon Shaman Cln_atlas0_43: 3824432697474581028
+      Hornet CrestWeapon Shaman Cln_atlas0_44: 4968608103337377291
+      Hornet CrestWeapon Shaman Cln_atlas0_45: 7997118427036153533
+      Hornet CrestWeapon Shaman Cln_atlas0_46: 8296402845882345789
+      Hornet CrestWeapon Shaman Cln_atlas0_47: 2564797193536120170
+      Hornet CrestWeapon Shaman Cln_atlas0_48: 3292042024504107007
+      Hornet CrestWeapon Shaman Cln_atlas0_49: -203780185009617957
+      Hornet CrestWeapon Shaman Cln_atlas0_5: -836778930900522653
+      Hornet CrestWeapon Shaman Cln_atlas0_50: -2600692578494699754
+      Hornet CrestWeapon Shaman Cln_atlas0_51: 4911802255664662562
+      Hornet CrestWeapon Shaman Cln_atlas0_52: 6942874647627723583
+      Hornet CrestWeapon Shaman Cln_atlas0_53: -7408985234991030973
+      Hornet CrestWeapon Shaman Cln_atlas0_54: 60764224721444325
+      Hornet CrestWeapon Shaman Cln_atlas0_55: -2455674739507177329
+      Hornet CrestWeapon Shaman Cln_atlas0_56: 7874501056827077604
+      Hornet CrestWeapon Shaman Cln_atlas0_57: -4177697450421914826
+      Hornet CrestWeapon Shaman Cln_atlas0_58: 4730797061195805079
+      Hornet CrestWeapon Shaman Cln_atlas0_59: -5050143408957851554
+      Hornet CrestWeapon Shaman Cln_atlas0_6: 9033326048356085406
+      Hornet CrestWeapon Shaman Cln_atlas0_60: 4479892694110005672
+      Hornet CrestWeapon Shaman Cln_atlas0_61: -5661110674531070762
+      Hornet CrestWeapon Shaman Cln_atlas0_62: -4139893273714825627
+      Hornet CrestWeapon Shaman Cln_atlas0_63: 3716024172326316223
+      Hornet CrestWeapon Shaman Cln_atlas0_64: 2697930683180220545
+      Hornet CrestWeapon Shaman Cln_atlas0_65: -1308384233992424717
+      Hornet CrestWeapon Shaman Cln_atlas0_66: 7328288508603900815
+      Hornet CrestWeapon Shaman Cln_atlas0_67: -996544934775409867
+      Hornet CrestWeapon Shaman Cln_atlas0_68: 5695801978806138514
+      Hornet CrestWeapon Shaman Cln_atlas0_69: -207523550015514080
+      Hornet CrestWeapon Shaman Cln_atlas0_7: 3370571462644681624
+      Hornet CrestWeapon Shaman Cln_atlas0_70: 1320360180699116991
+      Hornet CrestWeapon Shaman Cln_atlas0_71: 8381625766379512520
+      Hornet CrestWeapon Shaman Cln_atlas0_72: -1023505104229649347
+      Hornet CrestWeapon Shaman Cln_atlas0_73: 180607848465018487
+      Hornet CrestWeapon Shaman Cln_atlas0_74: -3559173236510171361
+      Hornet CrestWeapon Shaman Cln_atlas0_75: 8486001117091445513
+      Hornet CrestWeapon Shaman Cln_atlas0_76: -3877424136039830924
+      Hornet CrestWeapon Shaman Cln_atlas0_77: 975586982396108983
+      Hornet CrestWeapon Shaman Cln_atlas0_78: 4192149559355505786
+      Hornet CrestWeapon Shaman Cln_atlas0_79: 3680980090451609125
+      Hornet CrestWeapon Shaman Cln_atlas0_8: 5227634527369808147
+      Hornet CrestWeapon Shaman Cln_atlas0_80: -1658016208148077926
+      Hornet CrestWeapon Shaman Cln_atlas0_81: 1907396565129417381
+      Hornet CrestWeapon Shaman Cln_atlas0_82: 7193993611978293196
+      Hornet CrestWeapon Shaman Cln_atlas0_9: -8338426434511473805
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

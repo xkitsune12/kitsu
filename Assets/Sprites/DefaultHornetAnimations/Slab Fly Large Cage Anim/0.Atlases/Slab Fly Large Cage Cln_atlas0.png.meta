@@ -1,0 +1,3003 @@
+fileFormatVersion: 2
+guid: 46ba42ec55acd9a40a1ee53a481e3d10
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8445276470428279583
+    second: Slab Fly Large Cage Cln_atlas0_0
+  - first:
+      213: 4932631829471190585
+    second: Slab Fly Large Cage Cln_atlas0_1
+  - first:
+      213: 1466060395540532725
+    second: Slab Fly Large Cage Cln_atlas0_2
+  - first:
+      213: 2577155895876184410
+    second: Slab Fly Large Cage Cln_atlas0_3
+  - first:
+      213: 9037305333389517582
+    second: Slab Fly Large Cage Cln_atlas0_4
+  - first:
+      213: -1261784102127875852
+    second: Slab Fly Large Cage Cln_atlas0_5
+  - first:
+      213: 7782691429296551432
+    second: Slab Fly Large Cage Cln_atlas0_6
+  - first:
+      213: 2075960737856686715
+    second: Slab Fly Large Cage Cln_atlas0_7
+  - first:
+      213: -6015535080115143399
+    second: Slab Fly Large Cage Cln_atlas0_8
+  - first:
+      213: 6605386845085308616
+    second: Slab Fly Large Cage Cln_atlas0_9
+  - first:
+      213: -2157400266850893588
+    second: Slab Fly Large Cage Cln_atlas0_10
+  - first:
+      213: 7422506888149141679
+    second: Slab Fly Large Cage Cln_atlas0_11
+  - first:
+      213: -7810562359193954211
+    second: Slab Fly Large Cage Cln_atlas0_12
+  - first:
+      213: -3714635076985589117
+    second: Slab Fly Large Cage Cln_atlas0_13
+  - first:
+      213: 9098626820301284295
+    second: Slab Fly Large Cage Cln_atlas0_14
+  - first:
+      213: -4629622490486929889
+    second: Slab Fly Large Cage Cln_atlas0_15
+  - first:
+      213: 1678924384912462135
+    second: Slab Fly Large Cage Cln_atlas0_16
+  - first:
+      213: 573729564278912549
+    second: Slab Fly Large Cage Cln_atlas0_17
+  - first:
+      213: 1940089849266381046
+    second: Slab Fly Large Cage Cln_atlas0_18
+  - first:
+      213: 3167149000852148572
+    second: Slab Fly Large Cage Cln_atlas0_19
+  - first:
+      213: 1772635963470728536
+    second: Slab Fly Large Cage Cln_atlas0_20
+  - first:
+      213: -8506035778963467451
+    second: Slab Fly Large Cage Cln_atlas0_21
+  - first:
+      213: -6848540493299652651
+    second: Slab Fly Large Cage Cln_atlas0_22
+  - first:
+      213: 6452873664663453027
+    second: Slab Fly Large Cage Cln_atlas0_23
+  - first:
+      213: -850040122035263989
+    second: Slab Fly Large Cage Cln_atlas0_24
+  - first:
+      213: -35013799374852091
+    second: Slab Fly Large Cage Cln_atlas0_25
+  - first:
+      213: -6000722630690599528
+    second: Slab Fly Large Cage Cln_atlas0_26
+  - first:
+      213: 3757690074939707376
+    second: Slab Fly Large Cage Cln_atlas0_27
+  - first:
+      213: -6135292403768018652
+    second: Slab Fly Large Cage Cln_atlas0_28
+  - first:
+      213: 5616014718909605644
+    second: Slab Fly Large Cage Cln_atlas0_29
+  - first:
+      213: 4019876976466042726
+    second: Slab Fly Large Cage Cln_atlas0_30
+  - first:
+      213: 8641636659620207546
+    second: Slab Fly Large Cage Cln_atlas0_31
+  - first:
+      213: -5136112220004601017
+    second: Slab Fly Large Cage Cln_atlas0_32
+  - first:
+      213: 7183595631909233176
+    second: Slab Fly Large Cage Cln_atlas0_33
+  - first:
+      213: -8513402082053937005
+    second: Slab Fly Large Cage Cln_atlas0_34
+  - first:
+      213: 3483635549776438676
+    second: Slab Fly Large Cage Cln_atlas0_35
+  - first:
+      213: 7387668180662425201
+    second: Slab Fly Large Cage Cln_atlas0_36
+  - first:
+      213: 4705868930572636695
+    second: Slab Fly Large Cage Cln_atlas0_37
+  - first:
+      213: -3396150967542782786
+    second: Slab Fly Large Cage Cln_atlas0_38
+  - first:
+      213: -6580350530700680468
+    second: Slab Fly Large Cage Cln_atlas0_39
+  - first:
+      213: -5123922367957330184
+    second: Slab Fly Large Cage Cln_atlas0_40
+  - first:
+      213: 3344802264260041928
+    second: Slab Fly Large Cage Cln_atlas0_41
+  - first:
+      213: 5137201585444787152
+    second: Slab Fly Large Cage Cln_atlas0_42
+  - first:
+      213: 2650322643464495480
+    second: Slab Fly Large Cage Cln_atlas0_43
+  - first:
+      213: 973309924534683083
+    second: Slab Fly Large Cage Cln_atlas0_44
+  - first:
+      213: -3482259903395397432
+    second: Slab Fly Large Cage Cln_atlas0_45
+  - first:
+      213: -2181805353077148338
+    second: Slab Fly Large Cage Cln_atlas0_46
+  - first:
+      213: 5181488653881385995
+    second: Slab Fly Large Cage Cln_atlas0_47
+  - first:
+      213: 8759494706939839339
+    second: Slab Fly Large Cage Cln_atlas0_48
+  - first:
+      213: 5203896527560962880
+    second: Slab Fly Large Cage Cln_atlas0_49
+  - first:
+      213: -7082916859560713957
+    second: Slab Fly Large Cage Cln_atlas0_50
+  - first:
+      213: -2224688455796735721
+    second: Slab Fly Large Cage Cln_atlas0_51
+  - first:
+      213: -7090279568479311597
+    second: Slab Fly Large Cage Cln_atlas0_52
+  - first:
+      213: -186447809112400266
+    second: Slab Fly Large Cage Cln_atlas0_53
+  - first:
+      213: 1859823342643801014
+    second: Slab Fly Large Cage Cln_atlas0_54
+  - first:
+      213: -6278406250152142663
+    second: Slab Fly Large Cage Cln_atlas0_55
+  - first:
+      213: -163927439893923094
+    second: Slab Fly Large Cage Cln_atlas0_56
+  - first:
+      213: 3324939339999641657
+    second: Slab Fly Large Cage Cln_atlas0_57
+  - first:
+      213: -8461622254646937502
+    second: Slab Fly Large Cage Cln_atlas0_58
+  - first:
+      213: 7935761140222098317
+    second: Slab Fly Large Cage Cln_atlas0_59
+  - first:
+      213: -5816751508890071703
+    second: Slab Fly Large Cage Cln_atlas0_60
+  - first:
+      213: 3953679877968399087
+    second: Slab Fly Large Cage Cln_atlas0_61
+  - first:
+      213: 2261169888569785370
+    second: Slab Fly Large Cage Cln_atlas0_62
+  - first:
+      213: 5286202946002742799
+    second: Slab Fly Large Cage Cln_atlas0_63
+  - first:
+      213: -5943571150937214536
+    second: Slab Fly Large Cage Cln_atlas0_64
+  - first:
+      213: 5414162630182813814
+    second: Slab Fly Large Cage Cln_atlas0_65
+  - first:
+      213: -4272842229458378918
+    second: Slab Fly Large Cage Cln_atlas0_66
+  - first:
+      213: 2740321956051053863
+    second: Slab Fly Large Cage Cln_atlas0_67
+  - first:
+      213: 7959918745308863841
+    second: Slab Fly Large Cage Cln_atlas0_68
+  - first:
+      213: -1264090517140349316
+    second: Slab Fly Large Cage Cln_atlas0_69
+  - first:
+      213: -4103931154233598076
+    second: Slab Fly Large Cage Cln_atlas0_70
+  - first:
+      213: 3824285064623196267
+    second: Slab Fly Large Cage Cln_atlas0_71
+  - first:
+      213: -1408881604151494812
+    second: Slab Fly Large Cage Cln_atlas0_72
+  - first:
+      213: -8949117899307257342
+    second: Slab Fly Large Cage Cln_atlas0_73
+  - first:
+      213: 4656447818300106661
+    second: Slab Fly Large Cage Cln_atlas0_74
+  - first:
+      213: -2043327722974759634
+    second: Slab Fly Large Cage Cln_atlas0_75
+  - first:
+      213: 3495373332260554646
+    second: Slab Fly Large Cage Cln_atlas0_76
+  - first:
+      213: -8817831145259632069
+    second: Slab Fly Large Cage Cln_atlas0_77
+  - first:
+      213: -7292114790043204023
+    second: Slab Fly Large Cage Cln_atlas0_78
+  - first:
+      213: -4919376651693746265
+    second: Slab Fly Large Cage Cln_atlas0_79
+  - first:
+      213: 2975299006376165966
+    second: Slab Fly Large Cage Cln_atlas0_80
+  - first:
+      213: 6702635240522497367
+    second: Slab Fly Large Cage Cln_atlas0_81
+  - first:
+      213: 1954423815469747189
+    second: Slab Fly Large Cage Cln_atlas0_82
+  - first:
+      213: 3030422377578487901
+    second: Slab Fly Large Cage Cln_atlas0_83
+  - first:
+      213: 7977234471489739291
+    second: Slab Fly Large Cage Cln_atlas0_84
+  - first:
+      213: 2983763137981486362
+    second: Slab Fly Large Cage Cln_atlas0_85
+  - first:
+      213: -135585110545035163
+    second: Slab Fly Large Cage Cln_atlas0_86
+  - first:
+      213: -2146019117688304331
+    second: Slab Fly Large Cage Cln_atlas0_87
+  - first:
+      213: -2593203533794730097
+    second: Slab Fly Large Cage Cln_atlas0_88
+  - first:
+      213: 5240910417904360654
+    second: Slab Fly Large Cage Cln_atlas0_89
+  - first:
+      213: -7273501833710276729
+    second: Slab Fly Large Cage Cln_atlas0_90
+  - first:
+      213: 3205584942988265409
+    second: Slab Fly Large Cage Cln_atlas0_91
+  - first:
+      213: -1508008503596135419
+    second: Slab Fly Large Cage Cln_atlas0_92
+  - first:
+      213: 575473072229274912
+    second: Slab Fly Large Cage Cln_atlas0_93
+  - first:
+      213: -5449986936681678307
+    second: Slab Fly Large Cage Cln_atlas0_94
+  - first:
+      213: -436633986446159083
+    second: Slab Fly Large Cage Cln_atlas0_95
+  - first:
+      213: 893902636190275361
+    second: Slab Fly Large Cage Cln_atlas0_96
+  - first:
+      213: -6403677088659773274
+    second: Slab Fly Large Cage Cln_atlas0_97
+  - first:
+      213: 2150067092211424499
+    second: Slab Fly Large Cage Cln_atlas0_98
+  - first:
+      213: 8312312423102778916
+    second: Slab Fly Large Cage Cln_atlas0_99
+  - first:
+      213: 7419958272273422369
+    second: Slab Fly Large Cage Cln_atlas0_100
+  - first:
+      213: 6494279647551082916
+    second: Slab Fly Large Cage Cln_atlas0_101
+  - first:
+      213: 4396409009169792967
+    second: Slab Fly Large Cage Cln_atlas0_102
+  - first:
+      213: 4054794862702131650
+    second: Slab Fly Large Cage Cln_atlas0_103
+  - first:
+      213: 8193034640362746640
+    second: Slab Fly Large Cage Cln_atlas0_104
+  - first:
+      213: 7189805008859873274
+    second: Slab Fly Large Cage Cln_atlas0_105
+  - first:
+      213: 2485440938003995479
+    second: Slab Fly Large Cage Cln_atlas0_106
+  - first:
+      213: -9194179619065937516
+    second: Slab Fly Large Cage Cln_atlas0_107
+  - first:
+      213: 8377187606761425236
+    second: Slab Fly Large Cage Cln_atlas0_108
+  - first:
+      213: -436826068645660499
+    second: Slab Fly Large Cage Cln_atlas0_109
+  - first:
+      213: -6975757170857199216
+    second: Slab Fly Large Cage Cln_atlas0_110
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3842
+        width: 269
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec582e8bc95cca80800000000000000
+      internalID: -8445276470428279583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3575
+        width: 295
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e5a63c38a347440800000000000000
+      internalID: 4932631829471190585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 3310
+        width: 592
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd4677892e785410800000000000000
+      internalID: 1466060395540532725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 3842
+        width: 256
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59e08802a5e3c320800000000000000
+      internalID: 2577155895876184410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 3842
+        width: 294
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03ec6ba155fa6d70800000000000000
+      internalID: 9037305333389517582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 3833
+        width: 584
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8ce695b0e3d7ee0800000000000000
+      internalID: -1261784102127875852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 3692
+        width: 290
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806b2b7de9ca10c60800000000000000
+      internalID: 7782691429296551432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 3821
+        width: 288
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a0b9bca4b4fcc10800000000000000
+      internalID: 2075960737856686715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 3540
+        width: 269
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91df5df57b6848ca0800000000000000
+      internalID: -6015535080115143399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 3540
+        width: 262
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c61959b65c0bab50800000000000000
+      internalID: 6605386845085308616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 3821
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0050043ef5f02e0800000000000000
+      internalID: -2157400266850893588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3671
+        width: 234
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8050b40ba020760800000000000000
+      internalID: 7422506888149141679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 3554
+        width: 284
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58153c9aee4b9390800000000000000
+      internalID: -7810562359193954211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 3311
+        width: 292
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38271161417f27cc0800000000000000
+      internalID: -3714635076985589117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 3448
+        width: 291
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c366efe2e0d44e70800000000000000
+      internalID: 9098626820301284295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 3515
+        width: 128
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f160e5aafd640cfb0800000000000000
+      internalID: -4629622490486929889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3075
+        width: 308
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731d27f25dcbc4710800000000000000
+      internalID: 1678924384912462135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 3305
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526fbfbbffb46f700800000000000000
+      internalID: 573729564278912549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 3092
+        width: 291
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f02dd950759cea10800000000000000
+      internalID: 1940089849266381046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 3287
+        width: 297
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51968a6c39f3fb20800000000000000
+      internalID: 3167149000852148572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 3039
+        width: 598
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d41c6540ba99810800000000000000
+      internalID: 1772635963470728536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 2877
+        width: 581
+        height: 436
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5439e14a68d74f980800000000000000
+      internalID: -8506035778963467451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 3204
+        width: 292
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7eefad4b815f0a0800000000000000
+      internalID: -6848540493299652651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 3224
+        width: 248
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dfcb2c8663d8950800000000000000
+      internalID: 6452873664663453027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2811
+        width: 304
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b062241430d0434f0800000000000000
+      internalID: -850040122035263989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 2595
+        width: 321
+        height: 499
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500760e822b938ff0800000000000000
+      internalID: -35013799374852091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 2771
+        width: 305
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d0a028f8629bca0800000000000000
+      internalID: -6000722630690599528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 2774
+        width: 302
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffcaccc63ff52430800000000000000
+      internalID: 3757690074939707376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 2966
+        width: 299
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4293140a0101bdaa0800000000000000
+      internalID: -6135292403768018652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 2954
+        width: 161
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07e8f5c1a710fd40800000000000000
+      internalID: 5616014718909605644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2501
+        width: 313
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f9707dfc879c730800000000000000
+      internalID: 4019876976466042726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2788
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbd7aea1c24de770800000000000000
+      internalID: 8641636659620207546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 2582
+        width: 259
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7433510f52dd8b8b0800000000000000
+      internalID: -5136112220004601017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 2727
+        width: 303
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8126ff9ba2241b360800000000000000
+      internalID: 7183595631909233176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 2704
+        width: 162
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398aa1d89e15ad980800000000000000
+      internalID: -8513402082053937005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2266
+        width: 320
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495e85f431c585030800000000000000
+      internalID: 3483635549776438676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 2288
+        width: 320
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17617da9115468660800000000000000
+      internalID: 7387668180662425201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 2485
+        width: 314
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712545e0cda9e4140800000000000000
+      internalID: 4705868930572636695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 2243
+        width: 315
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4630840b27ed0d0800000000000000
+      internalID: -3396150967542782786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 2479
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce268087e06eda4a0800000000000000
+      internalID: -6580350530700680468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2301
+        width: 250
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6993901cb24e8b0800000000000000
+      internalID: -5123922367957330184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 2249
+        width: 317
+        height: 527
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc542510ff1b6e20800000000000000
+      internalID: 3344802264260041928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 2440
+        width: 308
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d39208bf910b4740800000000000000
+      internalID: 5137201585444787152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 2440
+        width: 188
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87120e7f666d7c420800000000000000
+      internalID: 2650322643464495480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 2409
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc580443834e18d00800000000000000
+      internalID: 973309924534683083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 2182
+        width: 319
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0088251178cafc0800000000000000
+      internalID: -3482259903395397432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 2001
+        width: 204
+        height: 441
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e457ac0579ba8b1e0800000000000000
+      internalID: -2181805353077148338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2026
+        width: 328
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04215e5a7858e740800000000000000
+      internalID: 5181488653881385995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 2047
+        width: 323
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b634013b60aff8970800000000000000
+      internalID: 8759494706939839339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1839
+        width: 332
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043f8250254f73840800000000000000
+      internalID: 5203896527560962880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1986
+        width: 318
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b112244a4ac64bd90800000000000000
+      internalID: -7082916859560713957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 1639
+        width: 226
+        height: 653
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711c258e2a15021e0800000000000000
+      internalID: -2224688455796735721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 2051
+        width: 320
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319a4926c444a9d90800000000000000
+      internalID: -7090279568479311597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1787
+        width: 324
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e94b894ba996df0800000000000000
+      internalID: -186447809112400266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 1877
+        width: 320
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb6343f97b6fc910800000000000000
+      internalID: 1859823342643801014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1586
+        width: 335
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8d618a7ce9ed8a0800000000000000
+      internalID: -6278406250152142663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1827
+        width: 333
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeafe28acdc99bdf0800000000000000
+      internalID: -163927439893923094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1573
+        width: 336
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9308664a6be842e20800000000000000
+      internalID: 3324939339999641657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1701
+        width: 305
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268ba381467429a80800000000000000
+      internalID: -8461622254646937502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1673
+        width: 325
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b794926bc712e60800000000000000
+      internalID: 7935761140222098317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 1409
+        width: 163
+        height: 594
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96dc3e5325fb64fa0800000000000000
+      internalID: -5816751508890071703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 1699
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea8ae9c6ea4ed630800000000000000
+      internalID: 3953679877968399087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1332
+        width: 333
+        height: 458
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cf201980a416f10800000000000000
+      internalID: 2261169888569785370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_63
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1692
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0eed17629d5c5940800000000000000
+      internalID: 5286202946002742799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_64
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1495
+        width: 337
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1b0235781348da0800000000000000
+      internalID: -5943571150937214536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1348
+        width: 341
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670cd380a38f22b40800000000000000
+      internalID: 5414162630182813814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_66
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1357
+        width: 337
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f58db71a0d3b4c0800000000000000
+      internalID: -4272842229458378918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_67
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1266
+        width: 334
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d60a8dc44970620800000000000000
+      internalID: 2740321956051053863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_68
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1321
+        width: 222
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d9b17ecef477e60800000000000000
+      internalID: 7959918745308863841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_69
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 1444
+        width: 332
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ed8e14f5c057ee0800000000000000
+      internalID: -1264090517140349316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_70
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1209
+        width: 340
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f5f39db58eb07c0800000000000000
+      internalID: -4103931154233598076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_71
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1113
+        width: 339
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6882bc1107921530800000000000000
+      internalID: 3824285064623196267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_72
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 1163
+        width: 341
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467b7f545a5a27ce0800000000000000
+      internalID: -1408881604151494812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_73
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1183
+        width: 184
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20273be5fa85ec380800000000000000
+      internalID: -8949117899307257342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_74
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 1295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7abecae960f9040800000000000000
+      internalID: 4656447818300106661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_75
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 1098
+        width: 337
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25b1601344a4a3e0800000000000000
+      internalID: -2043327722974759634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_76
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 1209
+        width: 143
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69783c2c68f028030800000000000000
+      internalID: 3495373332260554646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_77
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 838
+        width: 323
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a7c61da45c0a580800000000000000
+      internalID: -8817831145259632069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_78
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 923
+        width: 342
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9464a16db343dca90800000000000000
+      internalID: -7292114790043204023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_79
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1030
+        width: 341
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7917fcffcdabbb0800000000000000
+      internalID: -4919376651693746265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_80
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 224
+        width: 547
+        height: 962
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42cf97bea26a4920800000000000000
+      internalID: 2975299006376165966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_81
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 865
+        width: 339
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dbb5a3d3b840d50800000000000000
+      internalID: 6702635240522497367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_82
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 1001
+        width: 338
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb43adea128f1b10800000000000000
+      internalID: 1954423815469747189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 985
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50e5f6b8193e0a20800000000000000
+      internalID: 3030422377578487901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_84
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 384
+        width: 474
+        height: 619
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a95239c74d4be60800000000000000
+      internalID: 7977234471489739291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 563
+        width: 349
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a159a4de3c4786920800000000000000
+      internalID: 2983763137981486362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_86
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 729
+        width: 341
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56091217f0e4e1ef0800000000000000
+      internalID: -135585110545035163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_87
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 595
+        width: 191
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53dcdf88bfec732e0800000000000000
+      internalID: -2146019117688304331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_88
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 669
+        width: 339
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f90e91027130cd0800000000000000
+      internalID: -2593203533794730097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_89
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 784
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc55dee1447bb840800000000000000
+      internalID: 5240910417904360654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 356
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78feb807e945f0b90800000000000000
+      internalID: -7273501833710276729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_91
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 481
+        width: 351
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7082095868c7c20800000000000000
+      internalID: 3205584942988265409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_92
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 499
+        width: 66
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c42e8714a721be0800000000000000
+      internalID: -1508008503596135419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_93
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 199
+        width: 311
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0255700d5bd7cf700800000000000000
+      internalID: 575473072229274912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_94
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 479
+        width: 373
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ab190a1c1cd54b0800000000000000
+      internalID: -5449986936681678307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_95
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 453
+        width: 316
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5139305e3b3c0f9f0800000000000000
+      internalID: -436633986446159083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_96
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 201
+        width: 348
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12718e526b7c76c00800000000000000
+      internalID: 893902636190275361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_97
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 481
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a86022bd919127a0800000000000000
+      internalID: -6403677088659773274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_98
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 471
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcd48af0a296dd10800000000000000
+      internalID: 2150067092211424499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_99
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 195
+        width: 422
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e8b19bb144b5370800000000000000
+      internalID: 8312312423102778916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_100
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 463
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128141b6cbcf8f660800000000000000
+      internalID: 7419958272273422369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_101
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1d4586ee0502a50800000000000000
+      internalID: 6494279647551082916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_102
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 189
+        width: 370
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf74ee53be230d30800000000000000
+      internalID: 4396409009169792967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_103
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 401
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c97074c176854830800000000000000
+      internalID: 4054794862702131650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_104
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 211
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013ba4bc89183b170800000000000000
+      internalID: 8193034640362746640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_105
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 0
+        width: 415
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affba65ff8157c360800000000000000
+      internalID: 7189805008859873274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_106
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 0
+        width: 410
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b11fb5d5f0e7220800000000000000
+      internalID: 2485440938003995479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_107
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 0
+        width: 409
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 491407c6956b76080800000000000000
+      internalID: -9194179619065937516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_108
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 0
+        width: 369
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459c1dd7ebfb14470800000000000000
+      internalID: 8377187606761425236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_109
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 187
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8beb5410510f9f0800000000000000
+      internalID: -436826068645660499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Slab Fly Large Cage Cln_atlas0_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 89
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0993cafefc1213f90800000000000000
+      internalID: -6975757170857199216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Slab Fly Large Cage Cln_atlas0_0: -8445276470428279583
+      Slab Fly Large Cage Cln_atlas0_1: 4932631829471190585
+      Slab Fly Large Cage Cln_atlas0_10: -2157400266850893588
+      Slab Fly Large Cage Cln_atlas0_100: 7419958272273422369
+      Slab Fly Large Cage Cln_atlas0_101: 6494279647551082916
+      Slab Fly Large Cage Cln_atlas0_102: 4396409009169792967
+      Slab Fly Large Cage Cln_atlas0_103: 4054794862702131650
+      Slab Fly Large Cage Cln_atlas0_104: 8193034640362746640
+      Slab Fly Large Cage Cln_atlas0_105: 7189805008859873274
+      Slab Fly Large Cage Cln_atlas0_106: 2485440938003995479
+      Slab Fly Large Cage Cln_atlas0_107: -9194179619065937516
+      Slab Fly Large Cage Cln_atlas0_108: 8377187606761425236
+      Slab Fly Large Cage Cln_atlas0_109: -436826068645660499
+      Slab Fly Large Cage Cln_atlas0_11: 7422506888149141679
+      Slab Fly Large Cage Cln_atlas0_110: -6975757170857199216
+      Slab Fly Large Cage Cln_atlas0_12: -7810562359193954211
+      Slab Fly Large Cage Cln_atlas0_13: -3714635076985589117
+      Slab Fly Large Cage Cln_atlas0_14: 9098626820301284295
+      Slab Fly Large Cage Cln_atlas0_15: -4629622490486929889
+      Slab Fly Large Cage Cln_atlas0_16: 1678924384912462135
+      Slab Fly Large Cage Cln_atlas0_17: 573729564278912549
+      Slab Fly Large Cage Cln_atlas0_18: 1940089849266381046
+      Slab Fly Large Cage Cln_atlas0_19: 3167149000852148572
+      Slab Fly Large Cage Cln_atlas0_2: 1466060395540532725
+      Slab Fly Large Cage Cln_atlas0_20: 1772635963470728536
+      Slab Fly Large Cage Cln_atlas0_21: -8506035778963467451
+      Slab Fly Large Cage Cln_atlas0_22: -6848540493299652651
+      Slab Fly Large Cage Cln_atlas0_23: 6452873664663453027
+      Slab Fly Large Cage Cln_atlas0_24: -850040122035263989
+      Slab Fly Large Cage Cln_atlas0_25: -35013799374852091
+      Slab Fly Large Cage Cln_atlas0_26: -6000722630690599528
+      Slab Fly Large Cage Cln_atlas0_27: 3757690074939707376
+      Slab Fly Large Cage Cln_atlas0_28: -6135292403768018652
+      Slab Fly Large Cage Cln_atlas0_29: 5616014718909605644
+      Slab Fly Large Cage Cln_atlas0_3: 2577155895876184410
+      Slab Fly Large Cage Cln_atlas0_30: 4019876976466042726
+      Slab Fly Large Cage Cln_atlas0_31: 8641636659620207546
+      Slab Fly Large Cage Cln_atlas0_32: -5136112220004601017
+      Slab Fly Large Cage Cln_atlas0_33: 7183595631909233176
+      Slab Fly Large Cage Cln_atlas0_34: -8513402082053937005
+      Slab Fly Large Cage Cln_atlas0_35: 3483635549776438676
+      Slab Fly Large Cage Cln_atlas0_36: 7387668180662425201
+      Slab Fly Large Cage Cln_atlas0_37: 4705868930572636695
+      Slab Fly Large Cage Cln_atlas0_38: -3396150967542782786
+      Slab Fly Large Cage Cln_atlas0_39: -6580350530700680468
+      Slab Fly Large Cage Cln_atlas0_4: 9037305333389517582
+      Slab Fly Large Cage Cln_atlas0_40: -5123922367957330184
+      Slab Fly Large Cage Cln_atlas0_41: 3344802264260041928
+      Slab Fly Large Cage Cln_atlas0_42: 5137201585444787152
+      Slab Fly Large Cage Cln_atlas0_43: 2650322643464495480
+      Slab Fly Large Cage Cln_atlas0_44: 973309924534683083
+      Slab Fly Large Cage Cln_atlas0_45: -3482259903395397432
+      Slab Fly Large Cage Cln_atlas0_46: -2181805353077148338
+      Slab Fly Large Cage Cln_atlas0_47: 5181488653881385995
+      Slab Fly Large Cage Cln_atlas0_48: 8759494706939839339
+      Slab Fly Large Cage Cln_atlas0_49: 5203896527560962880
+      Slab Fly Large Cage Cln_atlas0_5: -1261784102127875852
+      Slab Fly Large Cage Cln_atlas0_50: -7082916859560713957
+      Slab Fly Large Cage Cln_atlas0_51: -2224688455796735721
+      Slab Fly Large Cage Cln_atlas0_52: -7090279568479311597
+      Slab Fly Large Cage Cln_atlas0_53: -186447809112400266
+      Slab Fly Large Cage Cln_atlas0_54: 1859823342643801014
+      Slab Fly Large Cage Cln_atlas0_55: -6278406250152142663
+      Slab Fly Large Cage Cln_atlas0_56: -163927439893923094
+      Slab Fly Large Cage Cln_atlas0_57: 3324939339999641657
+      Slab Fly Large Cage Cln_atlas0_58: -8461622254646937502
+      Slab Fly Large Cage Cln_atlas0_59: 7935761140222098317
+      Slab Fly Large Cage Cln_atlas0_6: 7782691429296551432
+      Slab Fly Large Cage Cln_atlas0_60: -5816751508890071703
+      Slab Fly Large Cage Cln_atlas0_61: 3953679877968399087
+      Slab Fly Large Cage Cln_atlas0_62: 2261169888569785370
+      Slab Fly Large Cage Cln_atlas0_63: 5286202946002742799
+      Slab Fly Large Cage Cln_atlas0_64: -5943571150937214536
+      Slab Fly Large Cage Cln_atlas0_65: 5414162630182813814
+      Slab Fly Large Cage Cln_atlas0_66: -4272842229458378918
+      Slab Fly Large Cage Cln_atlas0_67: 2740321956051053863
+      Slab Fly Large Cage Cln_atlas0_68: 7959918745308863841
+      Slab Fly Large Cage Cln_atlas0_69: -1264090517140349316
+      Slab Fly Large Cage Cln_atlas0_7: 2075960737856686715
+      Slab Fly Large Cage Cln_atlas0_70: -4103931154233598076
+      Slab Fly Large Cage Cln_atlas0_71: 3824285064623196267
+      Slab Fly Large Cage Cln_atlas0_72: -1408881604151494812
+      Slab Fly Large Cage Cln_atlas0_73: -8949117899307257342
+      Slab Fly Large Cage Cln_atlas0_74: 4656447818300106661
+      Slab Fly Large Cage Cln_atlas0_75: -2043327722974759634
+      Slab Fly Large Cage Cln_atlas0_76: 3495373332260554646
+      Slab Fly Large Cage Cln_atlas0_77: -8817831145259632069
+      Slab Fly Large Cage Cln_atlas0_78: -7292114790043204023
+      Slab Fly Large Cage Cln_atlas0_79: -4919376651693746265
+      Slab Fly Large Cage Cln_atlas0_8: -6015535080115143399
+      Slab Fly Large Cage Cln_atlas0_80: 2975299006376165966
+      Slab Fly Large Cage Cln_atlas0_81: 6702635240522497367
+      Slab Fly Large Cage Cln_atlas0_82: 1954423815469747189
+      Slab Fly Large Cage Cln_atlas0_83: 3030422377578487901
+      Slab Fly Large Cage Cln_atlas0_84: 7977234471489739291
+      Slab Fly Large Cage Cln_atlas0_85: 2983763137981486362
+      Slab Fly Large Cage Cln_atlas0_86: -135585110545035163
+      Slab Fly Large Cage Cln_atlas0_87: -2146019117688304331
+      Slab Fly Large Cage Cln_atlas0_88: -2593203533794730097
+      Slab Fly Large Cage Cln_atlas0_89: 5240910417904360654
+      Slab Fly Large Cage Cln_atlas0_9: 6605386845085308616
+      Slab Fly Large Cage Cln_atlas0_90: -7273501833710276729
+      Slab Fly Large Cage Cln_atlas0_91: 3205584942988265409
+      Slab Fly Large Cage Cln_atlas0_92: -1508008503596135419
+      Slab Fly Large Cage Cln_atlas0_93: 575473072229274912
+      Slab Fly Large Cage Cln_atlas0_94: -5449986936681678307
+      Slab Fly Large Cage Cln_atlas0_95: -436633986446159083
+      Slab Fly Large Cage Cln_atlas0_96: 893902636190275361
+      Slab Fly Large Cage Cln_atlas0_97: -6403677088659773274
+      Slab Fly Large Cage Cln_atlas0_98: 2150067092211424499
+      Slab Fly Large Cage Cln_atlas0_99: 8312312423102778916
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

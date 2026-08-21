@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: d36bb61584788b14ab329f4606ecc4e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1456163542625455383
+    second: Spinner Cln_atlas1_0
+  - first:
+      213: 5098381421256320925
+    second: Spinner Cln_atlas1_1
+  - first:
+      213: 7468891431863561895
+    second: Spinner Cln_atlas1_2
+  - first:
+      213: 2339310296380169310
+    second: Spinner Cln_atlas1_3
+  - first:
+      213: -1339323720512411300
+    second: Spinner Cln_atlas1_4
+  - first:
+      213: 3002689795500770238
+    second: Spinner Cln_atlas1_5
+  - first:
+      213: 115235744643469292
+    second: Spinner Cln_atlas1_6
+  - first:
+      213: -6244477587846756656
+    second: Spinner Cln_atlas1_7
+  - first:
+      213: -4892843283112221291
+    second: Spinner Cln_atlas1_8
+  - first:
+      213: -749347866374096387
+    second: Spinner Cln_atlas1_9
+  - first:
+      213: -8061509946984373870
+    second: Spinner Cln_atlas1_10
+  - first:
+      213: 925380602352245103
+    second: Spinner Cln_atlas1_11
+  - first:
+      213: -2057206448078820523
+    second: Spinner Cln_atlas1_12
+  - first:
+      213: 5607294073024665772
+    second: Spinner Cln_atlas1_13
+  - first:
+      213: 4804371797089945999
+    second: Spinner Cln_atlas1_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 937
+        width: 217
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d8015e605553410800000000000000
+      internalID: 1456163542625455383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 941
+        width: 311
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d972f67e3e611c640800000000000000
+      internalID: 5098381421256320925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_2
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 740
+        width: 285
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aeaf267f25d6a760800000000000000
+      internalID: 7468891431863561895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_3
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 714
+        width: 267
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c57230256e67020800000000000000
+      internalID: 2339310296380169310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 699
+        width: 265
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c596a971c24c96de0800000000000000
+      internalID: -1339323720512411300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_5
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 920
+        width: 29
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb38387c572bba920800000000000000
+      internalID: 3002689795500770238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 466
+        width: 303
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefc6e89c46699100800000000000000
+      internalID: 115235744643469292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_7
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 510
+        width: 291
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d68180f7b82759a0800000000000000
+      internalID: -6244477587846756656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_8
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 463
+        width: 270
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595a07815f0291cb0800000000000000
+      internalID: -4892843283112221291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 239
+        width: 343
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df93393f518c995f0800000000000000
+      internalID: -749347866374096387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_10
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 269
+        width: 292
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291e7b83a63cf1090800000000000000
+      internalID: -8061509946984373870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_11
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 231
+        width: 319
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f691e3541cc97dc00800000000000000
+      internalID: 925380602352245103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 343
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b6e9092a55373e0800000000000000
+      internalID: -2057206448078820523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_13
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 303
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8d9cd204c11dd40800000000000000
+      internalID: 5607294073024665772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spinner Cln_atlas1_14
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 2
+        width: 332
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89837ed1be8ca240800000000000000
+      internalID: 4804371797089945999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spinner Cln_atlas1_0: 1456163542625455383
+      Spinner Cln_atlas1_1: 5098381421256320925
+      Spinner Cln_atlas1_10: -8061509946984373870
+      Spinner Cln_atlas1_11: 925380602352245103
+      Spinner Cln_atlas1_12: -2057206448078820523
+      Spinner Cln_atlas1_13: 5607294073024665772
+      Spinner Cln_atlas1_14: 4804371797089945999
+      Spinner Cln_atlas1_2: 7468891431863561895
+      Spinner Cln_atlas1_3: 2339310296380169310
+      Spinner Cln_atlas1_4: -1339323720512411300
+      Spinner Cln_atlas1_5: 3002689795500770238
+      Spinner Cln_atlas1_6: 115235744643469292
+      Spinner Cln_atlas1_7: -6244477587846756656
+      Spinner Cln_atlas1_8: -4892843283112221291
+      Spinner Cln_atlas1_9: -749347866374096387
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

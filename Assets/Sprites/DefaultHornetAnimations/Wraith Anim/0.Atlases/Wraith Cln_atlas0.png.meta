@@ -1,0 +1,1755 @@
+fileFormatVersion: 2
+guid: 7db9a30c4a0f32346a5e8f9bd934cda8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5310608154460170523
+    second: Wraith Cln_atlas0_0
+  - first:
+      213: 6041529914615689220
+    second: Wraith Cln_atlas0_1
+  - first:
+      213: 5756315541701568782
+    second: Wraith Cln_atlas0_2
+  - first:
+      213: 6936332557800490232
+    second: Wraith Cln_atlas0_3
+  - first:
+      213: -8528925819734393492
+    second: Wraith Cln_atlas0_4
+  - first:
+      213: -5069321945188212639
+    second: Wraith Cln_atlas0_5
+  - first:
+      213: -6869025557247050261
+    second: Wraith Cln_atlas0_6
+  - first:
+      213: 2326324886907957887
+    second: Wraith Cln_atlas0_7
+  - first:
+      213: 2031417224687109423
+    second: Wraith Cln_atlas0_8
+  - first:
+      213: -2172154374656941326
+    second: Wraith Cln_atlas0_9
+  - first:
+      213: -3548928197234368152
+    second: Wraith Cln_atlas0_10
+  - first:
+      213: 3709312872125576272
+    second: Wraith Cln_atlas0_11
+  - first:
+      213: 12505380453547323
+    second: Wraith Cln_atlas0_12
+  - first:
+      213: 1555441206028117410
+    second: Wraith Cln_atlas0_13
+  - first:
+      213: -1590288364414942016
+    second: Wraith Cln_atlas0_14
+  - first:
+      213: -5903957189985491267
+    second: Wraith Cln_atlas0_15
+  - first:
+      213: -4990385361052040173
+    second: Wraith Cln_atlas0_16
+  - first:
+      213: -1128308932397343667
+    second: Wraith Cln_atlas0_17
+  - first:
+      213: -666524221014299188
+    second: Wraith Cln_atlas0_18
+  - first:
+      213: 2249474837017222150
+    second: Wraith Cln_atlas0_19
+  - first:
+      213: -5711688871563734901
+    second: Wraith Cln_atlas0_20
+  - first:
+      213: -6608253415719929130
+    second: Wraith Cln_atlas0_21
+  - first:
+      213: 8670736247591125759
+    second: Wraith Cln_atlas0_22
+  - first:
+      213: -3181200682500392863
+    second: Wraith Cln_atlas0_23
+  - first:
+      213: 4311392092468581472
+    second: Wraith Cln_atlas0_24
+  - first:
+      213: -7112571871918874121
+    second: Wraith Cln_atlas0_25
+  - first:
+      213: 5928834957107453954
+    second: Wraith Cln_atlas0_26
+  - first:
+      213: 6117089594448335393
+    second: Wraith Cln_atlas0_27
+  - first:
+      213: -285723490914301760
+    second: Wraith Cln_atlas0_28
+  - first:
+      213: -3166487452515657150
+    second: Wraith Cln_atlas0_29
+  - first:
+      213: -1277933182708215837
+    second: Wraith Cln_atlas0_30
+  - first:
+      213: -1186387779791640136
+    second: Wraith Cln_atlas0_31
+  - first:
+      213: -6264455287733168989
+    second: Wraith Cln_atlas0_32
+  - first:
+      213: 3051609307506521555
+    second: Wraith Cln_atlas0_33
+  - first:
+      213: -3837533215315240170
+    second: Wraith Cln_atlas0_34
+  - first:
+      213: -111886418627889977
+    second: Wraith Cln_atlas0_35
+  - first:
+      213: 6980507391095612842
+    second: Wraith Cln_atlas0_36
+  - first:
+      213: 1857803490278192045
+    second: Wraith Cln_atlas0_37
+  - first:
+      213: 7025638985147694310
+    second: Wraith Cln_atlas0_38
+  - first:
+      213: 1825750129724748286
+    second: Wraith Cln_atlas0_39
+  - first:
+      213: 6620568328363288287
+    second: Wraith Cln_atlas0_40
+  - first:
+      213: -7635566856415112749
+    second: Wraith Cln_atlas0_41
+  - first:
+      213: -1759769222474219866
+    second: Wraith Cln_atlas0_42
+  - first:
+      213: 7943968747074281909
+    second: Wraith Cln_atlas0_43
+  - first:
+      213: 5131548228804884056
+    second: Wraith Cln_atlas0_44
+  - first:
+      213: -7263070533293155391
+    second: Wraith Cln_atlas0_45
+  - first:
+      213: -1573933695537208693
+    second: Wraith Cln_atlas0_46
+  - first:
+      213: -4276052762706816481
+    second: Wraith Cln_atlas0_47
+  - first:
+      213: 2359915469378663472
+    second: Wraith Cln_atlas0_48
+  - first:
+      213: -4641212662572191980
+    second: Wraith Cln_atlas0_49
+  - first:
+      213: -3286596009848254340
+    second: Wraith Cln_atlas0_50
+  - first:
+      213: 9202945167654381650
+    second: Wraith Cln_atlas0_51
+  - first:
+      213: 8330115861965064384
+    second: Wraith Cln_atlas0_52
+  - first:
+      213: 3564050450464014616
+    second: Wraith Cln_atlas0_53
+  - first:
+      213: 5521486678389992964
+    second: Wraith Cln_atlas0_54
+  - first:
+      213: 57662066486364862
+    second: Wraith Cln_atlas0_55
+  - first:
+      213: -6389040242414501153
+    second: Wraith Cln_atlas0_56
+  - first:
+      213: -4333210784096455953
+    second: Wraith Cln_atlas0_57
+  - first:
+      213: -2419547125264587681
+    second: Wraith Cln_atlas0_58
+  - first:
+      213: 2735482168600943501
+    second: Wraith Cln_atlas0_59
+  - first:
+      213: -5594544594714108030
+    second: Wraith Cln_atlas0_60
+  - first:
+      213: 6696779457049014817
+    second: Wraith Cln_atlas0_61
+  - first:
+      213: 6438594972310772230
+    second: Wraith Cln_atlas0_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1188
+        width: 114
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6db14350eec46b0800000000000000
+      internalID: -5310608154460170523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_1
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 1199
+        width: 114
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400709ca273d7d350800000000000000
+      internalID: 6041529914615689220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_2
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 1199
+        width: 110
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09ae26ac7a82ef40800000000000000
+      internalID: 5756315541701568782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_3
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 1227
+        width: 114
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4cca706bdc24060800000000000000
+      internalID: 6936332557800490232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_4
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 1291
+        width: 120
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6df217b72b23a980800000000000000
+      internalID: -8528925819734393492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_5
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1321
+        width: 247
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160e6fc9c8626a9b0800000000000000
+      internalID: -5069321945188212639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_6
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1142
+        width: 266
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedb53b36a15ca0a0800000000000000
+      internalID: -6869025557247050261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_7
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 931
+        width: 117
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72bc44c824c84020800000000000000
+      internalID: 2326324886907957887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_8
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 986
+        width: 126
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25c514f33b013c10800000000000000
+      internalID: 2031417224687109423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_9
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1289
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f22345da15fad1e0800000000000000
+      internalID: -2172154374656941326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_10
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 906
+        width: 121
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8616a7e8b9cafbec0800000000000000
+      internalID: -3548928197234368152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_11
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 908
+        width: 126
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05434d787602a7330800000000000000
+      internalID: 3709312872125576272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_12
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1213
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3df6b7c39d6c2000800000000000000
+      internalID: 12505380453547323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 876
+        width: 142
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5af4a2989069510800000000000000
+      internalID: 1555441206028117410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_14
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 931
+        width: 156
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c44c9488292ee9e0800000000000000
+      internalID: -1590288364414942016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_15
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 907
+        width: 254
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db62dc9573ee01ea0800000000000000
+      internalID: -5903957189985491267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_16
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 1027
+        width: 238
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3140f2e44f69ebab0800000000000000
+      internalID: -4990385361052040173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_17
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 835
+        width: 266
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c5e8701017750f0800000000000000
+      internalID: -1128308932397343667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_18
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 906
+        width: 153
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdaf3c90c700c6f0800000000000000
+      internalID: -666524221014299188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_19
+      rect:
+        serializedVersion: 2
+        x: 1752
+        y: 1003
+        width: 287
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c579f227db73f10800000000000000
+      internalID: 2249474837017222150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_20
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 823
+        width: 268
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8054eeab310cb0b0800000000000000
+      internalID: -5711688871563734901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_21
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 575
+        width: 118
+        height: 413
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da704ac784ca44a0800000000000000
+      internalID: -6608253415719929130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_22
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 691
+        width: 193
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2c5ca7da4a45870800000000000000
+      internalID: 8670736247591125759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_23
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 976
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168755085da1ad3d0800000000000000
+      internalID: -3181200682500392863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 585
+        width: 176
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064940fe34425db30800000000000000
+      internalID: 4311392092468581472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_25
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 759
+        width: 266
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f127d601911b4d90800000000000000
+      internalID: -7112571871918874121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_26
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 579
+        width: 285
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200ee4e2bf3774250800000000000000
+      internalID: 5928834957107453954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_27
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 639
+        width: 257
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122d450939444e450800000000000000
+      internalID: 6117089594448335393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_28
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 734
+        width: 266
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c88114bff7e80cf0800000000000000
+      internalID: -285723490914301760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_29
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 660
+        width: 289
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a921f40706e04d0800000000000000
+      internalID: -3166487452515657150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_30
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 719
+        width: 267
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef0ef58a8ed34ee0800000000000000
+      internalID: -1277933182708215837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_31
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 544
+        width: 271
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9a7ab999a198fe0800000000000000
+      internalID: -1186387779791640136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_32
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 502
+        width: 257
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4d8573b1f2019a0800000000000000
+      internalID: -6264455287733168989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_33
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 276
+        width: 129
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5b33f3f7e795a20800000000000000
+      internalID: 3051609307506521555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_34
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 667
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b5f5f6fd75ebac0800000000000000
+      internalID: -3837533215315240170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 390
+        width: 265
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c47e7225ef727ef0800000000000000
+      internalID: -111886418627889977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_36
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 411
+        width: 259
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa52e36ec7ebfd060800000000000000
+      internalID: 6980507391095612842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_37
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 457
+        width: 276
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3338c6e6e38c910800000000000000
+      internalID: 1857803490278192045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_38
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 572
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec3dddfe65108160800000000000000
+      internalID: 7025638985147694310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_39
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 210
+        width: 385
+        height: 452
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1fddad11e565910800000000000000
+      internalID: 1825750129724748286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_40
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 211
+        width: 212
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6ab4f31dbf0eb50800000000000000
+      internalID: 6620568328363288287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_41
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 527
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d191a82664090690800000000000000
+      internalID: -7635566856415112749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_42
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 515
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae32cf373b0497e0800000000000000
+      internalID: -1759769222474219866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_43
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 479
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1ea2c8c75ae3e60800000000000000
+      internalID: 7943968747074281909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_44
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 273
+        width: 284
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85633bd0debe63740800000000000000
+      internalID: 5131548228804884056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_45
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 216
+        width: 282
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb5474d4d3643b90800000000000000
+      internalID: -7263070533293155391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_46
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 431
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82ac7994a3482ae0800000000000000
+      internalID: -1573933695537208693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 214
+        width: 299
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f125806faa868a4c0800000000000000
+      internalID: -4276052762706816481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_48
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 214
+        width: 268
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034b344bd9a10c020800000000000000
+      internalID: 2359915469378663472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_49
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 334
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fe6507ca9179fb0800000000000000
+      internalID: -4641212662572191980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_50
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 223
+        width: 334
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7057c8975aa362d0800000000000000
+      internalID: -3286596009848254340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_51
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 329
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258ef65eedd67bf70800000000000000
+      internalID: 9202945167654381650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_52
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 291
+        width: 10
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8464add348a9370800000000000000
+      internalID: 8330115861965064384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_53
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 272
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8118a75600d067130800000000000000
+      internalID: 3564050450464014616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_54
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 269
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eac7141e240ac40800000000000000
+      internalID: 5521486678389992964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_55
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 0
+        width: 283
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba4fed085bdcc000800000000000000
+      internalID: 57662066486364862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 198
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2453700c19557a0800000000000000
+      internalID: -6389040242414501153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_57
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 0
+        width: 317
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2f90d00c75dd3c0800000000000000
+      internalID: -4333210784096455953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_58
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 211
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54694975ba0c6ed0800000000000000
+      internalID: -2419547125264587681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_59
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 211
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bdfd40a8266f520800000000000000
+      internalID: 2735482168600943501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_60
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 0
+        width: 698
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fdbff055f2c52b0800000000000000
+      internalID: -5594544594714108030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_61
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 145
+        width: 108
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1223a846f6dbfec50800000000000000
+      internalID: 6696779457049014817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith Cln_atlas0_62
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 6
+        width: 124
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a1331a30c7a5950800000000000000
+      internalID: 6438594972310772230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wraith Cln_atlas0_0: -5310608154460170523
+      Wraith Cln_atlas0_1: 6041529914615689220
+      Wraith Cln_atlas0_10: -3548928197234368152
+      Wraith Cln_atlas0_11: 3709312872125576272
+      Wraith Cln_atlas0_12: 12505380453547323
+      Wraith Cln_atlas0_13: 1555441206028117410
+      Wraith Cln_atlas0_14: -1590288364414942016
+      Wraith Cln_atlas0_15: -5903957189985491267
+      Wraith Cln_atlas0_16: -4990385361052040173
+      Wraith Cln_atlas0_17: -1128308932397343667
+      Wraith Cln_atlas0_18: -666524221014299188
+      Wraith Cln_atlas0_19: 2249474837017222150
+      Wraith Cln_atlas0_2: 5756315541701568782
+      Wraith Cln_atlas0_20: -5711688871563734901
+      Wraith Cln_atlas0_21: -6608253415719929130
+      Wraith Cln_atlas0_22: 8670736247591125759
+      Wraith Cln_atlas0_23: -3181200682500392863
+      Wraith Cln_atlas0_24: 4311392092468581472
+      Wraith Cln_atlas0_25: -7112571871918874121
+      Wraith Cln_atlas0_26: 5928834957107453954
+      Wraith Cln_atlas0_27: 6117089594448335393
+      Wraith Cln_atlas0_28: -285723490914301760
+      Wraith Cln_atlas0_29: -3166487452515657150
+      Wraith Cln_atlas0_3: 6936332557800490232
+      Wraith Cln_atlas0_30: -1277933182708215837
+      Wraith Cln_atlas0_31: -1186387779791640136
+      Wraith Cln_atlas0_32: -6264455287733168989
+      Wraith Cln_atlas0_33: 3051609307506521555
+      Wraith Cln_atlas0_34: -3837533215315240170
+      Wraith Cln_atlas0_35: -111886418627889977
+      Wraith Cln_atlas0_36: 6980507391095612842
+      Wraith Cln_atlas0_37: 1857803490278192045
+      Wraith Cln_atlas0_38: 7025638985147694310
+      Wraith Cln_atlas0_39: 1825750129724748286
+      Wraith Cln_atlas0_4: -8528925819734393492
+      Wraith Cln_atlas0_40: 6620568328363288287
+      Wraith Cln_atlas0_41: -7635566856415112749
+      Wraith Cln_atlas0_42: -1759769222474219866
+      Wraith Cln_atlas0_43: 7943968747074281909
+      Wraith Cln_atlas0_44: 5131548228804884056
+      Wraith Cln_atlas0_45: -7263070533293155391
+      Wraith Cln_atlas0_46: -1573933695537208693
+      Wraith Cln_atlas0_47: -4276052762706816481
+      Wraith Cln_atlas0_48: 2359915469378663472
+      Wraith Cln_atlas0_49: -4641212662572191980
+      Wraith Cln_atlas0_5: -5069321945188212639
+      Wraith Cln_atlas0_50: -3286596009848254340
+      Wraith Cln_atlas0_51: 9202945167654381650
+      Wraith Cln_atlas0_52: 8330115861965064384
+      Wraith Cln_atlas0_53: 3564050450464014616
+      Wraith Cln_atlas0_54: 5521486678389992964
+      Wraith Cln_atlas0_55: 57662066486364862
+      Wraith Cln_atlas0_56: -6389040242414501153
+      Wraith Cln_atlas0_57: -4333210784096455953
+      Wraith Cln_atlas0_58: -2419547125264587681
+      Wraith Cln_atlas0_59: 2735482168600943501
+      Wraith Cln_atlas0_6: -6869025557247050261
+      Wraith Cln_atlas0_60: -5594544594714108030
+      Wraith Cln_atlas0_61: 6696779457049014817
+      Wraith Cln_atlas0_62: 6438594972310772230
+      Wraith Cln_atlas0_7: 2326324886907957887
+      Wraith Cln_atlas0_8: 2031417224687109423
+      Wraith Cln_atlas0_9: -2172154374656941326
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
