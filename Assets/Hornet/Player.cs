@@ -76,7 +76,6 @@ public class Player : MonoBehaviour
     [SerializeField]private bool isTouchingWall;
     private bool isWallSliding;
     private bool isWallJumping;
-    private bool InAir;
     private bool canDoubleJump = true;
     private bool canAirDash = true;
     private bool isDashing;
@@ -99,7 +98,7 @@ public class Player : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
 
-        InAir = !isGrounded;
+        
         AirDashesLeft = MaxAirDashes;
 
         if (cameramanager.instance != null)
@@ -311,6 +310,7 @@ public class Player : MonoBehaviour
         if(vertical > 0)
         {
             anim.SetTrigger("UpSlash");
+            
             return;
         }
         if(vertical < 0 && !isGrounded)
@@ -323,15 +323,46 @@ public class Player : MonoBehaviour
         if (attackCount == 1 || attackCount == 2)
         {
             anim.SetTrigger("AltSlash");
+            
 
         }
         else if  (attackCount == 3)
         {
             anim.SetTrigger("Slash");
+            
             attackCount = 0;
 
 
         }
+    }
+
+    public void UpSlash()
+    {
+      GameObject obj = Instantiate(UpSlashEffect, UpAttackPoint.position, UpAttackPoint.rotation);
+        obj.transform.localScale = new Vector3(Mathf.Abs(obj.transform.localScale.x) * transform.localScale.x, obj.transform.localScale.y, obj.transform.localScale.z);
+        Destroy(obj, 0.1f);
+    }
+
+   public void Slash()
+    {
+        GameObject obj = Instantiate(SlashEffect, AttackPoint.position, AttackPoint.rotation);
+        obj.transform.localScale = new Vector3(Mathf.Abs(obj.transform.localScale.x) * transform.localScale.x, obj.transform.localScale.y, obj.transform.localScale.z);
+        Destroy(obj, 0.1f);
+    }
+
+    public void SlashAlt()
+    {
+        GameObject obj = Instantiate(SlashAltEffect, AttackPoint.position, AttackPoint.rotation);
+        obj.transform.localScale = new Vector3(Mathf.Abs(obj.transform.localScale.x) * transform.localScale.x, obj.transform.localScale.y, obj.transform.localScale.z);
+
+        Destroy(obj, 0.2f);
+    }
+
+    public void DownSlash()
+    {
+        GameObject obj = Instantiate(DownSlashEffect, DownAttackPoint.position, DownAttackPoint.rotation);
+        obj.transform.localScale = new Vector3(Mathf.Abs(obj.transform.localScale.x) * transform.localScale.x, obj.transform.localScale.y, obj.transform.localScale.z);
+        Destroy(obj, 0.3f);
     }
 
     public void EndAttack()

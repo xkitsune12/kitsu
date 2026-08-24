@@ -68,11 +68,11 @@ public class Muckroach : MonoBehaviour
         }
 
         
-        if (isTouchingWall && heightDifference > maxVerticalReach)
+        if (isTouchingWall && !isGrounded && heightDifference > maxVerticalReach)
         {
             currentState = State.WallClimb;
         }
-        else if (!isTouchingWall && heightDifference > maxVerticalReach && isGrounded)
+        else if (heightDifference > maxVerticalReach && isGrounded)
         {
             currentState = State.Provoke;
         }
@@ -91,8 +91,7 @@ public class Muckroach : MonoBehaviour
             case State.WallClimb:
                 rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
                 FacePlayer();
-                anim.SetBool("IsWallClimbing", true);
-                anim.SetBool("IsMoving", false);
+                anim.SetBool("IsMoving", true);
                 ClimbWall();
                 break;
 
@@ -124,7 +123,7 @@ public class Muckroach : MonoBehaviour
         float directionToPlayer = Mathf.Sign(player.position.x - transform.position.x);
         float moveDir = (currentDist < targetLungeDistance) ? -directionToPlayer : directionToPlayer;
         rb.linearVelocity = new Vector2(moveDir * moveSpeed, rb.linearVelocity.y);
-        anim.SetBool("LungeCharge", false);
+        anim.SetBool("LungeCharge", true);
         anim.SetBool("IsMoving", true);
     }
 

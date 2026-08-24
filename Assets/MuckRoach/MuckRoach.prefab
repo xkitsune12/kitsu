@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &4091883177769052737
+--- !u!1 &35692153608613566
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,30 +8,30 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7278143632695657760}
+  - component: {fileID: 8413581758067861300}
   m_Layer: 7
-  m_Name: WallCheck
+  m_Name: GroundCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &7278143632695657760
+--- !u!4 &8413581758067861300
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4091883177769052737}
+  m_GameObject: {fileID: 35692153608613566}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.44, y: -0.21, z: 0}
+  m_LocalPosition: {x: -0.27, y: -0.42, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1827585577608558009}
+  m_Father: {fileID: 8129555046985363921}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &7168091327087396670
+--- !u!1 &790158864940893014
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -39,12 +39,12 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1827585577608558009}
-  - component: {fileID: 8060503898183020772}
-  - component: {fileID: 4026285592530487250}
-  - component: {fileID: 78548271111197034}
-  - component: {fileID: 3742675752020379007}
-  - component: {fileID: 8777278523378609945}
+  - component: {fileID: 8129555046985363921}
+  - component: {fileID: 455340538375074956}
+  - component: {fileID: 6804135510374237114}
+  - component: {fileID: 7537362648602121474}
+  - component: {fileID: 6520578513258627351}
+  - component: {fileID: 9067568137690884892}
   m_Layer: 7
   m_Name: MuckRoach
   m_TagString: Untagged
@@ -52,31 +52,31 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1827585577608558009
+--- !u!4 &8129555046985363921
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7168091327087396670}
+  m_GameObject: {fileID: 790158864940893014}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -165.47, y: 151.04, z: 0}
+  m_LocalPosition: {x: -162.91, y: 150.81, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 7278143632695657760}
-  - {fileID: 2111647610222715740}
+  - {fileID: 904151823176122696}
+  - {fileID: 8413581758067861300}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &8060503898183020772
+--- !u!212 &455340538375074956
 SpriteRenderer:
   serializedVersion: 2
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7168091327087396670}
+  m_GameObject: {fileID: 790158864940893014}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -128,14 +128,14 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!95 &4026285592530487250
+--- !u!95 &6804135510374237114
 Animator:
   serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7168091327087396670}
+  m_GameObject: {fileID: 790158864940893014}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 9100000, guid: ce5de74b7060ef3499a89d338b93a5dd, type: 2}
@@ -150,14 +150,14 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!50 &78548271111197034
+--- !u!50 &7537362648602121474
 Rigidbody2D:
   serializedVersion: 5
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7168091327087396670}
+  m_GameObject: {fileID: 790158864940893014}
   m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
@@ -177,24 +177,24 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &3742675752020379007
+--- !u!114 &6520578513258627351
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7168091327087396670}
+  m_GameObject: {fileID: 790158864940893014}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 95498bb102684a74b8aa9deddd17bb84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Muckroach
   currentState: 0
-  rb: {fileID: 78548271111197034}
-  anim: {fileID: 4026285592530487250}
+  rb: {fileID: 7537362648602121474}
+  anim: {fileID: 6804135510374237114}
   player: {fileID: 0}
-  wallCheck: {fileID: 7278143632695657760}
-  groundCheck: {fileID: 2111647610222715740}
+  wallCheck: {fileID: 904151823176122696}
+  groundCheck: {fileID: 8413581758067861300}
   playerLayer:
     serializedVersion: 2
     m_Bits: 256
@@ -203,19 +203,19 @@ MonoBehaviour:
     m_Bits: 72
   aggroRange: 9.09
   targetLungeDistance: 6.02
-  maxVerticalReach: 2.5
+  maxVerticalReach: 2.14
   moveSpeed: 4.03
   fleeSpeed: 6
   lungeForce: {x: 7, y: 5}
   wallClimbSpeed: 5.02
   lungeCooldown: 2.39
---- !u!70 &8777278523378609945
-CapsuleCollider2D:
+--- !u!61 &9067568137690884892
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7168091327087396670}
+  m_GameObject: {fileID: 790158864940893014}
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
@@ -243,10 +243,19 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.0000000094984, y: 0.079678364}
-  m_Size: {x: 2.6800003, y: 1.090645}
-  m_Direction: 1
---- !u!1 &7634680588203190998
+  m_Offset: {x: -0.009300232, y: 0.11315155}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 2.68, y: 1.25}
+    newSize: {x: 2.68, y: 1.25}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 2.6813202, y: 1.0236969}
+  m_EdgeRadius: 0
+--- !u!1 &5855895894899420713
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -254,26 +263,26 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 2111647610222715740}
+  - component: {fileID: 904151823176122696}
   m_Layer: 7
-  m_Name: GroundCheck
+  m_Name: WallCheck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &2111647610222715740
+--- !u!4 &904151823176122696
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7634680588203190998}
+  m_GameObject: {fileID: 5855895894899420713}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.39, z: 0}
+  m_LocalPosition: {x: -0.72, y: -0.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1827585577608558009}
+  m_Father: {fileID: 8129555046985363921}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
