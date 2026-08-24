@@ -1,0 +1,848 @@
+fileFormatVersion: 2
+guid: f4a97283ef179484cab236d4469fecb0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1372123456867953538
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_0
+  - first:
+      213: -3519801022192426783
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_1
+  - first:
+      213: -2634827359932441776
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_2
+  - first:
+      213: -7473037040136918200
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_3
+  - first:
+      213: 1139951109578738182
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_4
+  - first:
+      213: -6082752119871662549
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_5
+  - first:
+      213: -816424554888411209
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_6
+  - first:
+      213: 6594288178467840279
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_7
+  - first:
+      213: 4846785226559383731
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_8
+  - first:
+      213: -1608962437715210122
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_9
+  - first:
+      213: 3393489177444021451
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_10
+  - first:
+      213: 4892222110921418510
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_11
+  - first:
+      213: 6966323065087221081
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_12
+  - first:
+      213: 5927229613553083188
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_13
+  - first:
+      213: -8449170435075247924
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_14
+  - first:
+      213: -2918296648061360684
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_15
+  - first:
+      213: -5304983708214117754
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_16
+  - first:
+      213: -5256889886537978180
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_17
+  - first:
+      213: -7507160835981191402
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_18
+  - first:
+      213: -6156389900361766425
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_19
+  - first:
+      213: 3750240322433931234
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_20
+  - first:
+      213: 2669287008745314864
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_21
+  - first:
+      213: 1727265086080507716
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_22
+  - first:
+      213: -3874697843049268026
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_23
+  - first:
+      213: -7126709121089185639
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_24
+  - first:
+      213: -9076943013952892495
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_25
+  - first:
+      213: 8083459904882060059
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_26
+  - first:
+      213: -4942303610870358599
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_27
+  - first:
+      213: -8215654400571015533
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_28
+  - first:
+      213: 4019057271662681032
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_29
+  - first:
+      213: -1339933831686003259
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_30
+  - first:
+      213: 477336056639292122
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_31
+  - first:
+      213: 5682588416397158018
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_32
+  - first:
+      213: 947667624976069337
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_33
+  - first:
+      213: 1075826327426231817
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_34
+  - first:
+      213: -7144962968901797136
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_35
+  - first:
+      213: -7409795066738467167
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_36
+  - first:
+      213: -8442076558678119864
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_37
+  - first:
+      213: -5349813154099252199
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_38
+  - first:
+      213: -216651060385634528
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_39
+  - first:
+      213: -5438102733997738682
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_40
+  - first:
+      213: -1830924165626063301
+    second: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 60
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_0
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1551
+        width: 115
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b6892a303ca0310800000000000000
+      internalID: 1372123456867953538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_1
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 1567
+        width: 93
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0e9287e97272fc0800000000000000
+      internalID: -3519801022192426783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_2
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 1579
+        width: 79
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b1fbed9763f6bd0800000000000000
+      internalID: -2634827359932441776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_6
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 1251
+        width: 119
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b748f3613a7ba4f0800000000000000
+      internalID: -816424554888411209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_7
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 1231
+        width: 229
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7112228092e938b50800000000000000
+      internalID: 6594288178467840279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_8
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1260
+        width: 103
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8eea3fb7d334340800000000000000
+      internalID: 4846785226559383731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_9
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 1297
+        width: 54
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670d9030031dba9e0800000000000000
+      internalID: -1608962437715210122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_10
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1285
+        width: 75
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4feaa6d68181f20800000000000000
+      internalID: 3393489177444021451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_13
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 961
+        width: 103
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433e1020eefb14250800000000000000
+      internalID: 5927229613553083188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_14
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 957
+        width: 112
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc07b9241448eba80800000000000000
+      internalID: -8449170435075247924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_15
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 979
+        width: 86
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5e61f09a02087d0800000000000000
+      internalID: -2918296648061360684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_17
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 1006
+        width: 13
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe6f891086cb07b0800000000000000
+      internalID: -5256889886537978180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_20
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 685
+        width: 76
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7550124b78b0430800000000000000
+      internalID: 3750240322433931234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_21
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 696
+        width: 63
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a54d754663b0520800000000000000
+      internalID: 2669287008745314864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_22
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 670
+        width: 93
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f53c0c17a78f710800000000000000
+      internalID: 1727265086080507716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_26
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 388
+        width: 68
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bab9a94f73e2070800000000000000
+      internalID: 8083459904882060059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_27
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 392
+        width: 27
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd11f52d09696bb0800000000000000
+      internalID: -4942303610870358599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_28
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 389
+        width: 37
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ef690e9d12cfd80800000000000000
+      internalID: -8215654400571015533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_29
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 359
+        width: 112
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb97617b4f86c730800000000000000
+      internalID: 4019057271662681032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_30
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 383
+        width: 79
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5e3d38749976de0800000000000000
+      internalID: -1339933831686003259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_32
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 51
+        width: 179
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2862a1c9e0c9cde40800000000000000
+      internalID: 5682588416397158018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_33
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 38
+        width: 227
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d236d71faac62d00800000000000000
+      internalID: 947667624976069337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_36
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 108
+        width: 51
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae9c9445ae1b2990800000000000000
+      internalID: -7409795066738467167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_38
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 89
+        width: 47
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914b337e745a1c5b0800000000000000
+      internalID: -5349813154099252199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-2048x2048-BC7-LongSaveIcon-25041853_39
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 41
+        width: 247
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027a089220d4efcf0800000000000000
+      internalID: -216651060385634528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f624c8f1615b9344e8878bfb982531f3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_0: 1372123456867953538
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_1: -3519801022192426783
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_10: 3393489177444021451
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_11: 4892222110921418510
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_12: 6966323065087221081
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_13: 5927229613553083188
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_14: -8449170435075247924
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_15: -2918296648061360684
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_16: -5304983708214117754
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_17: -5256889886537978180
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_18: -7507160835981191402
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_19: -6156389900361766425
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_2: -2634827359932441776
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_20: 3750240322433931234
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_21: 2669287008745314864
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_22: 1727265086080507716
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_23: -3874697843049268026
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_24: -7126709121089185639
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_25: -9076943013952892495
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_26: 8083459904882060059
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_27: -4942303610870358599
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_28: -8215654400571015533
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_29: 4019057271662681032
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_3: -7473037040136918200
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_30: -1339933831686003259
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_31: 477336056639292122
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_32: 5682588416397158018
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_33: 947667624976069337
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_34: 1075826327426231817
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_35: -7144962968901797136
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_36: -7409795066738467167
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_37: -8442076558678119864
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_38: -5349813154099252199
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_39: -216651060385634528
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_4: 1139951109578738182
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_40: -5438102733997738682
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_41: -1830924165626063301
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_5: -6082752119871662549
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_6: -816424554888411209
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_7: 6594288178467840279
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_8: 4846785226559383731
+      sactx-0-2048x2048-BC7-LongSaveIcon-25041853_9: -1608962437715210122
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
