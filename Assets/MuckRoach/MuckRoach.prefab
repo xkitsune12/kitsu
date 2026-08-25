@@ -203,12 +203,12 @@ MonoBehaviour:
     m_Bits: 72
   aggroRange: 9.09
   targetLungeDistance: 6.02
-  maxVerticalReach: 2.14
+  maxVerticalReach: 3.53
   moveSpeed: 4.03
   fleeSpeed: 6
   lungeForce: {x: 7, y: 5}
   wallClimbSpeed: 5.02
-  lungeCooldown: 2.39
+  lungeCooldown: 0
 --- !u!61 &9067568137690884892
 BoxCollider2D:
   m_ObjectHideFlags: 0
