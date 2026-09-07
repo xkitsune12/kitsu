@@ -264,7 +264,7 @@ public class Player : MonoBehaviour
             
             rb.linearVelocity = new Vector2(H * moveSpeed, rb.linearVelocity.y);
 
-            Debug.Log("FixedUpdate: " + IsLunging);
+            
         }
     }
 
@@ -306,10 +306,14 @@ public class Player : MonoBehaviour
         return;
         float vertical = Input.GetAxisRaw("Vertical");
         IsAttacking = true;
+        movementLocked = true;
+        canAirDash = false;
+        canDoubleJump= false;
 
         if(vertical > 0)
         {
             anim.SetTrigger("UpSlash");
+            rb.linearVelocity = new Vector2(0, 0);
             
             return;
         }
@@ -367,10 +371,13 @@ public class Player : MonoBehaviour
 
     public void EndAttack()
     {
-        Debug.Log("EndAttack called");
         IsAttacking = false;
         IsLunging = false;
         movementLocked = false;
+        canAirDash = true;
+        canDoubleJump = true;
+        
+
     }
 
     void Jump()
@@ -528,45 +535,48 @@ public class Player : MonoBehaviour
 
     IEnumerator Dash(bool airDash)
     {
-        isDashing = true;
-        float originalGravity = rb.gravityScale;
-        rb.gravityScale = 0f;
+        if (!IsAttacking)
+        { 
+            isDashing = true;
+            float originalGravity = rb.gravityScale;
+            rb.gravityScale = 0f;
 
-        bool holdingTowardsWall = (isFacingRight && H > 0.1f) || (!isFacingRight && H < -0.1f);
+            bool holdingTowardsWall = (isFacingRight && H > 0.1f) || (!isFacingRight && H < -0.1f);
 
-        
-        if (isTouchingWall && holdingTowardsWall && !isGrounded)
-        {
-            rb.linearVelocity = new Vector2(0f, verticalWallDashSpeed);
-            hasDashedIntoWall = true;
-            anim.SetTrigger("IsWallDash");
 
-        }
-        
-        else if (Input.GetKey(KeyCode.S) && !isGrounded)
-        {
-            anim.SetTrigger("DashDown");
-            rb.linearVelocity = Vector2.down * 20f;
-        }
-        
-        else
-        {
-            float direction = isFacingRight ? 1f : -1f;
-            anim.SetBool("IsDash", true);
-            rb.linearVelocity = new Vector2(direction * dashSpeed, 0f);
-
-            
-            if (Physics2D.OverlapCircle(wallCheck.position, wallCheckRadius + 0.5f, wallLayer))
+            if (isTouchingWall && holdingTowardsWall && !isGrounded)
             {
+                rb.linearVelocity = new Vector2(0f, verticalWallDashSpeed);
                 hasDashedIntoWall = true;
+                anim.SetTrigger("IsWallDash");
+
             }
+
+            else if (Input.GetKey(KeyCode.S) && !isGrounded)
+            {
+                anim.SetTrigger("DashDown");
+                rb.linearVelocity = Vector2.down * 20f;
+            }
+
+            else
+            {
+                float direction = isFacingRight ? 1f : -1f;
+                anim.SetBool("IsDash", true);
+                rb.linearVelocity = new Vector2(direction * dashSpeed, 0f);
+
+
+                if (Physics2D.OverlapCircle(wallCheck.position, wallCheckRadius + 0.5f, wallLayer))
+                {
+                    hasDashedIntoWall = true;
+                }
+            }
+
+            yield return new WaitForSeconds(dashDuration);
+
+            isDashing = false;
+            anim.SetBool("IsDash", false);
+            rb.gravityScale = originalGravity;
         }
-
-        yield return new WaitForSeconds(dashDuration);
-
-        isDashing = false;
-        anim.SetBool("IsDash", false);
-        rb.gravityScale = originalGravity;
     }
 
     void Flip()

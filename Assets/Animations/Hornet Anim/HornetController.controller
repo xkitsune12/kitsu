@@ -225,9 +225,9 @@ AnimatorStateMachine:
   - first: {fileID: 106855859300322158}
     second:
     - {fileID: -3226282047353951559}
-  - first: {fileID: -1571354031007750081}
-    second: []
   - first: {fileID: 4999547054603323352}
+    second: []
+  - first: {fileID: -1571354031007750081}
     second: []
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: 50, y: 20, z: 0}
@@ -3926,7 +3926,7 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.17
+  m_TransitionDuration: 0.18
   m_TransitionOffset: 0
   m_ExitTime: 0
   m_HasExitTime: 1
@@ -4091,7 +4091,7 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.1
+  m_TransitionDuration: 0.115
   m_TransitionOffset: 0
   m_ExitTime: 0
   m_HasExitTime: 1
@@ -4146,7 +4146,7 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.1
+  m_TransitionDuration: 0.115
   m_TransitionOffset: 0
   m_ExitTime: 0
   m_HasExitTime: 1
