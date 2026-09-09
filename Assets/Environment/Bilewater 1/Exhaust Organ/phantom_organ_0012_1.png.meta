@@ -119,50 +119,6 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: phantom_organ_0012_1_0
-      rect:
-        serializedVersion: 2
-        x: 268
-        y: 267
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 399b1c1d96befe9e0800000000000000
-      internalID: -1589793303715268205
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: phantom_organ_0012_1_1
-      rect:
-        serializedVersion: 2
-        x: 356
-        y: 267
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 326ce4905ec60c1a0800000000000000
-      internalID: -6791308507115239901
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: phantom_organ_0012_1_2
       rect:
         serializedVersion: 2
@@ -171,7 +127,7 @@ TextureImporter:
         width: 643
         height: 247
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -188,7 +144,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 527525e8915e1a04fa03dd8f857d96da
     internalID: 0
     vertices: []
     indices: 
