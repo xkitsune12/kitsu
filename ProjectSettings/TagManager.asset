@@ -38,8 +38,17 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: background
+    uniqueID: 766638689
+    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: foreground
+    uniqueID: 1885824847
+    locked: 0
+  - name: characters
+    uniqueID: 4047790657
     locked: 0
   m_RenderingLayers:
   - Default
